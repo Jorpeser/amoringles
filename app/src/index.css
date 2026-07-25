@@ -131,6 +131,7 @@ h3 {
 }
 
 .row {
+  position: relative;
   border-top: var(--rule-hair) solid var(--color-rule);
   padding-block: var(--space-md);
 }
@@ -142,40 +143,43 @@ h3 {
   padding-block: var(--space-lg);
 }
 
-/* rule-draw — the accent underline grows from the left on hover/focus. */
-/* inline-block so the underline hugs the label; flex children get blockified
-   automatically, so a row-link used as a flex item still fills its track. */
+/* Stretched hit target: ::before covers the whole .row so taps on tablet/mobile
+   land on the link, not only on the title text. Interactive siblings (.check,
+   .tlink) sit above via z-index. Underline uses background so ::before can
+   position against .row without making the link a containing block. */
 .row-link {
   display: inline-block;
-  position: relative;
   color: inherit;
   text-decoration: none;
+  background-image: linear-gradient(var(--color-accent), var(--color-accent));
+  background-position: 0 calc(100% + 2px);
+  background-repeat: no-repeat;
+  background-size: 0 var(--rule-hair);
+  transition:
+    color var(--dur-short) var(--ease-out),
+    background-size var(--dur-short) var(--ease-out);
 }
 
-.row-link::after {
+.row-link::before {
   content: "";
   position: absolute;
-  inset-inline: 0;
-  bottom: -2px;
-  height: var(--rule-hair);
-  background-color: var(--color-accent);
-  transform: scaleX(0);
-  transform-origin: left;
-  transition: transform var(--dur-short) var(--ease-out);
-}
-
-.row-link:hover::after,
-.row-link:focus-visible::after {
-  transform: scaleX(1);
+  inset: 0;
 }
 
 .row-link:hover,
 .row-link:focus-visible {
   color: var(--color-accent);
+  background-size: 100% var(--rule-hair);
 }
 
 .row-link:active {
   color: var(--color-ink-2);
+}
+
+.row .check,
+.row .tlink {
+  position: relative;
+  z-index: 1;
 }
 
 /* ── Typographic link (C3) ────────────────────────────────────────────── */
@@ -544,7 +548,7 @@ h3 {
     transition-duration: 150ms !important;
   }
 
-  .row-link::after {
+  .row-link {
     transition: none;
   }
 }

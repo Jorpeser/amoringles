@@ -13,13 +13,20 @@ export function AuthPage() {
     e.preventDefault()
     setError(null)
     setBusy(true)
-    const { error } =
+    const { data, error } =
       mode === 'login'
         ? await supabase.auth.signInWithPassword({ email, password })
         : await supabase.auth.signUp({ email, password })
     setBusy(false)
     if (error) {
       setError(error.message)
+      return
+    }
+    // Con confirmación por email, Supabase no da error si el email ya existe
+    // (anti-enumeración): devuelve un user con identities vacío. Lo detectamos
+    // para no mostrar "revisa tu correo" a alguien que ya tiene cuenta.
+    if (mode === 'signup' && data.user && data.user.identities?.length === 0) {
+      setError('Ya existe una cuenta con este email. Inicia sesión.')
       return
     }
     // Con confirmación por email, signUp no inicia sesión: hay que avisar al
