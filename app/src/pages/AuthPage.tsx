@@ -16,7 +16,13 @@ export function AuthPage() {
     const { data, error } =
       mode === 'login'
         ? await supabase.auth.signInWithPassword({ email, password })
-        : await supabase.auth.signUp({ email, password })
+        : await supabase.auth.signUp({
+            email,
+            password,
+            // El enlace de confirmación vuelve al origen actual (Vercel en
+            // producción, localhost en local) en vez de depender del Site URL.
+            options: { emailRedirectTo: `${window.location.origin}/login` },
+          })
     setBusy(false)
     if (error) {
       setError(error.message)
