@@ -19,7 +19,7 @@ export function AppShell({ trail = [], children }: { trail?: Crumb[]; children: 
             to="/app"
             className="font-display text-2xl font-bold tracking-[-0.02em] text-ink no-underline"
           >
-            AmorIngles
+            Amor en Inglés
           </Link>
           <p className="label mt-3xs">Curso de inglés · A1 — B2</p>
         </div>
@@ -64,7 +64,7 @@ export function AppShell({ trail = [], children }: { trail?: Crumb[]; children: 
 
       <footer className="border-t border-rule">
         <p className="label mx-auto max-w-page px-gutter py-md">
-          AmorIngles · 26 módulos · 155 lecciones · A1 — B2
+          Amor en Inglés · 26 módulos · 155 lecciones · A1 — B2
         </p>
       </footer>
     </div>

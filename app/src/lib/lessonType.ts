@@ -15,11 +15,11 @@ export const LESSON_TYPE_LABEL: Record<LessonType, string> = {
  * milestone. The full Spanish label above stays as the accessible name.
  */
 export const LESSON_TYPE_TAG: Record<LessonType, string> = {
-  grammar: 'GR',
-  vocabulary: 'VO',
-  reading: 'RE',
-  writing: 'WR',
-  review: 'RP',
+  grammar: 'GRAMMAR',
+  vocabulary: 'VOCABULARY',
+  reading: 'READING',
+  writing: 'WRITING',
+  review: 'REVIEW',
 }
 
 export const LESSON_TYPE_TAG_CLASS: Record<LessonType, string> = {
