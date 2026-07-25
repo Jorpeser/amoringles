@@ -1,0 +1,43 @@
+# Dependencies
+node_modules/
+
+# Build / output
+dist/
+dist-ssr/
+*.local
+
+# Env secrets (keep .env.example)
+.env
+.env.*
+!.env.example
+
+# OS / editor
+.DS_Store
+.vscode/*
+!.vscode/extensions.json
+.idea
+*.suo
+*.ntvs*
+*.njsproj
+*.sln
+*.sw?
+
+# Logs
+logs
+*.log
+npm-debug.log*
+yarn-debug.log*
+pnpm-debug.log*
+
+# Vercel
+.vercel
+
+# Generated PDFs (built from content/pdfs/src)
+content/pdfs/dist/
+
+# Local tooling / agent state (not needed to run or deploy)
+.claude/
+.hallmark/
+
+# Supabase CLI temp
+supabase/.temp/

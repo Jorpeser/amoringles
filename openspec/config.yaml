@@ -1,0 +1,25 @@
+schema: spec-driven
+
+context: |
+  AmorIngles: ESL platform (A1-B2) built with Vite+React+TypeScript (app/) and
+  Supabase (Postgres, Auth, Storage). No on-screen exercises — every lesson
+  ships a downloadable, printable PDF worksheet in Cambridge exam style
+  (KET/PET/FCE), answer key on the last page. Progression is strictly linear:
+  module N+1 unlocks only once module N is 100% complete (see BR-2 in
+  docs/spec-baseline.md). Curriculum data lives in content/curriculum.mjs;
+  worksheet sources in content/pdfs/src/<level>/<module>/, rendered to
+  content/pdfs/dist/ via scripts/build-pdfs.mjs (headless Chrome, no
+  puppeteer). Rendered PDFs are uploaded to the real Supabase Storage bucket
+  `lesson-pdfs` and linked via `lessons.pdf_path` — @supabase/storage-js's
+  upload() 403s on this project even with permissive RLS; app/scripts/*.mjs
+  use raw fetch to the Storage REST API instead (works, and skip
+  x-upsert:true, which also 403s). DB access for one-off SQL: no psql
+  installed, use `npx supabase db query --db-url <pooler-url> -f file.sql`
+  (session pooler, not the direct db.*.supabase.co host — no IPv6 route from
+  this machine). Full architecture/DB schema in docs/spec-baseline.md
+  (pre-OpenSpec baseline spec, kept for reference).
+
+rules:
+  tasks:
+    - Content-authoring tasks (worksheets) should be grouped per module, not
+      per lesson, to keep the tasks file readable for a ~30-40 lesson batch.
