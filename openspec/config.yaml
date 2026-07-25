@@ -1,7 +1,7 @@
 schema: spec-driven
 
 context: |
-  AmorIngles: ESL platform (A1-B2) built with Vite+React+TypeScript (app/) and
+  Amor en Inglés: ESL platform (A1-B2) built with Vite+React+TypeScript (app/) and
   Supabase (Postgres, Auth, Storage). No on-screen exercises — every lesson
   ships a downloadable, printable PDF worksheet in Cambridge exam style
   (KET/PET/FCE), answer key on the last page. Progression is strictly linear:

@@ -37,7 +37,7 @@ export function LevelSelectPage({ userId }: { userId: string }) {
     <div className="flex min-h-dvh flex-col justify-center bg-paper px-gutter py-2xl text-ink">
       <div className="mx-auto w-full max-w-entry">
         <header className="text-center">
-          <p className="font-display text-2xl font-bold tracking-[-0.02em]">AmorIngles</p>
+          <p className="font-display text-2xl font-bold tracking-[-0.02em]">Amor en Inglés</p>
           <p className="label mt-3xs">Curso de inglés · A1 — B2</p>
           <div className="rule-double mt-md" />
         </header>

@@ -2,7 +2,7 @@
 
 ## Why
 
-Las 155 lecciones de AmorIngles tienen worksheet PDF pero `lessons.content_md` está vacío: la página de lección muestra "Contenido próximamente". El contenido didáctico —la explicación que permite a un castellanoparlante aprender de forma autodidacta antes de practicar con el PDF— es la parte de mayor valor pedagógico de la aplicación y no existe todavía, ni existe una capability que lo defina.
+Las 155 lecciones de Amor en Inglés tienen worksheet PDF pero `lessons.content_md` está vacío: la página de lección muestra "Contenido próximamente". El contenido didáctico —la explicación que permite a un castellanoparlante aprender de forma autodidacta antes de practicar con el PDF— es la parte de mayor valor pedagógico de la aplicación y no existe todavía, ni existe una capability que lo defina.
 
 ## What Changes
 

@@ -1,4 +1,4 @@
-# OpenSpec — AmorIngles, plataforma de aprendizaje de inglés
+# OpenSpec — Amor en Inglés, plataforma de aprendizaje de inglés
 
 - **Estado:** v0.2 (decisiones cerradas) · 2026-07-16
 - **Stack:** React (SPA con Vite + React Router) + Supabase (Auth, Postgres, Storage)
@@ -192,7 +192,7 @@ create policy "own progress" on lesson_progress
 
 ## 6. Decisiones cerradas (2026-07-16)
 
-1. **Nombre:** AmorIngles (definitivo).
+1. **Nombre:** Amor en Inglés (definitivo).
 2. **Auth:** email + contraseña (Supabase Auth).
 3. **PDFs:** no existen; se autoran como parte del proyecto (ver §7). Son el corazón del producto: prioridad máxima de calidad.
 4. **Desmarcar lecciones:** permitido; puede re-bloquear módulos posteriores (BR-5 confirmada).

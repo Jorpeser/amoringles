@@ -1,5 +1,5 @@
 /* Hallmark · genre: editorial · theme: Newsprint · design-system: design.md · designed-as-app
- * Portable token layer for AmorIngles. Mirrors the @theme block in index.css,
+ * Portable token layer for Amor en Inglés. Mirrors the @theme block in index.css,
  * which is what Tailwind v4 uses to generate utilities. Imported by index.css so
  * the two cannot silently drift; copy this file alone to port the system.
  */

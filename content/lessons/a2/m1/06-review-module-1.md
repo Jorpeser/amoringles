@@ -46,7 +46,7 @@ Los años: por parejas (*nineteen ninety-eight*), salvo 2000–2009 enteros (*tw
 
 1. **Cloze de gramática**: la biografía de un tío irlandés con huecos de todo el módulo. Por hueco: ¿afirmativa (pasado real: *was born, moved, studied*), negativa (*didn't* + base) o pregunta (*Did he* + base)? El último hueco pide *ago* — recuerda: detrás de la cantidad.
 2. **Vocabulario**: etapas de la vida con su significado. Directo si repasaste la tabla.
-3. **Mini-lectura**: la historia de Marco (sí, el del modelo de writing — el universo AmorIngles es pequeño). Preguntas de dato: *where* dos veces — escanea lugares.
+3. **Mini-lectura**: la historia de Marco (sí, el del modelo de writing — el universo Amor en Inglés es pequeño). Preguntas de dato: *where* dos veces — escanea lugares.
 4. **Writing**: un evento importante de tu pasado en 3–4 frases con una expresión de tiempo. Fórmula segura: *[Time expression], I [pasado]... It was [adjetivo] at first, but...* — el *but* con contraste que dominas desde el A1.
 
 ## Ahora practica

@@ -1,6 +1,6 @@
 ## El final del B2 — y del curso
 
-Este es el **Checkpoint del B2**, el examen estilo FCE que corona el nivel avanzado... y el último Checkpoint de AmorIngles. El worksheet recorre los siete módulos: un cloze A/B/C con toda la gramática del B2, vocabulario transversal, una lectura, y el Writing de elección guiada. Esta lección es tu sesión final de preparación — y, al terminarla, habrás completado el curso entero.
+Este es el **Checkpoint del B2**, el examen estilo FCE que corona el nivel avanzado... y el último Checkpoint de Amor en Inglés. El worksheet recorre los siete módulos: un cloze A/B/C con toda la gramática del B2, vocabulario transversal, una lectura, y el Writing de elección guiada. Esta lección es tu sesión final de preparación — y, al terminarla, habrás completado el curso entero.
 
 ## Todo el B2 en una tabla
 
