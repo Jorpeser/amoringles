@@ -17,7 +17,7 @@ export function ModulePage({ userId }: { userId: string }) {
 
   if (progressLoading) {
     return (
-      <AppShell trail={[{ label: 'Itinerario', to: '/app' }]}>
+      <AppShell trail={[{ label: 'Itinerario', to: '/app/lessons' }]}>
         <p className="label">Cargando…</p>
       </AppShell>
     )
@@ -26,7 +26,7 @@ export function ModulePage({ userId }: { userId: string }) {
   const view = views.find((v) => v.module.id === moduleId)
   if (!view) {
     return (
-      <AppShell trail={[{ label: 'Itinerario', to: '/app' }]}>
+      <AppShell trail={[{ label: 'Itinerario', to: '/app/lessons' }]}>
         <p className="label">Módulo no encontrado.</p>
       </AppShell>
     )
@@ -48,7 +48,7 @@ export function ModulePage({ userId }: { userId: string }) {
       /* Ancestors only — the <h1> already names the current page, and a third
          crumb shreds into ellipses at 320 px. */
       trail={[
-        { label: 'Itinerario', to: '/app' },
+        { label: 'Itinerario', to: '/app/lessons' },
         { label: view.level.name, to: `/app/level/${view.level.code}` },
       ]}
     >

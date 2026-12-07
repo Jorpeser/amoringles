@@ -9,6 +9,7 @@ import { DashboardPage } from './pages/DashboardPage'
 import { LevelPage } from './pages/LevelPage'
 import { ModulePage } from './pages/ModulePage'
 import { LessonPage } from './pages/LessonPage'
+import { HomePage, CardsPage } from './pages/HomePage'
 
 function OnboardingRoute({ session }: { session: Session }) {
   const { profile, loading } = useProfile(session.user.id)
@@ -36,7 +37,9 @@ function App() {
       <Routes>
         <Route path="/login" element={session ? <Navigate to="/app" replace /> : <AuthPage />} />
         <Route path="/onboarding" element={session ? <OnboardingRoute session={session} /> : <Navigate to="/login" replace />} />
-        <Route path="/app" element={<Protected session={session}>{(userId) => <DashboardPage userId={userId} />}</Protected>} />
+        <Route path="/app" element={<Protected session={session}>{() => <HomePage />}</Protected>} />
+        <Route path="/app/lessons" element={<Protected session={session}>{(userId) => <DashboardPage userId={userId} />}</Protected>} />
+        <Route path="/app/cards" element={<Protected session={session}>{() => <CardsPage />}</Protected>} />
         <Route path="/app/level/:code" element={<Protected session={session}>{(userId) => <LevelPage userId={userId} />}</Protected>} />
         <Route path="/app/module/:id" element={<Protected session={session}>{(userId) => <ModulePage userId={userId} />}</Protected>} />
         <Route path="/app/lesson/:id" element={<Protected session={session}>{(userId) => <LessonPage userId={userId} />}</Protected>} />

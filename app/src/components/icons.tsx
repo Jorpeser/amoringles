@@ -45,3 +45,21 @@ export function CheckIcon({ className }: IconProps) {
     </svg>
   )
 }
+
+export function BookIcon({ className }: IconProps) {
+  return (
+    <svg {...base} className={className}>
+      <path d="M2 4h6a4 4 0 0 1 4 4v13a3 3 0 0 0-3-3H2z" />
+      <path d="M22 4h-6a4 4 0 0 0-4 4v13a3 3 0 0 1 3-3h7z" />
+    </svg>
+  )
+}
+
+export function CardsIcon({ className }: IconProps) {
+  return (
+    <svg {...base} className={className}>
+      <rect x="3" y="7" width="13" height="15" rx="2" />
+      <path d="M8 4.5V4a2 2 0 0 1 2-2h9a2 2 0 0 1 2 2v13a2 2 0 0 1-2 2h-0.5" />
+    </svg>
+  )
+}

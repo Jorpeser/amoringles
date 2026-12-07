@@ -10,7 +10,7 @@ export function LevelPage({ userId }: { userId: string }) {
 
   if (loading) {
     return (
-      <AppShell trail={[{ label: 'Itinerario', to: '/app' }]}>
+      <AppShell trail={[{ label: 'Itinerario', to: '/app/lessons' }]}>
         <p className="label">Cargando…</p>
       </AppShell>
     )
@@ -20,7 +20,7 @@ export function LevelPage({ userId }: { userId: string }) {
   const levelName = levelViews[0]?.level.name ?? code ?? ''
 
   return (
-    <AppShell trail={[{ label: 'Itinerario', to: '/app' }]}>
+    <AppShell trail={[{ label: 'Itinerario', to: '/app/lessons' }]}>
       <h1 className="text-2xl font-bold">{levelName}</h1>
       <p className="mt-xs text-sm text-muted">
         {levelViews.length} módulos, en orden. El último cierra el nivel con un checkpoint.

@@ -46,14 +46,14 @@ export function LessonPage({ userId }: { userId: string }) {
 
   if (loadingLesson || progressLoading) {
     return (
-      <AppShell trail={[{ label: 'Itinerario', to: '/app' }]}>
+      <AppShell trail={[{ label: 'Itinerario', to: '/app/lessons' }]}>
         <p className="label">Cargando…</p>
       </AppShell>
     )
   }
   if (!lesson) {
     return (
-      <AppShell trail={[{ label: 'Itinerario', to: '/app' }]}>
+      <AppShell trail={[{ label: 'Itinerario', to: '/app/lessons' }]}>
         <p className="label">Lección no encontrada.</p>
       </AppShell>
     )
@@ -62,7 +62,7 @@ export function LessonPage({ userId }: { userId: string }) {
   const view = views.find((v) => v.module.id === lesson.module_id)
   if (!view) {
     return (
-      <AppShell trail={[{ label: 'Itinerario', to: '/app' }]}>
+      <AppShell trail={[{ label: 'Itinerario', to: '/app/lessons' }]}>
         <p className="label">Módulo no encontrado.</p>
       </AppShell>
     )

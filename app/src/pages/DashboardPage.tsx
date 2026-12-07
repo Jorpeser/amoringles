@@ -16,7 +16,7 @@ export function DashboardPage({ userId }: { userId: string }) {
   }
 
   return (
-    <AppShell>
+    <AppShell trail={[{ label: 'Inicio', to: '/app' }, { label: 'Itinerario' }]}>
       <h1 className="text-2xl font-bold">Tu itinerario</h1>
       <p className="mt-xs max-w-[46ch] text-sm text-muted">
         Cuatro niveles, veintiséis módulos. Cada módulo se abre cuando terminas el anterior.
