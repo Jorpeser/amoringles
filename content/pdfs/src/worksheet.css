@@ -156,7 +156,7 @@ table.grid-table th, table.grid-table td {
   padding: 0;
 }
 
-.crossword td.blocked { background: var(--ink); border-color: var(--ink); }
+.crossword td.blocked { background: none; border: none; }
 
 .crossword .num {
   position: absolute;
@@ -207,3 +207,118 @@ table.grid-table th, table.grid-table td {
   content: '\2610';
   margin-right: 6pt;
 }
+
+/* ---- v2 additions: richer worksheets ---- */
+
+section.exercise h2 .score {
+  float: right;
+  font-weight: normal;
+  font-size: 9pt;
+  color: var(--muted);
+}
+
+.stage {
+  font-family: Helvetica, Arial, sans-serif;
+  font-size: 8pt;
+  letter-spacing: 0.08em;
+  text-transform: uppercase;
+  border: 1px solid var(--ink);
+  padding: 1pt 5pt;
+  margin: 18pt 0 8pt;
+  display: inline-block;
+  break-after: avoid;
+}
+
+.intro {
+  font-family: Helvetica, Arial, sans-serif;
+  font-size: 9.5pt;
+  border-left: 3px solid var(--ink);
+  padding: 4pt 0 4pt 10pt;
+  margin: 0 0 14pt;
+}
+
+.word-bank {
+  border: 1px dashed var(--ink);
+  padding: 5pt 10pt;
+  margin: 0 0 8pt;
+  font-family: Helvetica, Arial, sans-serif;
+  font-size: 10pt;
+  word-spacing: 0.4em;
+  text-align: center;
+}
+
+.example {
+  font-size: 10pt;
+  color: var(--muted);
+  margin: 0 0 6pt;
+}
+.example::before { content: 'Example: '; font-family: Helvetica, Arial, sans-serif; font-style: italic; }
+
+.opts {
+  display: block;
+  font-size: 10.5pt;
+  margin-top: 2pt;
+}
+.opts span { margin-right: 16pt; }
+
+.dialogue p { margin: 0 0 5pt; }
+.dialogue b { display: inline-block; min-width: 16mm; font-family: Helvetica, Arial, sans-serif; font-size: 10pt; }
+
+.tip {
+  background: var(--box);
+  border-left: 3px solid var(--ink);
+  padding: 5pt 10pt;
+  font-size: 10pt;
+  margin: 0 0 8pt;
+}
+.tip strong { font-family: Helvetica, Arial, sans-serif; }
+
+.cols-3 {
+  display: grid;
+  grid-template-columns: 1fr 1fr 1fr;
+  gap: 0 12pt;
+}
+
+.blank.long { min-width: 60mm; }
+.blank.short { min-width: 14mm; }
+.write-lines.tall .line { height: 10mm; }
+
+.can-do {
+  border: 2px solid var(--ink);
+  padding: 8pt 12pt;
+  margin-top: 18pt;
+  break-inside: avoid;
+  font-family: Helvetica, Arial, sans-serif;
+  font-size: 10pt;
+}
+.can-do h3 { margin: 0 0 6pt; font-size: 11pt; }
+.can-do ul { list-style: none; padding: 0; margin: 0; }
+.can-do li { margin-bottom: 4pt; }
+.can-do li::before { content: '\2610\2002\2610\2002\2610'; margin-right: 8pt; letter-spacing: 1pt; }
+.can-do .legend { font-size: 8.5pt; color: var(--muted); margin-top: 6pt; }
+.can-do .total { float: right; font-weight: bold; }
+
+/* Compact answer key: numbered answers flow inline instead of one per line. */
+.answer-key ol {
+  list-style: none;
+  padding-left: 0;
+  counter-reset: key;
+  display: flex;
+  flex-wrap: wrap;
+  gap: 1pt 14pt;
+}
+.answer-key ol li { counter-increment: key; }
+.answer-key ol li::before { content: counter(key) ". "; font-weight: bold; font-family: Helvetica, Arial, sans-serif; font-size: 9pt; }
+.answer-key h2 { margin-top: 8pt; }
+section.exercise > .stage { display: table; margin-top: 0; }
+
+/* Matching with lines: dots to join with a pencil. */
+.match { display: grid; grid-template-columns: 1fr 1fr; gap: 0 40pt; }
+.match ul { list-style: none; padding: 0; margin: 0; }
+.match li { margin-bottom: 7pt; }
+.match ul:first-child li::after { content: '\25CF'; float: right; font-size: 8pt; }
+.match ul:last-child li::before { content: '\25CF'; font-size: 8pt; margin-right: 8pt; }
+.circle-opts b { font-weight: normal; border: 0; padding: 0 3pt; }
+.cw-wrap { display: grid; grid-template-columns: auto 1fr; gap: 0 18pt; align-items: start; }
+.cw-clues { font-size: 10pt; }
+.cw-clues p { margin: 0 0 4pt; }
