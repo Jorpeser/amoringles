@@ -1,0 +1,303 @@
+[
+  {
+    "id": "a1-m5-02-a-bread",
+    "category": "grammar",
+    "front": "«un pan»",
+    "back": "a piece of bread",
+    "example": {
+      "en": "Can I have a piece of bread?",
+      "es": "¿Me das un trozo de pan?"
+    },
+    "hint": "Incontable: ❌ a bread."
+  },
+  {
+    "id": "a1-m5-02-a-water",
+    "category": "grammar",
+    "front": "«un agua»",
+    "back": "a glass of water",
+    "example": {
+      "en": "I'd like a glass of water, please.",
+      "es": "Quisiera un vaso de agua, por favor."
+    },
+    "hint": "❌ a water"
+  },
+  {
+    "id": "a1-m5-02-a-cup-of-coffee",
+    "category": "grammar",
+    "front": "«un café»",
+    "back": "a cup of coffee",
+    "example": {
+      "en": "A cup of coffee, please.",
+      "es": "Un café, por favor."
+    }
+  },
+  {
+    "id": "a1-m5-02-how-many",
+    "category": "grammar",
+    "front": "How ___ apples do we need?",
+    "back": "many",
+    "example": {
+      "en": "How many apples do we need?",
+      "es": "¿Cuántas manzanas necesitamos?"
+    },
+    "hint": "many: contables"
+  },
+  {
+    "id": "a1-m5-02-how-much",
+    "category": "grammar",
+    "front": "How ___ sugar do you want?",
+    "back": "much",
+    "example": {
+      "en": "How much sugar do you want?",
+      "es": "¿Cuánto azúcar quieres?"
+    },
+    "hint": "much: incontables"
+  },
+  {
+    "id": "a1-m5-02-how-much-money",
+    "category": "grammar",
+    "front": "«¿Cuánto dinero tienes?»",
+    "back": "How much money have you got?",
+    "example": {
+      "en": "I haven't got much money.",
+      "es": "No tengo mucho dinero."
+    },
+    "hint": "money es incontable."
+  },
+  {
+    "id": "a1-m5-02-isnt-much",
+    "category": "grammar",
+    "front": "There isn't ___ milk left.",
+    "back": "much",
+    "example": {
+      "en": "There isn't much milk left.",
+      "es": "No queda mucha leche."
+    }
+  },
+  {
+    "id": "a1-m5-02-a-lot-of",
+    "category": "grammar",
+    "front": "She's got ___ friends. (afirmativa)",
+    "back": "a lot of",
+    "example": {
+      "en": "She's got a lot of friends.",
+      "es": "Tiene muchos amigos."
+    },
+    "hint": "En afirmativa, mejor a lot of."
+  },
+  {
+    "id": "a1-m5-02-id-like",
+    "category": "grammar",
+    "front": "«Quisiera un café, por favor.»",
+    "back": "I'd like a coffee, please.",
+    "example": {
+      "en": "I'd like the chicken salad, thanks.",
+      "es": "La ensalada de pollo, gracias."
+    },
+    "hint": "❌ I want a coffee (suena brusco)."
+  },
+  {
+    "id": "a1-m5-02-id-like-to",
+    "category": "grammar",
+    "front": "«Quisiera pedir.»",
+    "back": "I'd like to order.",
+    "example": {
+      "en": "I'd like to order, please.",
+      "es": "Quisiera pedir, por favor."
+    }
+  },
+  {
+    "id": "a1-m5-02-would-you-like",
+    "category": "grammar",
+    "front": "«¿Quieres un café?» (ofrecer)",
+    "back": "Would you like a coffee?",
+    "example": {
+      "en": "Would you like anything to drink?",
+      "es": "¿Qué le pongo de beber?"
+    },
+    "hint": "❌ Do you would like…?"
+  },
+  {
+    "id": "a1-m5-02-like-vs-would-like",
+    "category": "grammar",
+    "front": "«Me gusta el té» / «Quisiera un té»",
+    "back": "I like tea. / I'd like a tea.",
+    "example": {
+      "en": "I like tea, but now I'd like a coffee.",
+      "es": "Me gusta el té, pero ahora quiero un café."
+    }
+  },
+  {
+    "id": "a1-m5-02-water",
+    "category": "vocabulary",
+    "front": "water",
+    "back": "agua",
+    "example": {
+      "en": "a glass of water",
+      "es": "un vaso de agua"
+    },
+    "hint": "Suena /uó-ter/."
+  },
+  {
+    "id": "a1-m5-02-milk",
+    "category": "vocabulary",
+    "front": "milk",
+    "back": "leche",
+    "example": {
+      "en": "Is there any milk?",
+      "es": "¿Hay leche?"
+    }
+  },
+  {
+    "id": "a1-m5-02-sugar",
+    "category": "vocabulary",
+    "front": "sugar",
+    "back": "azúcar",
+    "example": {
+      "en": "No sugar, thanks.",
+      "es": "Sin azúcar, gracias."
+    }
+  },
+  {
+    "id": "a1-m5-02-rice",
+    "category": "vocabulary",
+    "front": "rice",
+    "back": "arroz",
+    "example": {
+      "en": "chicken with rice",
+      "es": "pollo con arroz"
+    }
+  },
+  {
+    "id": "a1-m5-02-money",
+    "category": "vocabulary",
+    "front": "money",
+    "back": "dinero",
+    "example": {
+      "en": "I haven't got any money.",
+      "es": "No tengo dinero."
+    },
+    "hint": "Incontable."
+  },
+  {
+    "id": "a1-m5-02-glass",
+    "category": "vocabulary",
+    "front": "glass",
+    "back": "vaso / cristal",
+    "example": {
+      "en": "a glass of milk",
+      "es": "un vaso de leche"
+    }
+  },
+  {
+    "id": "a1-m5-02-cup",
+    "category": "vocabulary",
+    "front": "cup",
+    "back": "taza",
+    "example": {
+      "en": "a cup of tea",
+      "es": "una taza de té"
+    }
+  },
+  {
+    "id": "a1-m5-02-piece",
+    "category": "vocabulary",
+    "front": "piece",
+    "back": "trozo, pieza",
+    "example": {
+      "en": "a piece of cheese",
+      "es": "un trozo de queso"
+    }
+  },
+  {
+    "id": "a1-m5-02-banana",
+    "category": "vocabulary",
+    "front": "banana",
+    "back": "plátano",
+    "example": {
+      "en": "two bananas",
+      "es": "dos plátanos"
+    }
+  },
+  {
+    "id": "a1-m5-02-potato",
+    "category": "vocabulary",
+    "front": "potato",
+    "back": "patata",
+    "example": {
+      "en": "three potatoes",
+      "es": "tres patatas"
+    },
+    "hint": "Plural: potatoes."
+  },
+  {
+    "id": "a1-m5-02-to-need",
+    "category": "verbs",
+    "front": "to need",
+    "back": "necesitar",
+    "example": {
+      "en": "We need some bread.",
+      "es": "Necesitamos pan."
+    }
+  },
+  {
+    "id": "a1-m5-02-to-want",
+    "category": "verbs",
+    "front": "to want",
+    "back": "querer",
+    "example": {
+      "en": "How much do you want?",
+      "es": "¿Cuánto quieres?"
+    }
+  },
+  {
+    "id": "a1-m5-02-to-order",
+    "category": "verbs",
+    "front": "to order",
+    "back": "pedir (en un restaurante)",
+    "example": {
+      "en": "Are you ready to order?",
+      "es": "¿Están listos para pedir?"
+    }
+  },
+  {
+    "id": "a1-m5-02-to-drink",
+    "category": "verbs",
+    "front": "to drink",
+    "back": "beber",
+    "example": {
+      "en": "What would you like to drink?",
+      "es": "¿Qué quieres beber?"
+    }
+  },
+  {
+    "id": "a1-m5-02-anything",
+    "category": "vocabulary",
+    "front": "anything",
+    "back": "algo (en preguntas)",
+    "example": {
+      "en": "Would you like anything to eat?",
+      "es": "¿Quieres algo de comer?"
+    }
+  },
+  {
+    "id": "a1-m5-02-left",
+    "category": "vocabulary",
+    "front": "left (= restante)",
+    "back": "que queda",
+    "example": {
+      "en": "There isn't much milk left.",
+      "es": "No queda mucha leche."
+    }
+  },
+  {
+    "id": "a1-m5-02-cafe",
+    "category": "vocabulary",
+    "front": "café",
+    "back": "cafetería",
+    "example": {
+      "en": "a dialogue in a café",
+      "es": "un diálogo en una cafetería"
+    }
+  }
+]

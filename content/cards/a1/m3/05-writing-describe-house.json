@@ -1,0 +1,145 @@
+[
+  {
+    "id": "a1-m3-05-view",
+    "category": "vocabulary",
+    "front": "view",
+    "back": "vistas",
+    "example": {
+      "en": "a view of the mountains",
+      "es": "vistas a las montañas"
+    }
+  },
+  {
+    "id": "a1-m3-05-quiet",
+    "category": "vocabulary",
+    "front": "quiet",
+    "back": "tranquilo, silencioso",
+    "example": {
+      "en": "My neighbourhood is very quiet.",
+      "es": "Mi barrio es muy tranquilo."
+    },
+    "hint": "Suena /kuáiet/; quite /kuáit/ es \"bastante\"."
+  },
+  {
+    "id": "a1-m3-05-neighbourhood",
+    "category": "vocabulary",
+    "front": "neighbourhood",
+    "back": "barrio",
+    "example": {
+      "en": "a quiet neighbourhood",
+      "es": "un barrio tranquilo"
+    }
+  },
+  {
+    "id": "a1-m3-05-near",
+    "category": "vocabulary",
+    "front": "near",
+    "back": "cerca de",
+    "example": {
+      "en": "I live near the park.",
+      "es": "Vivo cerca del parque."
+    }
+  },
+  {
+    "id": "a1-m3-05-away",
+    "category": "vocabulary",
+    "front": "two minutes away",
+    "back": "a dos minutos",
+    "example": {
+      "en": "The park is two minutes away.",
+      "es": "El parque está a dos minutos."
+    }
+  },
+  {
+    "id": "a1-m3-05-house",
+    "category": "vocabulary",
+    "front": "house",
+    "back": "casa (con puerta a la calle)",
+    "example": {
+      "en": "They live in a house, not a flat.",
+      "es": "Viven en una casa, no en un piso."
+    }
+  },
+  {
+    "id": "a1-m3-05-on-the-floor",
+    "category": "grammar",
+    "front": "«Vivo en la segunda planta.»",
+    "back": "I live on the second floor.",
+    "example": {
+      "en": "My flat is on the third floor.",
+      "es": "Mi piso está en la tercera planta."
+    },
+    "hint": "Las plantas van con on: ❌ in the second floor."
+  },
+  {
+    "id": "a1-m3-05-because",
+    "category": "vocabulary",
+    "front": "because",
+    "back": "porque",
+    "example": {
+      "en": "I like the kitchen because it's big.",
+      "es": "Me gusta la cocina porque es grande."
+    }
+  },
+  {
+    "id": "a1-m3-05-favourite",
+    "category": "vocabulary",
+    "front": "favourite",
+    "back": "favorito",
+    "example": {
+      "en": "My favourite room is the kitchen.",
+      "es": "Mi habitación favorita es la cocina."
+    }
+  },
+  {
+    "id": "a1-m3-05-street",
+    "category": "vocabulary",
+    "front": "street",
+    "back": "calle",
+    "example": {
+      "en": "There's a bakery in my street.",
+      "es": "Hay una panadería en mi calle."
+    }
+  },
+  {
+    "id": "a1-m3-05-mountain",
+    "category": "vocabulary",
+    "front": "mountain",
+    "back": "montaña",
+    "example": {
+      "en": "a view of the mountains",
+      "es": "vistas a las montañas"
+    }
+  },
+  {
+    "id": "a1-m3-05-minute",
+    "category": "vocabulary",
+    "front": "minute",
+    "back": "minuto",
+    "example": {
+      "en": "five minutes away",
+      "es": "a cinco minutos"
+    }
+  },
+  {
+    "id": "a1-m3-05-just",
+    "category": "vocabulary",
+    "front": "just next to",
+    "back": "justo al lado de",
+    "example": {
+      "en": "There's a bakery just next to my building.",
+      "es": "Hay una panadería justo al lado de mi edificio."
+    }
+  },
+  {
+    "id": "a1-m3-05-to-count",
+    "category": "verbs",
+    "front": "to count",
+    "back": "contar (números)",
+    "example": {
+      "en": "Count the words: 40–50.",
+      "es": "Cuenta las palabras: 40–50."
+    },
+    "hint": "Contar una historia es tell."
+  }
+]

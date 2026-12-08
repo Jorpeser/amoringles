@@ -1,0 +1,259 @@
+[
+  {
+    "id": "a1-m2-02-my",
+    "category": "grammar",
+    "front": "I → ___",
+    "back": "my",
+    "example": {
+      "en": "I love my phone.",
+      "es": "Me encanta mi teléfono."
+    }
+  },
+  {
+    "id": "a1-m2-02-your",
+    "category": "grammar",
+    "front": "you → ___",
+    "back": "your",
+    "example": {
+      "en": "Is this your umbrella?",
+      "es": "¿Es tuyo este paraguas?"
+    }
+  },
+  {
+    "id": "a1-m2-02-his",
+    "category": "grammar",
+    "front": "«su coche» (de él)",
+    "back": "his car",
+    "example": {
+      "en": "This is his car.",
+      "es": "Este es su coche (de él)."
+    },
+    "hint": "His/her según el DUEÑO, no la cosa."
+  },
+  {
+    "id": "a1-m2-02-her",
+    "category": "grammar",
+    "front": "«su coche» (de ella)",
+    "back": "her car",
+    "example": {
+      "en": "She lives with her parents.",
+      "es": "Vive con sus padres."
+    }
+  },
+  {
+    "id": "a1-m2-02-its",
+    "category": "grammar",
+    "front": "it → ___",
+    "back": "its",
+    "example": {
+      "en": "The dog is in its bed.",
+      "es": "El perro está en su cama."
+    },
+    "hint": "its ≠ it's (it is)"
+  },
+  {
+    "id": "a1-m2-02-our",
+    "category": "grammar",
+    "front": "we → ___",
+    "back": "our",
+    "example": {
+      "en": "This is our house.",
+      "es": "Esta es nuestra casa."
+    }
+  },
+  {
+    "id": "a1-m2-02-their",
+    "category": "grammar",
+    "front": "they → ___",
+    "back": "their",
+    "example": {
+      "en": "Tom and Ana love their dog.",
+      "es": "Tom y Ana quieren a su perro."
+    }
+  },
+  {
+    "id": "a1-m2-02-my-books",
+    "category": "grammar",
+    "front": "«mis libros»",
+    "back": "my books",
+    "example": {
+      "en": "My books are on the desk.",
+      "es": "Mis libros están en el escritorio."
+    },
+    "hint": "Los posesivos no tienen plural."
+  },
+  {
+    "id": "a1-m2-02-johns-car",
+    "category": "grammar",
+    "front": "«el coche de John»",
+    "back": "John's car",
+    "example": {
+      "en": "John's car is red.",
+      "es": "El coche de John es rojo."
+    },
+    "hint": "❌ the car of John"
+  },
+  {
+    "id": "a1-m2-02-sisters-bag",
+    "category": "grammar",
+    "front": "«el bolso de mi hermana»",
+    "back": "my sister's bag",
+    "example": {
+      "en": "My sister's bag is heavy.",
+      "es": "El bolso de mi hermana pesa."
+    }
+  },
+  {
+    "id": "a1-m2-02-parents-house",
+    "category": "grammar",
+    "front": "«la casa de mis padres»",
+    "back": "my parents' house",
+    "example": {
+      "en": "My parents' house is old.",
+      "es": "La casa de mis padres es vieja."
+    },
+    "hint": "Plural en -s: solo el apóstrofo."
+  },
+  {
+    "id": "a1-m2-02-childrens-toys",
+    "category": "grammar",
+    "front": "«los juguetes de los niños»",
+    "back": "the children's toys",
+    "example": {
+      "en": "The children's toys are on the sofa.",
+      "es": "Los juguetes de los niños están en el sofá."
+    }
+  },
+  {
+    "id": "a1-m2-02-she-has-got",
+    "category": "grammar",
+    "front": "She ___ a car.",
+    "back": "'s got (has got)",
+    "example": {
+      "en": "She's got a car.",
+      "es": "Ella tiene coche."
+    },
+    "hint": "Aquí 's = has."
+  },
+  {
+    "id": "a1-m2-02-i-have-got",
+    "category": "grammar",
+    "front": "I ___ a sister.",
+    "back": "'ve got (have got)",
+    "example": {
+      "en": "I've got a sister.",
+      "es": "Tengo una hermana."
+    }
+  },
+  {
+    "id": "a1-m2-02-havent-got",
+    "category": "grammar",
+    "front": "We ___ any children. (negativa)",
+    "back": "haven't got",
+    "example": {
+      "en": "We haven't got any children.",
+      "es": "No tenemos hijos."
+    }
+  },
+  {
+    "id": "a1-m2-02-hasnt-got",
+    "category": "grammar",
+    "front": "He ___ a laptop. (negativa)",
+    "back": "hasn't got",
+    "example": {
+      "en": "He hasn't got a laptop.",
+      "es": "No tiene portátil."
+    }
+  },
+  {
+    "id": "a1-m2-02-have-you-got",
+    "category": "grammar",
+    "front": "___ you ___ a big family?",
+    "back": "Have … got",
+    "example": {
+      "en": "Have you got a big family?",
+      "es": "¿Tienes una familia grande?"
+    },
+    "hint": "❌ Do you have got…?"
+  },
+  {
+    "id": "a1-m2-02-yes-i-have",
+    "category": "grammar",
+    "front": "Have you got a car? — Yes, I ___.",
+    "back": "have",
+    "example": {
+      "en": "Yes, I have.",
+      "es": "Sí."
+    }
+  },
+  {
+    "id": "a1-m2-02-no-she-hasnt",
+    "category": "grammar",
+    "front": "Has she got a dog? — No, she ___.",
+    "back": "hasn't",
+    "example": {
+      "en": "No, she hasn't.",
+      "es": "No."
+    }
+  },
+  {
+    "id": "a1-m2-02-have-got",
+    "category": "verbs",
+    "front": "have got",
+    "back": "tener (posesión)",
+    "example": {
+      "en": "She's got two brothers.",
+      "es": "Tiene dos hermanos."
+    }
+  },
+  {
+    "id": "a1-m2-02-husband",
+    "category": "vocabulary",
+    "front": "husband",
+    "back": "marido",
+    "example": {
+      "en": "Carla's husband is a chef.",
+      "es": "El marido de Carla es cocinero."
+    }
+  },
+  {
+    "id": "a1-m2-02-neighbour",
+    "category": "vocabulary",
+    "front": "neighbour",
+    "back": "vecino / vecina",
+    "example": {
+      "en": "Our neighbours are Italian.",
+      "es": "Nuestros vecinos son italianos."
+    }
+  },
+  {
+    "id": "a1-m2-02-toy",
+    "category": "vocabulary",
+    "front": "toy",
+    "back": "juguete",
+    "example": {
+      "en": "These toys are old.",
+      "es": "Estos juguetes son viejos."
+    }
+  },
+  {
+    "id": "a1-m2-02-possessive",
+    "category": "vocabulary",
+    "front": "possessive",
+    "back": "posesivo",
+    "example": {
+      "en": "Use a possessive adjective: my, her…",
+      "es": "Usa un adjetivo posesivo: my, her…"
+    }
+  },
+  {
+    "id": "a1-m2-02-short-answer",
+    "category": "vocabulary",
+    "front": "short answer",
+    "back": "respuesta corta",
+    "example": {
+      "en": "Complete the short answers: Yes, I have.",
+      "es": "Completa las respuestas cortas: Yes, I have."
+    }
+  }
+]

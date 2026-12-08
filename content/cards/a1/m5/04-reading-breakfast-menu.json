@@ -1,0 +1,214 @@
+[
+  {
+    "id": "a1-m5-04-toast",
+    "category": "vocabulary",
+    "front": "toast",
+    "back": "tostada(s)",
+    "example": {
+      "en": "toast with jam",
+      "es": "tostada con mermelada"
+    },
+    "hint": "Incontable: some toast."
+  },
+  {
+    "id": "a1-m5-04-jam",
+    "category": "vocabulary",
+    "front": "jam",
+    "back": "mermelada",
+    "example": {
+      "en": "strawberry jam",
+      "es": "mermelada de fresa"
+    }
+  },
+  {
+    "id": "a1-m5-04-bacon",
+    "category": "vocabulary",
+    "front": "bacon",
+    "back": "beicon",
+    "example": {
+      "en": "eggs and bacon",
+      "es": "huevos con beicon"
+    }
+  },
+  {
+    "id": "a1-m5-04-pancakes",
+    "category": "vocabulary",
+    "front": "pancakes",
+    "back": "tortitas",
+    "example": {
+      "en": "pancakes with honey",
+      "es": "tortitas con miel"
+    }
+  },
+  {
+    "id": "a1-m5-04-honey",
+    "category": "vocabulary",
+    "front": "honey",
+    "back": "miel",
+    "example": {
+      "en": "I like honey in my tea.",
+      "es": "Me gusta la miel en el té."
+    }
+  },
+  {
+    "id": "a1-m5-04-fruit-salad",
+    "category": "vocabulary",
+    "front": "fruit salad",
+    "back": "macedonia",
+    "example": {
+      "en": "a bowl of fruit salad",
+      "es": "un bol de macedonia"
+    }
+  },
+  {
+    "id": "a1-m5-04-olive-oil",
+    "category": "vocabulary",
+    "front": "olive oil",
+    "back": "aceite de oliva",
+    "example": {
+      "en": "toast with olive oil",
+      "es": "tostada con aceite de oliva"
+    }
+  },
+  {
+    "id": "a1-m5-04-grilled",
+    "category": "vocabulary",
+    "front": "grilled",
+    "back": "a la plancha",
+    "example": {
+      "en": "grilled fish",
+      "es": "pescado a la plancha"
+    }
+  },
+  {
+    "id": "a1-m5-04-soup",
+    "category": "vocabulary",
+    "front": "soup",
+    "back": "sopa",
+    "example": {
+      "en": "rice, fish and soup",
+      "es": "arroz, pescado y sopa"
+    }
+  },
+  {
+    "id": "a1-m5-04-savoury",
+    "category": "vocabulary",
+    "front": "savoury",
+    "back": "salado (no dulce)",
+    "example": {
+      "en": "a savoury breakfast",
+      "es": "un desayuno salado"
+    },
+    "hint": "No es \"sabroso\" (= tasty)."
+  },
+  {
+    "id": "a1-m5-04-sweet",
+    "category": "vocabulary",
+    "front": "sweet",
+    "back": "dulce",
+    "example": {
+      "en": "I don't like sweet breakfasts.",
+      "es": "No me gustan los desayunos dulces."
+    }
+  },
+  {
+    "id": "a1-m5-04-fried",
+    "category": "vocabulary",
+    "front": "fried",
+    "back": "frito",
+    "example": {
+      "en": "fried bread",
+      "es": "pan frito"
+    }
+  },
+  {
+    "id": "a1-m5-04-yoghurt",
+    "category": "vocabulary",
+    "front": "yoghurt",
+    "back": "yogur",
+    "example": {
+      "en": "yoghurt with honey",
+      "es": "yogur con miel"
+    }
+  },
+  {
+    "id": "a1-m5-04-cereal",
+    "category": "vocabulary",
+    "front": "cereal",
+    "back": "cereales",
+    "example": {
+      "en": "a bowl of cereal",
+      "es": "un bol de cereales"
+    }
+  },
+  {
+    "id": "a1-m5-04-plate",
+    "category": "vocabulary",
+    "front": "plate",
+    "back": "plato",
+    "example": {
+      "en": "a big plate of pancakes",
+      "es": "un plato grande de tortitas"
+    }
+  },
+  {
+    "id": "a1-m5-04-menu",
+    "category": "vocabulary",
+    "front": "menu",
+    "back": "carta, menú",
+    "example": {
+      "en": "Look at the menu.",
+      "es": "Mira la carta."
+    }
+  },
+  {
+    "id": "a1-m5-04-price",
+    "category": "vocabulary",
+    "front": "price",
+    "back": "precio",
+    "example": {
+      "en": "What's the price?",
+      "es": "¿Cuál es el precio?"
+    }
+  },
+  {
+    "id": "a1-m5-04-bill",
+    "category": "vocabulary",
+    "front": "bill",
+    "back": "cuenta (en un restaurante)",
+    "example": {
+      "en": "Can I have the bill, please?",
+      "es": "¿Me trae la cuenta, por favor?"
+    }
+  },
+  {
+    "id": "a1-m5-04-most-expensive",
+    "category": "vocabulary",
+    "front": "the most expensive",
+    "back": "el más caro",
+    "example": {
+      "en": "the most expensive item",
+      "es": "el artículo más caro"
+    }
+  },
+  {
+    "id": "a1-m5-04-cheapest",
+    "category": "vocabulary",
+    "front": "the cheapest",
+    "back": "el más barato",
+    "example": {
+      "en": "the cheapest drink",
+      "es": "la bebida más barata"
+    }
+  },
+  {
+    "id": "a1-m5-04-tasty",
+    "category": "vocabulary",
+    "front": "tasty",
+    "back": "sabroso, rico",
+    "example": {
+      "en": "This soup is very tasty.",
+      "es": "Esta sopa está muy rica."
+    }
+  }
+]

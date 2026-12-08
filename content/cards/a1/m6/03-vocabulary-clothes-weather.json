@@ -1,0 +1,318 @@
+[
+  {
+    "id": "a1-m6-03-t-shirt",
+    "category": "vocabulary",
+    "front": "T-shirt",
+    "back": "camiseta",
+    "example": {
+      "en": "a white T-shirt",
+      "es": "una camiseta blanca"
+    }
+  },
+  {
+    "id": "a1-m6-03-jeans",
+    "category": "vocabulary",
+    "front": "jeans",
+    "back": "vaqueros",
+    "example": {
+      "en": "These jeans are new.",
+      "es": "Estos vaqueros son nuevos."
+    },
+    "hint": "Siempre plural: ❌ a jean."
+  },
+  {
+    "id": "a1-m6-03-jacket",
+    "category": "vocabulary",
+    "front": "jacket",
+    "back": "chaqueta",
+    "example": {
+      "en": "a warm jacket",
+      "es": "una chaqueta de abrigo"
+    }
+  },
+  {
+    "id": "a1-m6-03-coat",
+    "category": "vocabulary",
+    "front": "coat",
+    "back": "abrigo",
+    "example": {
+      "en": "I'm wearing a coat because it's cold.",
+      "es": "Llevo abrigo porque hace frío."
+    }
+  },
+  {
+    "id": "a1-m6-03-jumper",
+    "category": "vocabulary",
+    "front": "jumper",
+    "back": "jersey",
+    "example": {
+      "en": "I've got a lot of jumpers.",
+      "es": "Tengo muchos jerséis."
+    }
+  },
+  {
+    "id": "a1-m6-03-scarf",
+    "category": "vocabulary",
+    "front": "scarf",
+    "back": "bufanda",
+    "example": {
+      "en": "a red scarf",
+      "es": "una bufanda roja"
+    }
+  },
+  {
+    "id": "a1-m6-03-boots",
+    "category": "vocabulary",
+    "front": "boots",
+    "back": "botas",
+    "example": {
+      "en": "brown boots",
+      "es": "botas marrones"
+    }
+  },
+  {
+    "id": "a1-m6-03-shoes",
+    "category": "vocabulary",
+    "front": "shoes",
+    "back": "zapatos",
+    "example": {
+      "en": "new shoes",
+      "es": "zapatos nuevos"
+    }
+  },
+  {
+    "id": "a1-m6-03-trousers",
+    "category": "vocabulary",
+    "front": "trousers",
+    "back": "pantalones",
+    "example": {
+      "en": "black trousers",
+      "es": "pantalones negros"
+    },
+    "hint": "Siempre plural."
+  },
+  {
+    "id": "a1-m6-03-dress",
+    "category": "vocabulary",
+    "front": "dress",
+    "back": "vestido",
+    "example": {
+      "en": "a blue dress",
+      "es": "un vestido azul"
+    }
+  },
+  {
+    "id": "a1-m6-03-hat",
+    "category": "vocabulary",
+    "front": "hat",
+    "back": "gorro, sombrero",
+    "example": {
+      "en": "He isn't wearing a hat.",
+      "es": "No lleva gorro."
+    }
+  },
+  {
+    "id": "a1-m6-03-shorts",
+    "category": "vocabulary",
+    "front": "shorts",
+    "back": "pantalón corto",
+    "example": {
+      "en": "In summer he wears shorts.",
+      "es": "En verano lleva pantalón corto."
+    }
+  },
+  {
+    "id": "a1-m6-03-clothes",
+    "category": "vocabulary",
+    "front": "clothes",
+    "back": "ropa",
+    "example": {
+      "en": "What clothes are you wearing?",
+      "es": "¿Qué ropa llevas?"
+    }
+  },
+  {
+    "id": "a1-m6-03-wear-vs-carry",
+    "category": "grammar",
+    "front": "«Lleva el abrigo puesto» / «Lleva el abrigo en el brazo»",
+    "back": "She's wearing a coat. / She's carrying a coat.",
+    "example": {
+      "en": "I'm wearing a jacket.",
+      "es": "Llevo puesta una chaqueta."
+    },
+    "hint": "wear = puesto; carry = cargando."
+  },
+  {
+    "id": "a1-m6-03-whats-the-weather",
+    "category": "grammar",
+    "front": "«¿Qué tiempo hace?»",
+    "back": "What's the weather like?",
+    "example": {
+      "en": "What's the weather like today?",
+      "es": "¿Qué tiempo hace hoy?"
+    }
+  },
+  {
+    "id": "a1-m6-03-sunny",
+    "category": "vocabulary",
+    "front": "It's sunny.",
+    "back": "Hace sol.",
+    "example": {
+      "en": "It's sunny today.",
+      "es": "Hoy hace sol."
+    },
+    "hint": "❌ It makes sun."
+  },
+  {
+    "id": "a1-m6-03-windy",
+    "category": "vocabulary",
+    "front": "It's windy.",
+    "back": "Hace viento.",
+    "example": {
+      "en": "It's very windy.",
+      "es": "Hace mucho viento."
+    }
+  },
+  {
+    "id": "a1-m6-03-cloudy",
+    "category": "vocabulary",
+    "front": "It's cloudy.",
+    "back": "Está nublado.",
+    "example": {
+      "en": "It's cloudy but warm.",
+      "es": "Está nublado pero hace buena temperatura."
+    }
+  },
+  {
+    "id": "a1-m6-03-hot",
+    "category": "vocabulary",
+    "front": "hot",
+    "back": "calor / caliente",
+    "example": {
+      "en": "It's hot in summer.",
+      "es": "En verano hace calor."
+    }
+  },
+  {
+    "id": "a1-m6-03-warm",
+    "category": "vocabulary",
+    "front": "warm",
+    "back": "templado, calorcito",
+    "example": {
+      "en": "It's warm today.",
+      "es": "Hoy hace buena temperatura."
+    }
+  },
+  {
+    "id": "a1-m6-03-cold-adj",
+    "category": "vocabulary",
+    "front": "cold",
+    "back": "frío",
+    "example": {
+      "en": "It's cold in winter.",
+      "es": "En invierno hace frío."
+    }
+  },
+  {
+    "id": "a1-m6-03-rain",
+    "category": "vocabulary",
+    "front": "rain",
+    "back": "lluvia",
+    "example": {
+      "en": "I love the rain.",
+      "es": "Me encanta la lluvia."
+    }
+  },
+  {
+    "id": "a1-m6-03-snow",
+    "category": "vocabulary",
+    "front": "snow",
+    "back": "nieve",
+    "example": {
+      "en": "There's a lot of snow.",
+      "es": "Hay mucha nieve."
+    }
+  },
+  {
+    "id": "a1-m6-03-weather",
+    "category": "vocabulary",
+    "front": "weather",
+    "back": "tiempo (atmosférico)",
+    "example": {
+      "en": "I love cold weather.",
+      "es": "Me encanta el frío."
+    }
+  },
+  {
+    "id": "a1-m6-03-spring",
+    "category": "vocabulary",
+    "front": "spring",
+    "back": "primavera",
+    "example": {
+      "en": "in spring",
+      "es": "en primavera"
+    },
+    "hint": "Estaciones en minúscula."
+  },
+  {
+    "id": "a1-m6-03-autumn",
+    "category": "vocabulary",
+    "front": "autumn",
+    "back": "otoño",
+    "example": {
+      "en": "in autumn",
+      "es": "en otoño"
+    },
+    "hint": "La n no suena: /ó-tum/."
+  },
+  {
+    "id": "a1-m6-03-winter",
+    "category": "vocabulary",
+    "front": "winter",
+    "back": "invierno",
+    "example": {
+      "en": "It's winter and it's snowing.",
+      "es": "Es invierno y está nevando."
+    }
+  },
+  {
+    "id": "a1-m6-03-season",
+    "category": "vocabulary",
+    "front": "season",
+    "back": "estación (del año)",
+    "example": {
+      "en": "What's your favourite season?",
+      "es": "¿Cuál es tu estación favorita?"
+    }
+  },
+  {
+    "id": "a1-m6-03-neck",
+    "category": "vocabulary",
+    "front": "neck",
+    "back": "cuello",
+    "example": {
+      "en": "a scarf around my neck",
+      "es": "una bufanda al cuello"
+    }
+  },
+  {
+    "id": "a1-m6-03-ears",
+    "category": "vocabulary",
+    "front": "ears",
+    "back": "orejas",
+    "example": {
+      "en": "His ears are very cold!",
+      "es": "¡Tiene las orejas heladas!"
+    }
+  },
+  {
+    "id": "a1-m6-03-to-look-at",
+    "category": "verbs",
+    "front": "to look at",
+    "back": "mirar",
+    "example": {
+      "en": "Look at the words.",
+      "es": "Mira las palabras."
+    }
+  }
+]

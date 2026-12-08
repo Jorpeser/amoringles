@@ -1,0 +1,247 @@
+[
+  {
+    "id": "a1-m3-01-there-is",
+    "category": "grammar",
+    "front": "___ a lamp on the desk.",
+    "back": "There's (There is)",
+    "example": {
+      "en": "There's a lamp on the desk.",
+      "es": "Hay una lámpara en el escritorio."
+    }
+  },
+  {
+    "id": "a1-m3-01-there-are",
+    "category": "grammar",
+    "front": "___ two windows.",
+    "back": "There are",
+    "example": {
+      "en": "There are two windows.",
+      "es": "Hay dos ventanas."
+    },
+    "hint": "❌ There is two windows."
+  },
+  {
+    "id": "a1-m3-01-there-isnt",
+    "category": "grammar",
+    "front": "___ a garage. (negativa)",
+    "back": "There isn't",
+    "example": {
+      "en": "There isn't a garage.",
+      "es": "No hay garaje."
+    }
+  },
+  {
+    "id": "a1-m3-01-there-arent",
+    "category": "grammar",
+    "front": "___ any chairs. (negativa)",
+    "back": "There aren't",
+    "example": {
+      "en": "There aren't any chairs.",
+      "es": "No hay sillas."
+    }
+  },
+  {
+    "id": "a1-m3-01-is-there",
+    "category": "grammar",
+    "front": "___ a park near here?",
+    "back": "Is there",
+    "example": {
+      "en": "Is there a park near here?",
+      "es": "¿Hay un parque cerca?"
+    }
+  },
+  {
+    "id": "a1-m3-01-are-there",
+    "category": "grammar",
+    "front": "___ any questions?",
+    "back": "Are there",
+    "example": {
+      "en": "Are there any questions?",
+      "es": "¿Hay preguntas?"
+    }
+  },
+  {
+    "id": "a1-m3-01-yes-there-is",
+    "category": "grammar",
+    "front": "Is there a bank here? — Yes, ___.",
+    "back": "there is",
+    "example": {
+      "en": "Yes, there is.",
+      "es": "Sí, hay."
+    }
+  },
+  {
+    "id": "a1-m3-01-hay-lampara",
+    "category": "grammar",
+    "front": "«Hay una lámpara.»",
+    "back": "There's a lamp.",
+    "example": {
+      "en": "There's a lamp next to the bed.",
+      "es": "Hay una lámpara al lado de la cama."
+    },
+    "hint": "❌ Is a lamp."
+  },
+  {
+    "id": "a1-m3-01-some",
+    "category": "grammar",
+    "front": "There are ___ apples. (afirmativa)",
+    "back": "some",
+    "example": {
+      "en": "There are some apples in the bowl.",
+      "es": "Hay manzanas en el cuenco."
+    }
+  },
+  {
+    "id": "a1-m3-01-any-negative",
+    "category": "grammar",
+    "front": "We haven't got ___ bread.",
+    "back": "any",
+    "example": {
+      "en": "We haven't got any bread.",
+      "es": "No tenemos pan."
+    },
+    "hint": "Negativa → any"
+  },
+  {
+    "id": "a1-m3-01-any-question",
+    "category": "grammar",
+    "front": "Is there ___ coffee?",
+    "back": "any",
+    "example": {
+      "en": "Is there any coffee?",
+      "es": "¿Hay café?"
+    },
+    "hint": "Pregunta → any"
+  },
+  {
+    "id": "a1-m3-01-in",
+    "category": "grammar",
+    "front": "The keys are ___ my bag. (dentro)",
+    "back": "in",
+    "example": {
+      "en": "The keys are in my bag.",
+      "es": "Las llaves están en mi bolso."
+    }
+  },
+  {
+    "id": "a1-m3-01-on",
+    "category": "grammar",
+    "front": "The lamp is ___ the table. (encima)",
+    "back": "on",
+    "example": {
+      "en": "The lamp is on the table.",
+      "es": "La lámpara está en la mesa."
+    },
+    "hint": "❌ in the table"
+  },
+  {
+    "id": "a1-m3-01-under",
+    "category": "grammar",
+    "front": "under",
+    "back": "debajo de",
+    "example": {
+      "en": "There's a box under the bed.",
+      "es": "Hay una caja debajo de la cama."
+    }
+  },
+  {
+    "id": "a1-m3-01-next-to",
+    "category": "grammar",
+    "front": "next to",
+    "back": "al lado de",
+    "example": {
+      "en": "The bathroom is next to the kitchen.",
+      "es": "El baño está al lado de la cocina."
+    }
+  },
+  {
+    "id": "a1-m3-01-between",
+    "category": "grammar",
+    "front": "between",
+    "back": "entre (dos cosas)",
+    "example": {
+      "en": "The desk is between the bed and the window.",
+      "es": "El escritorio está entre la cama y la ventana."
+    }
+  },
+  {
+    "id": "a1-m3-01-bread",
+    "category": "vocabulary",
+    "front": "bread",
+    "back": "pan",
+    "example": {
+      "en": "We haven't got any bread.",
+      "es": "No tenemos pan."
+    }
+  },
+  {
+    "id": "a1-m3-01-coffee",
+    "category": "vocabulary",
+    "front": "coffee",
+    "back": "café",
+    "example": {
+      "en": "Is there any coffee?",
+      "es": "¿Hay café?"
+    }
+  },
+  {
+    "id": "a1-m3-01-cheese",
+    "category": "vocabulary",
+    "front": "cheese",
+    "back": "queso",
+    "example": {
+      "en": "There's some cheese in the fridge.",
+      "es": "Hay queso en la nevera."
+    }
+  },
+  {
+    "id": "a1-m3-01-bowl",
+    "category": "vocabulary",
+    "front": "bowl",
+    "back": "cuenco, bol",
+    "example": {
+      "en": "The apples are in the bowl.",
+      "es": "Las manzanas están en el bol."
+    }
+  },
+  {
+    "id": "a1-m3-01-mirror",
+    "category": "vocabulary",
+    "front": "mirror",
+    "back": "espejo",
+    "example": {
+      "en": "There's a mirror next to the door.",
+      "es": "Hay un espejo al lado de la puerta."
+    }
+  },
+  {
+    "id": "a1-m3-01-near-here",
+    "category": "vocabulary",
+    "front": "near here",
+    "back": "cerca de aquí",
+    "example": {
+      "en": "Is there a bank near here?",
+      "es": "¿Hay un banco cerca de aquí?"
+    }
+  },
+  {
+    "id": "a1-m3-01-to-put-in-order",
+    "category": "verbs",
+    "front": "to put in order",
+    "back": "ordenar",
+    "example": {
+      "en": "Put the words in order to make a sentence.",
+      "es": "Ordena las palabras para formar una frase."
+    }
+  },
+  {
+    "id": "a1-m3-01-to-make",
+    "category": "verbs",
+    "front": "to make",
+    "back": "hacer, formar",
+    "example": {
+      "en": "Make a sentence.",
+      "es": "Forma una frase."
+    }
+  }
+]

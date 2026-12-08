@@ -1,0 +1,259 @@
+[
+  {
+    "id": "a1-m6-02-i-was",
+    "category": "grammar",
+    "front": "I ___ at home yesterday.",
+    "back": "was",
+    "example": {
+      "en": "I was at home yesterday.",
+      "es": "Ayer estaba en casa."
+    },
+    "hint": "❌ I were."
+  },
+  {
+    "id": "a1-m6-02-they-were",
+    "category": "grammar",
+    "front": "They ___ at the cinema last night.",
+    "back": "were",
+    "example": {
+      "en": "They were at the cinema last night.",
+      "es": "Anoche estaban en el cine."
+    }
+  },
+  {
+    "id": "a1-m6-02-she-was",
+    "category": "grammar",
+    "front": "She ___ tired.",
+    "back": "was",
+    "example": {
+      "en": "She was tired after work.",
+      "es": "Estaba cansada después del trabajo."
+    },
+    "hint": "he/she/it → was"
+  },
+  {
+    "id": "a1-m6-02-wasnt",
+    "category": "grammar",
+    "front": "She ___ happy. (negativa)",
+    "back": "wasn't",
+    "example": {
+      "en": "She wasn't happy about the news.",
+      "es": "No estaba contenta con la noticia."
+    }
+  },
+  {
+    "id": "a1-m6-02-werent",
+    "category": "grammar",
+    "front": "We ___ at school. (negativa)",
+    "back": "weren't",
+    "example": {
+      "en": "We weren't at school yesterday.",
+      "es": "Ayer no estábamos en el colegio."
+    }
+  },
+  {
+    "id": "a1-m6-02-were-you",
+    "category": "grammar",
+    "front": "___ you at the party?",
+    "back": "Were",
+    "example": {
+      "en": "Were you at the party on Saturday?",
+      "es": "¿Estuviste en la fiesta el sábado?"
+    },
+    "hint": "❌ Was you…?"
+  },
+  {
+    "id": "a1-m6-02-yes-i-was",
+    "category": "grammar",
+    "front": "Were you tired? — Yes, I ___.",
+    "back": "was",
+    "example": {
+      "en": "Yes, I was.",
+      "es": "Sí."
+    }
+  },
+  {
+    "id": "a1-m6-02-there-was",
+    "category": "grammar",
+    "front": "«Había un castillo.»",
+    "back": "There was a castle.",
+    "example": {
+      "en": "There was an old castle in the town.",
+      "es": "Había un castillo antiguo en el pueblo."
+    }
+  },
+  {
+    "id": "a1-m6-02-there-were",
+    "category": "grammar",
+    "front": "«Había dos perros.»",
+    "back": "There were two dogs.",
+    "example": {
+      "en": "There were two dogs in the garden.",
+      "es": "Había dos perros en el jardín."
+    },
+    "hint": "❌ There was two dogs."
+  },
+  {
+    "id": "a1-m6-02-there-wasnt",
+    "category": "grammar",
+    "front": "___ any milk. (negativa, pasado)",
+    "back": "There wasn't",
+    "example": {
+      "en": "There wasn't any milk this morning.",
+      "es": "No había leche esta mañana."
+    }
+  },
+  {
+    "id": "a1-m6-02-a-lot-of-people",
+    "category": "grammar",
+    "front": "There ___ a lot of people.",
+    "back": "were",
+    "example": {
+      "en": "There were a lot of people at the concert.",
+      "es": "Había mucha gente en el concierto."
+    },
+    "hint": "people es plural."
+  },
+  {
+    "id": "a1-m6-02-present-to-past",
+    "category": "grammar",
+    "front": "I am busy today. → (ayer)",
+    "back": "I was busy yesterday.",
+    "example": {
+      "en": "They are at school today. → They were at school yesterday.",
+      "es": "Hoy están en el colegio. → Ayer estaban en el colegio."
+    }
+  },
+  {
+    "id": "a1-m6-02-ago",
+    "category": "grammar",
+    "front": "«hace dos años»",
+    "back": "two years ago",
+    "example": {
+      "en": "I was in London two years ago.",
+      "es": "Estuve en Londres hace dos años."
+    },
+    "hint": "ago va detrás: ❌ ago two years."
+  },
+  {
+    "id": "a1-m6-02-yesterday",
+    "category": "vocabulary",
+    "front": "yesterday",
+    "back": "ayer",
+    "example": {
+      "en": "Where were you yesterday?",
+      "es": "¿Dónde estabas ayer?"
+    }
+  },
+  {
+    "id": "a1-m6-02-last-night",
+    "category": "vocabulary",
+    "front": "last night",
+    "back": "anoche",
+    "example": {
+      "en": "It was cold last night.",
+      "es": "Anoche hacía frío."
+    }
+  },
+  {
+    "id": "a1-m6-02-last-weekend",
+    "category": "vocabulary",
+    "front": "last weekend",
+    "back": "el fin de semana pasado",
+    "example": {
+      "en": "Where were you last weekend?",
+      "es": "¿Dónde estuviste el fin de semana pasado?"
+    }
+  },
+  {
+    "id": "a1-m6-02-news",
+    "category": "vocabulary",
+    "front": "news",
+    "back": "noticias",
+    "example": {
+      "en": "The news was good.",
+      "es": "La noticia era buena."
+    },
+    "hint": "Incontable y en singular."
+  },
+  {
+    "id": "a1-m6-02-trip",
+    "category": "vocabulary",
+    "front": "trip",
+    "back": "viaje",
+    "example": {
+      "en": "We were tired after the trip.",
+      "es": "Estábamos cansados después del viaje."
+    }
+  },
+  {
+    "id": "a1-m6-02-castle",
+    "category": "vocabulary",
+    "front": "castle",
+    "back": "castillo",
+    "example": {
+      "en": "an old castle",
+      "es": "un castillo antiguo"
+    }
+  },
+  {
+    "id": "a1-m6-02-town",
+    "category": "vocabulary",
+    "front": "town",
+    "back": "pueblo, ciudad pequeña",
+    "example": {
+      "en": "a small town",
+      "es": "un pueblo pequeño"
+    }
+  },
+  {
+    "id": "a1-m6-02-concert",
+    "category": "vocabulary",
+    "front": "concert",
+    "back": "concierto",
+    "example": {
+      "en": "a rock concert",
+      "es": "un concierto de rock"
+    }
+  },
+  {
+    "id": "a1-m6-02-storm",
+    "category": "vocabulary",
+    "front": "storm",
+    "back": "tormenta",
+    "example": {
+      "en": "There was a storm yesterday.",
+      "es": "Ayer hubo una tormenta."
+    }
+  },
+  {
+    "id": "a1-m6-02-happy",
+    "category": "vocabulary",
+    "front": "happy",
+    "back": "contento, feliz",
+    "example": {
+      "en": "We were very happy.",
+      "es": "Estábamos muy contentos."
+    }
+  },
+  {
+    "id": "a1-m6-02-tired",
+    "category": "vocabulary",
+    "front": "tired",
+    "back": "cansado",
+    "example": {
+      "en": "I was tired last night.",
+      "es": "Anoche estaba cansado."
+    }
+  },
+  {
+    "id": "a1-m6-02-to-feel",
+    "category": "verbs",
+    "front": "to feel",
+    "back": "sentirse",
+    "example": {
+      "en": "How do you feel today?",
+      "es": "¿Cómo te sientes hoy?"
+    }
+  }
+]

@@ -1,0 +1,164 @@
+[
+  {
+    "id": "a1-m5-05-would-you-like-to",
+    "category": "grammar",
+    "front": "«¿Te gustaría venir a mi fiesta?»",
+    "back": "Would you like to come to my party?",
+    "example": {
+      "en": "Would you like to have breakfast with me?",
+      "es": "¿Te gustaría desayunar conmigo?"
+    },
+    "hint": "❌ Would you like come…?"
+  },
+  {
+    "id": "a1-m5-05-would-like-thing-action",
+    "category": "grammar",
+    "front": "Would you like ___ coffee? / Would you like ___ come?",
+    "back": "a / to",
+    "example": {
+      "en": "Would you like a coffee? Would you like to come?",
+      "es": "¿Quieres un café? ¿Quieres venir?"
+    },
+    "hint": "Cosa: + nombre. Acción: + to + verbo."
+  },
+  {
+    "id": "a1-m5-05-on-at-at",
+    "category": "grammar",
+    "front": "my party ___ Saturday ___ 6pm ___ my house",
+    "back": "on · at · at",
+    "example": {
+      "en": "My party is on Saturday at 6pm at my house.",
+      "es": "Mi fiesta es el sábado a las 6 en mi casa."
+    }
+  },
+  {
+    "id": "a1-m5-05-party",
+    "category": "vocabulary",
+    "front": "party",
+    "back": "fiesta",
+    "example": {
+      "en": "my birthday party",
+      "es": "mi fiesta de cumpleaños"
+    }
+  },
+  {
+    "id": "a1-m5-05-invitation",
+    "category": "vocabulary",
+    "front": "invitation",
+    "back": "invitación",
+    "example": {
+      "en": "Write an invitation.",
+      "es": "Escribe una invitación."
+    }
+  },
+  {
+    "id": "a1-m5-05-note",
+    "category": "vocabulary",
+    "front": "note",
+    "back": "nota",
+    "example": {
+      "en": "a short note",
+      "es": "una nota corta"
+    }
+  },
+  {
+    "id": "a1-m5-05-greeting",
+    "category": "vocabulary",
+    "front": "greeting",
+    "back": "saludo",
+    "example": {
+      "en": "Start with a greeting: Hi Marta,",
+      "es": "Empieza con un saludo: Hi Marta,"
+    }
+  },
+  {
+    "id": "a1-m5-05-see-you-soon",
+    "category": "vocabulary",
+    "front": "See you soon,",
+    "back": "¡Hasta pronto!",
+    "example": {
+      "en": "See you soon, Elena",
+      "es": "Hasta pronto, Elena"
+    }
+  },
+  {
+    "id": "a1-m5-05-see-you-there",
+    "category": "vocabulary",
+    "front": "See you there!",
+    "back": "¡Nos vemos allí!",
+    "example": {
+      "en": "It starts at 6. See you there!",
+      "es": "Empieza a las 6. ¡Nos vemos allí!"
+    }
+  },
+  {
+    "id": "a1-m5-05-there-will-be",
+    "category": "vocabulary",
+    "front": "There will be…",
+    "back": "Habrá…",
+    "example": {
+      "en": "There will be pizza and music!",
+      "es": "¡Habrá pizza y música!"
+    }
+  },
+  {
+    "id": "a1-m5-05-music",
+    "category": "vocabulary",
+    "front": "music",
+    "back": "música",
+    "example": {
+      "en": "I love music.",
+      "es": "Me encanta la música."
+    }
+  },
+  {
+    "id": "a1-m5-05-picnic",
+    "category": "vocabulary",
+    "front": "picnic",
+    "back": "pícnic",
+    "example": {
+      "en": "a picnic in the park",
+      "es": "un pícnic en el parque"
+    }
+  },
+  {
+    "id": "a1-m5-05-to-come",
+    "category": "verbs",
+    "front": "to come",
+    "back": "venir",
+    "example": {
+      "en": "Can you come to my party?",
+      "es": "¿Puedes venir a mi fiesta?"
+    }
+  },
+  {
+    "id": "a1-m5-05-to-invite",
+    "category": "verbs",
+    "front": "to invite",
+    "back": "invitar",
+    "example": {
+      "en": "I'd like to invite you to my party.",
+      "es": "Me gustaría invitarte a mi fiesta."
+    }
+  },
+  {
+    "id": "a1-m5-05-reply",
+    "category": "vocabulary",
+    "front": "reply",
+    "back": "respuesta",
+    "example": {
+      "en": "Circle the best reply.",
+      "es": "Rodea la mejor respuesta."
+    }
+  },
+  {
+    "id": "a1-m5-05-part",
+    "category": "vocabulary",
+    "front": "part",
+    "back": "parte",
+    "example": {
+      "en": "the four parts of a note",
+      "es": "las cuatro partes de una nota"
+    }
+  }
+]

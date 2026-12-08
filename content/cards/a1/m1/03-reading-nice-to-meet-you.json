@@ -1,0 +1,277 @@
+[
+  {
+    "id": "a1-m1-03-i-live-in",
+    "category": "vocabulary",
+    "front": "I live in…",
+    "back": "Vivo en…",
+    "example": {
+      "en": "I'm from Seville, but I live in Madrid.",
+      "es": "Soy de Sevilla, pero vivo en Madrid."
+    },
+    "hint": "from = origen; live in = donde vives ahora."
+  },
+  {
+    "id": "a1-m1-03-ive-got",
+    "category": "vocabulary",
+    "front": "I've got…",
+    "back": "Tengo… (posesión)",
+    "example": {
+      "en": "I've got one brother.",
+      "es": "Tengo un hermano."
+    }
+  },
+  {
+    "id": "a1-m1-03-brother",
+    "category": "vocabulary",
+    "front": "brother",
+    "back": "hermano",
+    "example": {
+      "en": "He's my brother.",
+      "es": "Es mi hermano."
+    }
+  },
+  {
+    "id": "a1-m1-03-sister",
+    "category": "vocabulary",
+    "front": "sister",
+    "back": "hermana",
+    "example": {
+      "en": "My sister is a nurse.",
+      "es": "Mi hermana es enfermera."
+    }
+  },
+  {
+    "id": "a1-m1-03-married",
+    "category": "vocabulary",
+    "front": "married",
+    "back": "casado / casada",
+    "example": {
+      "en": "Tom is married.",
+      "es": "Tom está casado."
+    }
+  },
+  {
+    "id": "a1-m1-03-wife",
+    "category": "vocabulary",
+    "front": "wife",
+    "back": "esposa, mujer",
+    "example": {
+      "en": "She's my wife. She's Italian.",
+      "es": "Es mi mujer. Es italiana."
+    }
+  },
+  {
+    "id": "a1-m1-03-children",
+    "category": "vocabulary",
+    "front": "children",
+    "back": "hijos / niños",
+    "example": {
+      "en": "I've got two children.",
+      "es": "Tengo dos hijos."
+    },
+    "hint": "Plural irregular de child."
+  },
+  {
+    "id": "a1-m1-03-chef",
+    "category": "vocabulary",
+    "front": "chef",
+    "back": "cocinero / cocinera",
+    "example": {
+      "en": "Tom is a chef.",
+      "es": "Tom es cocinero."
+    },
+    "hint": "Suena /shef/."
+  },
+  {
+    "id": "a1-m1-03-subject",
+    "category": "vocabulary",
+    "front": "subject",
+    "back": "asignatura",
+    "example": {
+      "en": "English is my subject.",
+      "es": "El inglés es mi asignatura."
+    }
+  },
+  {
+    "id": "a1-m1-03-free-time",
+    "category": "vocabulary",
+    "front": "free time",
+    "back": "tiempo libre",
+    "example": {
+      "en": "In my free time, I love music.",
+      "es": "En mi tiempo libre, me encanta la música."
+    }
+  },
+  {
+    "id": "a1-m1-03-the-weekend",
+    "category": "vocabulary",
+    "front": "the weekend",
+    "back": "el fin de semana",
+    "example": {
+      "en": "I'm at home at the weekend.",
+      "es": "Estoy en casa el fin de semana."
+    }
+  },
+  {
+    "id": "a1-m1-03-to-live",
+    "category": "verbs",
+    "front": "to live",
+    "back": "vivir",
+    "example": {
+      "en": "I live in Madrid.",
+      "es": "Vivo en Madrid."
+    }
+  },
+  {
+    "id": "a1-m1-03-to-like",
+    "category": "verbs",
+    "front": "to like",
+    "back": "gustar",
+    "example": {
+      "en": "I like music.",
+      "es": "Me gusta la música."
+    },
+    "hint": "Al revés que en español: I like it = me gusta."
+  },
+  {
+    "id": "a1-m1-03-to-love",
+    "category": "verbs",
+    "front": "to love",
+    "back": "encantar / querer",
+    "example": {
+      "en": "I love the weekend!",
+      "es": "¡Me encanta el fin de semana!"
+    }
+  },
+  {
+    "id": "a1-m1-03-to-find",
+    "category": "verbs",
+    "front": "to find",
+    "back": "encontrar",
+    "example": {
+      "en": "Find a word in the text.",
+      "es": "Encuentra una palabra en el texto."
+    }
+  },
+  {
+    "id": "a1-m1-03-to-cross-out",
+    "category": "verbs",
+    "front": "to cross out",
+    "back": "tachar",
+    "example": {
+      "en": "Cross out the wrong word.",
+      "es": "Tacha la palabra incorrecta."
+    }
+  },
+  {
+    "id": "a1-m1-03-be-careful",
+    "category": "vocabulary",
+    "front": "Be careful!",
+    "back": "¡Ten cuidado!",
+    "example": {
+      "en": "Be careful: some sentences are almost true!",
+      "es": "Cuidado: ¡algunas frases son casi verdad!"
+    }
+  },
+  {
+    "id": "a1-m1-03-true",
+    "category": "vocabulary",
+    "front": "true",
+    "back": "verdadero",
+    "example": {
+      "en": "Write T (true) or F (false).",
+      "es": "Escribe T (verdadero) o F (falso)."
+    }
+  },
+  {
+    "id": "a1-m1-03-false",
+    "category": "vocabulary",
+    "front": "false",
+    "back": "falso",
+    "example": {
+      "en": "Is it true or false?",
+      "es": "¿Es verdadero o falso?"
+    }
+  },
+  {
+    "id": "a1-m1-03-wrong",
+    "category": "vocabulary",
+    "front": "wrong",
+    "back": "incorrecto, equivocado",
+    "example": {
+      "en": "Cross out each wrong word.",
+      "es": "Tacha cada palabra incorrecta."
+    }
+  },
+  {
+    "id": "a1-m1-03-question",
+    "category": "vocabulary",
+    "front": "question",
+    "back": "pregunta",
+    "example": {
+      "en": "Read the questions first.",
+      "es": "Lee primero las preguntas."
+    }
+  },
+  {
+    "id": "a1-m1-03-meaning",
+    "category": "vocabulary",
+    "front": "meaning",
+    "back": "significado",
+    "example": {
+      "en": "Match each word to its meaning.",
+      "es": "Une cada palabra con su significado."
+    }
+  },
+  {
+    "id": "a1-m1-03-phrase",
+    "category": "vocabulary",
+    "front": "phrase",
+    "back": "expresión (varias palabras)",
+    "example": {
+      "en": "Find a word or phrase in the text.",
+      "es": "Encuentra una palabra o expresión en el texto."
+    },
+    "hint": "Falso amigo: \"frase\" es sentence."
+  },
+  {
+    "id": "a1-m1-03-text",
+    "category": "vocabulary",
+    "front": "text",
+    "back": "texto",
+    "example": {
+      "en": "Read the two texts.",
+      "es": "Lee los dos textos."
+    }
+  },
+  {
+    "id": "a1-m1-03-summary",
+    "category": "vocabulary",
+    "front": "summary",
+    "back": "resumen",
+    "example": {
+      "en": "This summary has six mistakes.",
+      "es": "Este resumen tiene seis errores."
+    }
+  },
+  {
+    "id": "a1-m1-03-model",
+    "category": "vocabulary",
+    "front": "model",
+    "back": "modelo",
+    "example": {
+      "en": "Use the texts as a model.",
+      "es": "Usa los textos como modelo."
+    }
+  },
+  {
+    "id": "a1-m1-03-above",
+    "category": "vocabulary",
+    "front": "above",
+    "back": "encima / arriba",
+    "example": {
+      "en": "Write the correct word above it.",
+      "es": "Escribe la palabra correcta encima."
+    }
+  }
+]

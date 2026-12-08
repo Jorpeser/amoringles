@@ -1,0 +1,451 @@
+[
+  {
+    "id": "a1-m1-01-to-be",
+    "category": "verbs",
+    "front": "to be",
+    "back": "ser / estar",
+    "example": {
+      "en": "I'm a student. I'm tired.",
+      "es": "Soy estudiante. Estoy cansado."
+    }
+  },
+  {
+    "id": "a1-m1-01-i-am",
+    "category": "grammar",
+    "front": "I ___ a student.",
+    "back": "am",
+    "example": {
+      "en": "I'm a student.",
+      "es": "Soy estudiante."
+    },
+    "hint": "am solo con I."
+  },
+  {
+    "id": "a1-m1-01-she-is",
+    "category": "grammar",
+    "front": "She ___ from Colombia.",
+    "back": "is",
+    "example": {
+      "en": "She's from Colombia.",
+      "es": "Es de Colombia."
+    }
+  },
+  {
+    "id": "a1-m1-01-they-are",
+    "category": "grammar",
+    "front": "They ___ at school.",
+    "back": "are",
+    "example": {
+      "en": "They're at school.",
+      "es": "Están en el colegio."
+    }
+  },
+  {
+    "id": "a1-m1-01-we-arent",
+    "category": "grammar",
+    "front": "We ___ busy. (negativa)",
+    "back": "aren't",
+    "example": {
+      "en": "We aren't busy today.",
+      "es": "Hoy no estamos ocupados."
+    }
+  },
+  {
+    "id": "a1-m1-01-im-not",
+    "category": "grammar",
+    "front": "I ___ tired. (negativa)",
+    "back": "'m not",
+    "example": {
+      "en": "I'm not tired.",
+      "es": "No estoy cansado."
+    },
+    "hint": "\"amn't\" no existe."
+  },
+  {
+    "id": "a1-m1-01-she-isnt",
+    "category": "grammar",
+    "front": "She ___ a doctor. (negativa)",
+    "back": "isn't",
+    "example": {
+      "en": "She isn't a doctor. She's a nurse.",
+      "es": "No es médica. Es enfermera."
+    }
+  },
+  {
+    "id": "a1-m1-01-are-you",
+    "category": "grammar",
+    "front": "___ you ready?",
+    "back": "Are",
+    "example": {
+      "en": "Are you ready?",
+      "es": "¿Estás listo?"
+    }
+  },
+  {
+    "id": "a1-m1-01-is-he",
+    "category": "grammar",
+    "front": "___ he your brother?",
+    "back": "Is",
+    "example": {
+      "en": "Is he your brother?",
+      "es": "¿Es tu hermano?"
+    }
+  },
+  {
+    "id": "a1-m1-01-yes-i-am",
+    "category": "grammar",
+    "front": "Are you tired? — Yes, I ___.",
+    "back": "am",
+    "example": {
+      "en": "Yes, I am.",
+      "es": "Sí."
+    },
+    "hint": "Nunca \"Yes, I'm\"."
+  },
+  {
+    "id": "a1-m1-01-no-she-isnt",
+    "category": "grammar",
+    "front": "Is she a doctor? — No, she ___.",
+    "back": "isn't",
+    "example": {
+      "en": "No, she isn't.",
+      "es": "No."
+    }
+  },
+  {
+    "id": "a1-m1-01-how-old",
+    "category": "grammar",
+    "front": "How old ___ you?",
+    "back": "are",
+    "example": {
+      "en": "How old are you?",
+      "es": "¿Cuántos años tienes?"
+    }
+  },
+  {
+    "id": "a1-m1-01-age",
+    "category": "grammar",
+    "front": "«Tengo 25 años.»",
+    "back": "I'm 25.",
+    "example": {
+      "en": "I'm 25 years old.",
+      "es": "Tengo 25 años."
+    },
+    "hint": "❌ I have 25 years."
+  },
+  {
+    "id": "a1-m1-01-profession",
+    "category": "grammar",
+    "front": "«Soy estudiante.»",
+    "back": "I'm a student.",
+    "example": {
+      "en": "She's a nurse.",
+      "es": "Es enfermera."
+    },
+    "hint": "❌ I am student."
+  },
+  {
+    "id": "a1-m1-01-weather",
+    "category": "grammar",
+    "front": "«Hace frío.»",
+    "back": "It's cold.",
+    "example": {
+      "en": "It's cold today.",
+      "es": "Hoy hace frío."
+    },
+    "hint": "❌ Is cold."
+  },
+  {
+    "id": "a1-m1-01-subject",
+    "category": "grammar",
+    "front": "«Estoy cansado.»",
+    "back": "I'm tired.",
+    "example": {
+      "en": "We're tired.",
+      "es": "Estamos cansados."
+    },
+    "hint": "❌ Am tired."
+  },
+  {
+    "id": "a1-m1-01-you",
+    "category": "grammar",
+    "front": "you",
+    "back": "tú / usted / vosotros / ustedes",
+    "example": {
+      "en": "You're late!",
+      "es": "¡Llegas tarde!"
+    }
+  },
+  {
+    "id": "a1-m1-01-contraction-they-are",
+    "category": "grammar",
+    "front": "they are →",
+    "back": "they're",
+    "example": {
+      "en": "They're very happy.",
+      "es": "Están muy contentos."
+    }
+  },
+  {
+    "id": "a1-m1-01-contraction-he-is",
+    "category": "grammar",
+    "front": "he is →",
+    "back": "he's",
+    "example": {
+      "en": "He's my brother.",
+      "es": "Es mi hermano."
+    }
+  },
+  {
+    "id": "a1-m1-01-contraction-you-are-not",
+    "category": "grammar",
+    "front": "you are not →",
+    "back": "you aren't",
+    "example": {
+      "en": "You aren't late.",
+      "es": "No llegas tarde."
+    }
+  },
+  {
+    "id": "a1-m1-01-to-write",
+    "category": "verbs",
+    "front": "to write",
+    "back": "escribir",
+    "example": {
+      "en": "Write the correct sentence.",
+      "es": "Escribe la frase correcta."
+    }
+  },
+  {
+    "id": "a1-m1-01-to-complete",
+    "category": "verbs",
+    "front": "to complete",
+    "back": "completar",
+    "example": {
+      "en": "Complete the table.",
+      "es": "Completa la tabla."
+    }
+  },
+  {
+    "id": "a1-m1-01-to-match",
+    "category": "verbs",
+    "front": "to match",
+    "back": "unir / emparejar",
+    "example": {
+      "en": "Match the questions to the answers.",
+      "es": "Une las preguntas con las respuestas."
+    }
+  },
+  {
+    "id": "a1-m1-01-to-circle",
+    "category": "verbs",
+    "front": "to circle",
+    "back": "rodear con un círculo",
+    "example": {
+      "en": "Circle the correct option.",
+      "es": "Rodea la opción correcta."
+    }
+  },
+  {
+    "id": "a1-m1-01-to-draw",
+    "category": "verbs",
+    "front": "to draw",
+    "back": "dibujar / trazar",
+    "example": {
+      "en": "Draw a line from each word to its ending.",
+      "es": "Traza una línea de cada palabra a su final."
+    }
+  },
+  {
+    "id": "a1-m1-01-to-translate",
+    "category": "verbs",
+    "front": "to translate",
+    "back": "traducir",
+    "example": {
+      "en": "Translate the sentences into English.",
+      "es": "Traduce las frases al inglés."
+    }
+  },
+  {
+    "id": "a1-m1-01-to-answer",
+    "category": "verbs",
+    "front": "to answer",
+    "back": "responder / contestar",
+    "example": {
+      "en": "Answer the questions.",
+      "es": "Responde a las preguntas."
+    }
+  },
+  {
+    "id": "a1-m1-01-to-use",
+    "category": "verbs",
+    "front": "to use",
+    "back": "usar",
+    "example": {
+      "en": "Use short forms.",
+      "es": "Usa formas contraídas."
+    }
+  },
+  {
+    "id": "a1-m1-01-to-check",
+    "category": "verbs",
+    "front": "to check",
+    "back": "comprobar / corregir",
+    "example": {
+      "en": "Check the answer key.",
+      "es": "Comprueba las soluciones."
+    }
+  },
+  {
+    "id": "a1-m1-01-sentence",
+    "category": "vocabulary",
+    "front": "sentence",
+    "back": "frase / oración",
+    "example": {
+      "en": "Each sentence has one mistake.",
+      "es": "Cada frase tiene un error."
+    }
+  },
+  {
+    "id": "a1-m1-01-word",
+    "category": "vocabulary",
+    "front": "word",
+    "back": "palabra",
+    "example": {
+      "en": "Write one word in each gap.",
+      "es": "Escribe una palabra en cada hueco."
+    }
+  },
+  {
+    "id": "a1-m1-01-gap",
+    "category": "vocabulary",
+    "front": "gap",
+    "back": "hueco",
+    "example": {
+      "en": "Write one word in each gap.",
+      "es": "Escribe una palabra en cada hueco."
+    }
+  },
+  {
+    "id": "a1-m1-01-mistake",
+    "category": "vocabulary",
+    "front": "mistake",
+    "back": "error, fallo",
+    "example": {
+      "en": "Each sentence has one mistake.",
+      "es": "Cada frase tiene un error."
+    },
+    "hint": "No es \"mistaque\": /mis-TÉIK/."
+  },
+  {
+    "id": "a1-m1-01-answer-noun",
+    "category": "vocabulary",
+    "front": "answer",
+    "back": "respuesta",
+    "example": {
+      "en": "Match the questions to the answers.",
+      "es": "Une las preguntas con las respuestas."
+    },
+    "hint": "También es verbo: to answer."
+  },
+  {
+    "id": "a1-m1-01-box",
+    "category": "vocabulary",
+    "front": "box",
+    "back": "casilla / recuadro / caja",
+    "example": {
+      "en": "Write your score in the box.",
+      "es": "Escribe tu puntuación en la casilla."
+    }
+  },
+  {
+    "id": "a1-m1-01-table",
+    "category": "vocabulary",
+    "front": "table",
+    "back": "tabla / mesa",
+    "example": {
+      "en": "Complete the table.",
+      "es": "Completa la tabla."
+    }
+  },
+  {
+    "id": "a1-m1-01-line",
+    "category": "vocabulary",
+    "front": "line",
+    "back": "línea",
+    "example": {
+      "en": "Draw a line.",
+      "es": "Traza una línea."
+    }
+  },
+  {
+    "id": "a1-m1-01-letter",
+    "category": "vocabulary",
+    "front": "letter",
+    "back": "letra / carta",
+    "example": {
+      "en": "One letter in each box.",
+      "es": "Una letra en cada casilla."
+    }
+  },
+  {
+    "id": "a1-m1-01-option",
+    "category": "vocabulary",
+    "front": "option",
+    "back": "opción",
+    "example": {
+      "en": "Circle the correct option.",
+      "es": "Rodea la opción correcta."
+    }
+  },
+  {
+    "id": "a1-m1-01-correct",
+    "category": "vocabulary",
+    "front": "correct",
+    "back": "correcto",
+    "example": {
+      "en": "Write the correct sentence.",
+      "es": "Escribe la frase correcta."
+    }
+  },
+  {
+    "id": "a1-m1-01-each",
+    "category": "vocabulary",
+    "front": "each",
+    "back": "cada",
+    "example": {
+      "en": "Each sentence has one mistake.",
+      "es": "Cada frase tiene un error."
+    }
+  },
+  {
+    "id": "a1-m1-01-answer-key",
+    "category": "vocabulary",
+    "front": "answer key",
+    "back": "solucionario, las soluciones",
+    "example": {
+      "en": "Check the answer key.",
+      "es": "Comprueba las soluciones."
+    }
+  },
+  {
+    "id": "a1-m1-01-score",
+    "category": "vocabulary",
+    "front": "score",
+    "back": "puntuación",
+    "example": {
+      "en": "Write your score in the box.",
+      "es": "Escribe tu puntuación en la casilla."
+    }
+  },
+  {
+    "id": "a1-m1-01-short-form",
+    "category": "vocabulary",
+    "front": "short form",
+    "back": "forma contraída",
+    "example": {
+      "en": "Use short forms: I'm, you're, he's.",
+      "es": "Usa formas contraídas: I'm, you're, he's."
+    }
+  }
+]

@@ -1,0 +1,278 @@
+[
+  {
+    "id": "a1-m2-05-hair",
+    "category": "vocabulary",
+    "front": "hair",
+    "back": "pelo",
+    "example": {
+      "en": "She's got long brown hair.",
+      "es": "Tiene el pelo largo y castaño."
+    },
+    "hint": "Siempre en singular: ❌ hairs."
+  },
+  {
+    "id": "a1-m2-05-eyes",
+    "category": "vocabulary",
+    "front": "eyes",
+    "back": "ojos",
+    "example": {
+      "en": "He's got blue eyes.",
+      "es": "Tiene los ojos azules."
+    },
+    "hint": "Suena /áis/."
+  },
+  {
+    "id": "a1-m2-05-long",
+    "category": "vocabulary",
+    "front": "long",
+    "back": "largo",
+    "example": {
+      "en": "long black hair",
+      "es": "pelo largo y negro"
+    }
+  },
+  {
+    "id": "a1-m2-05-short",
+    "category": "vocabulary",
+    "front": "short",
+    "back": "corto / bajo",
+    "example": {
+      "en": "short hair · a short man",
+      "es": "pelo corto · un hombre bajo"
+    }
+  },
+  {
+    "id": "a1-m2-05-blonde",
+    "category": "vocabulary",
+    "front": "blonde",
+    "back": "rubio",
+    "example": {
+      "en": "She's got blonde hair.",
+      "es": "Es rubia."
+    }
+  },
+  {
+    "id": "a1-m2-05-tall",
+    "category": "vocabulary",
+    "front": "tall",
+    "back": "alto",
+    "example": {
+      "en": "He's quite tall.",
+      "es": "Es bastante alto."
+    }
+  },
+  {
+    "id": "a1-m2-05-kind",
+    "category": "vocabulary",
+    "front": "kind",
+    "back": "amable",
+    "example": {
+      "en": "She's very kind.",
+      "es": "Es muy amable."
+    },
+    "hint": "Suena /káind/."
+  },
+  {
+    "id": "a1-m2-05-shy",
+    "category": "vocabulary",
+    "front": "shy",
+    "back": "tímido",
+    "example": {
+      "en": "He's a bit shy.",
+      "es": "Es un poco tímido."
+    }
+  },
+  {
+    "id": "a1-m2-05-generous",
+    "category": "vocabulary",
+    "front": "generous",
+    "back": "generoso",
+    "example": {
+      "en": "My aunt is very generous.",
+      "es": "Mi tía es muy generosa."
+    }
+  },
+  {
+    "id": "a1-m2-05-strict",
+    "category": "vocabulary",
+    "front": "strict",
+    "back": "estricto",
+    "example": {
+      "en": "My father is strict but fair.",
+      "es": "Mi padre es estricto pero justo."
+    }
+  },
+  {
+    "id": "a1-m2-05-fair",
+    "category": "vocabulary",
+    "front": "fair",
+    "back": "justo",
+    "example": {
+      "en": "Our teacher is fair.",
+      "es": "Nuestro profesor es justo."
+    }
+  },
+  {
+    "id": "a1-m2-05-calm",
+    "category": "vocabulary",
+    "front": "calm",
+    "back": "tranquilo",
+    "example": {
+      "en": "My mother is very calm.",
+      "es": "Mi madre es muy tranquila."
+    },
+    "hint": "La l no suena: /kam/."
+  },
+  {
+    "id": "a1-m2-05-disorganised",
+    "category": "vocabulary",
+    "front": "disorganised",
+    "back": "desorganizado",
+    "example": {
+      "en": "She's a bit disorganised.",
+      "es": "Es un poco desorganizada."
+    }
+  },
+  {
+    "id": "a1-m2-05-very",
+    "category": "vocabulary",
+    "front": "very",
+    "back": "muy",
+    "example": {
+      "en": "She's very funny.",
+      "es": "Es muy divertida."
+    }
+  },
+  {
+    "id": "a1-m2-05-quite",
+    "category": "vocabulary",
+    "front": "quite",
+    "back": "bastante",
+    "example": {
+      "en": "He's quite tall.",
+      "es": "Es bastante alto."
+    },
+    "hint": "Suena /kuáit/; no confundir con quiet."
+  },
+  {
+    "id": "a1-m2-05-a-bit",
+    "category": "vocabulary",
+    "front": "a bit",
+    "back": "un poco",
+    "example": {
+      "en": "He's a bit shy.",
+      "es": "Es un poco tímido."
+    },
+    "hint": "Delante del adjetivo: ❌ shy a bit."
+  },
+  {
+    "id": "a1-m2-05-but",
+    "category": "vocabulary",
+    "front": "but",
+    "back": "pero",
+    "example": {
+      "en": "He's kind but a bit shy.",
+      "es": "Es amable pero un poco tímido."
+    }
+  },
+  {
+    "id": "a1-m2-05-also",
+    "category": "vocabulary",
+    "front": "also",
+    "back": "también",
+    "example": {
+      "en": "She's also a bit disorganised.",
+      "es": "También es un poco desorganizada."
+    }
+  },
+  {
+    "id": "a1-m2-05-best-friend",
+    "category": "vocabulary",
+    "front": "best friend",
+    "back": "mejor amigo / amiga",
+    "example": {
+      "en": "This is my best friend, Julia.",
+      "es": "Esta es mi mejor amiga, Julia."
+    }
+  },
+  {
+    "id": "a1-m2-05-voice",
+    "category": "vocabulary",
+    "front": "voice",
+    "back": "voz",
+    "example": {
+      "en": "She's got a beautiful voice.",
+      "es": "Tiene una voz preciosa."
+    }
+  },
+  {
+    "id": "a1-m2-05-beautiful",
+    "category": "vocabulary",
+    "front": "beautiful",
+    "back": "precioso, bonito",
+    "example": {
+      "en": "a beautiful voice",
+      "es": "una voz preciosa"
+    }
+  },
+  {
+    "id": "a1-m2-05-twins",
+    "category": "vocabulary",
+    "front": "twins",
+    "back": "gemelos",
+    "example": {
+      "en": "They're twins.",
+      "es": "Son gemelos."
+    }
+  },
+  {
+    "id": "a1-m2-05-to-dance",
+    "category": "verbs",
+    "front": "to dance",
+    "back": "bailar",
+    "example": {
+      "en": "She loves dancing.",
+      "es": "Le encanta bailar."
+    }
+  },
+  {
+    "id": "a1-m2-05-to-look-the-same",
+    "category": "verbs",
+    "front": "to look the same",
+    "back": "parecerse",
+    "example": {
+      "en": "They're twins, but they don't look the same.",
+      "es": "Son gemelos, pero no se parecen."
+    }
+  },
+  {
+    "id": "a1-m2-05-to-join",
+    "category": "verbs",
+    "front": "to join",
+    "back": "unir",
+    "example": {
+      "en": "Join the sentences with and.",
+      "es": "Une las frases con and."
+    }
+  },
+  {
+    "id": "a1-m2-05-to-choose",
+    "category": "verbs",
+    "front": "to choose",
+    "back": "elegir",
+    "example": {
+      "en": "Choose a person you know.",
+      "es": "Elige a una persona que conozcas."
+    }
+  },
+  {
+    "id": "a1-m2-05-pair",
+    "category": "vocabulary",
+    "front": "pair",
+    "back": "par, pareja",
+    "example": {
+      "en": "Join each pair of sentences.",
+      "es": "Une cada par de frases."
+    }
+  }
+]

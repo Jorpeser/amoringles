@@ -1,0 +1,311 @@
+[
+  {
+    "id": "a1-m3-02-can-swim",
+    "category": "grammar",
+    "front": "«Sé nadar.»",
+    "back": "I can swim.",
+    "example": {
+      "en": "I can swim, but I can't cook.",
+      "es": "Sé nadar, pero no sé cocinar."
+    }
+  },
+  {
+    "id": "a1-m3-02-she-can",
+    "category": "grammar",
+    "front": "She ___ swim.",
+    "back": "can",
+    "example": {
+      "en": "She can swim.",
+      "es": "Sabe nadar."
+    },
+    "hint": "❌ She cans swim."
+  },
+  {
+    "id": "a1-m3-02-can-no-to",
+    "category": "grammar",
+    "front": "I can ___ French. (speak)",
+    "back": "speak",
+    "example": {
+      "en": "I can speak French.",
+      "es": "Hablo francés."
+    },
+    "hint": "Sin to: ❌ can to speak."
+  },
+  {
+    "id": "a1-m3-02-cant",
+    "category": "grammar",
+    "front": "She ___ cook. (negativa)",
+    "back": "can't",
+    "example": {
+      "en": "She can't cook.",
+      "es": "No sabe cocinar."
+    },
+    "hint": "Suena /kant/, vocal larga."
+  },
+  {
+    "id": "a1-m3-02-can-you",
+    "category": "grammar",
+    "front": "___ you play the guitar?",
+    "back": "Can",
+    "example": {
+      "en": "Can you play the guitar?",
+      "es": "¿Sabes tocar la guitarra?"
+    },
+    "hint": "❌ Do you can…?"
+  },
+  {
+    "id": "a1-m3-02-can-i",
+    "category": "grammar",
+    "front": "«¿Puedo abrir la ventana?»",
+    "back": "Can I open the window?",
+    "example": {
+      "en": "Can I open the window, please?",
+      "es": "¿Puedo abrir la ventana, por favor?"
+    }
+  },
+  {
+    "id": "a1-m3-02-yes-of-course",
+    "category": "grammar",
+    "front": "Can I use your phone? — Yes, of course you ___.",
+    "back": "can",
+    "example": {
+      "en": "Yes, of course you can.",
+      "es": "Sí, claro."
+    }
+  },
+  {
+    "id": "a1-m3-02-imperative",
+    "category": "grammar",
+    "front": "«Abre la ventana.»",
+    "back": "Open the window.",
+    "example": {
+      "en": "Open the window, please.",
+      "es": "Abre la ventana, por favor."
+    },
+    "hint": "Imperativo: el verbo sin sujeto."
+  },
+  {
+    "id": "a1-m3-02-dont",
+    "category": "grammar",
+    "front": "«No fumes.»",
+    "back": "Don't smoke.",
+    "example": {
+      "en": "Don't smoke here.",
+      "es": "No fumes aquí."
+    },
+    "hint": "❌ No smoke."
+  },
+  {
+    "id": "a1-m3-02-dont-be",
+    "category": "grammar",
+    "front": "«No seas tímido.»",
+    "back": "Don't be shy.",
+    "example": {
+      "en": "Don't be shy!",
+      "es": "¡No seas tímido!"
+    },
+    "hint": "❌ Don't shy."
+  },
+  {
+    "id": "a1-m3-02-be-quiet",
+    "category": "grammar",
+    "front": "«¡Silencio!»",
+    "back": "Be quiet!",
+    "example": {
+      "en": "Be quiet, please.",
+      "es": "Silencio, por favor."
+    }
+  },
+  {
+    "id": "a1-m3-02-should",
+    "category": "grammar",
+    "front": "You should open the window. → (imperativo)",
+    "back": "Open the window.",
+    "example": {
+      "en": "You shouldn't run. → Don't run.",
+      "es": "No deberías correr. → No corras."
+    },
+    "hint": "should = deberías"
+  },
+  {
+    "id": "a1-m3-02-to-swim",
+    "category": "verbs",
+    "front": "to swim",
+    "back": "nadar",
+    "example": {
+      "en": "I can swim.",
+      "es": "Sé nadar."
+    }
+  },
+  {
+    "id": "a1-m3-02-to-play",
+    "category": "verbs",
+    "front": "to play",
+    "back": "jugar / tocar (instrumento)",
+    "example": {
+      "en": "Can you play the guitar?",
+      "es": "¿Sabes tocar la guitarra?"
+    }
+  },
+  {
+    "id": "a1-m3-02-to-speak",
+    "category": "verbs",
+    "front": "to speak",
+    "back": "hablar (un idioma)",
+    "example": {
+      "en": "She can speak French.",
+      "es": "Habla francés."
+    }
+  },
+  {
+    "id": "a1-m3-02-to-ride",
+    "category": "verbs",
+    "front": "to ride a bike",
+    "back": "montar en bici",
+    "example": {
+      "en": "I can't ride a bike.",
+      "es": "No sé montar en bici."
+    }
+  },
+  {
+    "id": "a1-m3-02-to-smoke",
+    "category": "verbs",
+    "front": "to smoke",
+    "back": "fumar",
+    "example": {
+      "en": "No smoking.",
+      "es": "Prohibido fumar."
+    }
+  },
+  {
+    "id": "a1-m3-02-to-turn-off",
+    "category": "verbs",
+    "front": "to turn off",
+    "back": "apagar",
+    "example": {
+      "en": "Turn off your phone.",
+      "es": "Apaga el móvil."
+    }
+  },
+  {
+    "id": "a1-m3-02-to-run",
+    "category": "verbs",
+    "front": "to run",
+    "back": "correr",
+    "example": {
+      "en": "Don't run in the corridor.",
+      "es": "No corras por el pasillo."
+    }
+  },
+  {
+    "id": "a1-m3-02-to-touch",
+    "category": "verbs",
+    "front": "to touch",
+    "back": "tocar (con la mano)",
+    "example": {
+      "en": "Don't touch that!",
+      "es": "¡No toques eso!"
+    },
+    "hint": "Tocar un instrumento es play."
+  },
+  {
+    "id": "a1-m3-02-to-rewrite",
+    "category": "verbs",
+    "front": "to rewrite",
+    "back": "reescribir",
+    "example": {
+      "en": "Rewrite each sentence as an order.",
+      "es": "Reescribe cada frase como una orden."
+    }
+  },
+  {
+    "id": "a1-m3-02-please",
+    "category": "vocabulary",
+    "front": "please",
+    "back": "por favor",
+    "example": {
+      "en": "Open the door, please.",
+      "es": "Abre la puerta, por favor."
+    }
+  },
+  {
+    "id": "a1-m3-02-sorry",
+    "category": "vocabulary",
+    "front": "Sorry.",
+    "back": "Lo siento. / Perdón.",
+    "example": {
+      "en": "No, sorry, you can't.",
+      "es": "No, lo siento, no puedes."
+    }
+  },
+  {
+    "id": "a1-m3-02-of-course",
+    "category": "vocabulary",
+    "front": "of course",
+    "back": "claro, por supuesto",
+    "example": {
+      "en": "Of course you can!",
+      "es": "¡Claro que puedes!"
+    }
+  },
+  {
+    "id": "a1-m3-02-corridor",
+    "category": "vocabulary",
+    "front": "corridor",
+    "back": "pasillo",
+    "example": {
+      "en": "Don't run in the corridor.",
+      "es": "No corras por el pasillo."
+    }
+  },
+  {
+    "id": "a1-m3-02-computer",
+    "category": "vocabulary",
+    "front": "computer",
+    "back": "ordenador",
+    "example": {
+      "en": "Can we use the computers?",
+      "es": "¿Podemos usar los ordenadores?"
+    }
+  },
+  {
+    "id": "a1-m3-02-sad",
+    "category": "vocabulary",
+    "front": "sad",
+    "back": "triste",
+    "example": {
+      "en": "Don't be sad.",
+      "es": "No estés triste."
+    }
+  },
+  {
+    "id": "a1-m3-02-sign",
+    "category": "vocabulary",
+    "front": "sign",
+    "back": "cartel, señal",
+    "example": {
+      "en": "Match each sign to the instruction.",
+      "es": "Une cada cartel con la instrucción."
+    }
+  },
+  {
+    "id": "a1-m3-02-rule",
+    "category": "vocabulary",
+    "front": "rule",
+    "back": "norma, regla",
+    "example": {
+      "en": "Write three rules for a classroom.",
+      "es": "Escribe tres normas para una clase."
+    }
+  },
+  {
+    "id": "a1-m3-02-instruction",
+    "category": "vocabulary",
+    "front": "instruction",
+    "back": "instrucción",
+    "example": {
+      "en": "Read the instructions first.",
+      "es": "Lee primero las instrucciones."
+    }
+  }
+]

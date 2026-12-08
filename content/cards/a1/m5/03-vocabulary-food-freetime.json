@@ -1,0 +1,269 @@
+[
+  {
+    "id": "a1-m5-03-fruit",
+    "category": "vocabulary",
+    "front": "fruit",
+    "back": "fruta",
+    "example": {
+      "en": "I eat a lot of fruit.",
+      "es": "Como mucha fruta."
+    }
+  },
+  {
+    "id": "a1-m5-03-orange",
+    "category": "vocabulary",
+    "front": "orange",
+    "back": "naranja",
+    "example": {
+      "en": "an orange · orange juice",
+      "es": "una naranja · zumo de naranja"
+    },
+    "hint": "Suena /ó-rinch/."
+  },
+  {
+    "id": "a1-m5-03-meat",
+    "category": "vocabulary",
+    "front": "meat",
+    "back": "carne",
+    "example": {
+      "en": "I don't eat meat.",
+      "es": "No como carne."
+    }
+  },
+  {
+    "id": "a1-m5-03-fish",
+    "category": "vocabulary",
+    "front": "fish",
+    "back": "pescado / pez",
+    "example": {
+      "en": "I hate fish!",
+      "es": "¡Odio el pescado!"
+    }
+  },
+  {
+    "id": "a1-m5-03-chicken",
+    "category": "vocabulary",
+    "front": "chicken",
+    "back": "pollo",
+    "example": {
+      "en": "some chicken with rice",
+      "es": "pollo con arroz"
+    }
+  },
+  {
+    "id": "a1-m5-03-drinks",
+    "category": "vocabulary",
+    "front": "drinks",
+    "back": "bebidas",
+    "example": {
+      "en": "food and drinks",
+      "es": "comida y bebidas"
+    }
+  },
+  {
+    "id": "a1-m5-03-juice",
+    "category": "vocabulary",
+    "front": "juice",
+    "back": "zumo",
+    "example": {
+      "en": "a glass of orange juice",
+      "es": "un vaso de zumo de naranja"
+    },
+    "hint": "Suena /yus/, una sílaba."
+  },
+  {
+    "id": "a1-m5-03-tea",
+    "category": "vocabulary",
+    "front": "tea",
+    "back": "té",
+    "example": {
+      "en": "a cup of tea",
+      "es": "una taza de té"
+    }
+  },
+  {
+    "id": "a1-m5-03-carrot",
+    "category": "vocabulary",
+    "front": "carrot",
+    "back": "zanahoria",
+    "example": {
+      "en": "Carrots are orange.",
+      "es": "Las zanahorias son naranjas."
+    }
+  },
+  {
+    "id": "a1-m5-03-pasta",
+    "category": "vocabulary",
+    "front": "pasta",
+    "back": "pasta",
+    "example": {
+      "en": "I love pasta.",
+      "es": "Me encanta la pasta."
+    }
+  },
+  {
+    "id": "a1-m5-03-food",
+    "category": "vocabulary",
+    "front": "food",
+    "back": "comida",
+    "example": {
+      "en": "What's your favourite food?",
+      "es": "¿Cuál es tu comida favorita?"
+    }
+  },
+  {
+    "id": "a1-m5-03-play-football",
+    "category": "grammar",
+    "front": "___ football / tennis / chess",
+    "back": "play",
+    "example": {
+      "en": "I play football on Saturdays.",
+      "es": "Juego al fútbol los sábados."
+    },
+    "hint": "play: pelota o tablero."
+  },
+  {
+    "id": "a1-m5-03-go-swimming",
+    "category": "grammar",
+    "front": "___ swimming / cycling / shopping",
+    "back": "go",
+    "example": {
+      "en": "She goes swimming twice a week.",
+      "es": "Va a nadar dos veces por semana."
+    },
+    "hint": "go: actividades en -ing."
+  },
+  {
+    "id": "a1-m5-03-do-yoga",
+    "category": "grammar",
+    "front": "___ yoga / exercise / karate",
+    "back": "do",
+    "example": {
+      "en": "We do yoga in the park.",
+      "es": "Hacemos yoga en el parque."
+    },
+    "hint": "do: ejercicio sin pelota."
+  },
+  {
+    "id": "a1-m5-03-play-the-guitar",
+    "category": "grammar",
+    "front": "«tocar la guitarra»",
+    "back": "play the guitar",
+    "example": {
+      "en": "I play the piano.",
+      "es": "Toco el piano."
+    },
+    "hint": "Instrumentos con the; deportes sin the."
+  },
+  {
+    "id": "a1-m5-03-what-do-you-do",
+    "category": "grammar",
+    "front": "«¿Qué haces en tu tiempo libre?»",
+    "back": "What do you do in your free time?",
+    "example": {
+      "en": "What do you do at the weekend?",
+      "es": "¿Qué haces el fin de semana?"
+    }
+  },
+  {
+    "id": "a1-m5-03-football",
+    "category": "vocabulary",
+    "front": "football",
+    "back": "fútbol",
+    "example": {
+      "en": "Do you play football?",
+      "es": "¿Juegas al fútbol?"
+    }
+  },
+  {
+    "id": "a1-m5-03-tennis",
+    "category": "vocabulary",
+    "front": "tennis",
+    "back": "tenis",
+    "example": {
+      "en": "I play tennis with my cousin.",
+      "es": "Juego al tenis con mi primo."
+    }
+  },
+  {
+    "id": "a1-m5-03-chess",
+    "category": "vocabulary",
+    "front": "chess",
+    "back": "ajedrez",
+    "example": {
+      "en": "He plays chess with his grandfather.",
+      "es": "Juega al ajedrez con su abuelo."
+    }
+  },
+  {
+    "id": "a1-m5-03-cycling",
+    "category": "vocabulary",
+    "front": "cycling",
+    "back": "ciclismo, ir en bici",
+    "example": {
+      "en": "I go cycling on Sundays.",
+      "es": "Voy en bici los domingos."
+    }
+  },
+  {
+    "id": "a1-m5-03-exercise",
+    "category": "vocabulary",
+    "front": "exercise",
+    "back": "ejercicio",
+    "example": {
+      "en": "I never do exercise.",
+      "es": "Nunca hago ejercicio."
+    }
+  },
+  {
+    "id": "a1-m5-03-sport",
+    "category": "vocabulary",
+    "front": "sport",
+    "back": "deporte",
+    "example": {
+      "en": "Do you play any sport?",
+      "es": "¿Haces algún deporte?"
+    }
+  },
+  {
+    "id": "a1-m5-03-twice-a-week",
+    "category": "vocabulary",
+    "front": "twice a week",
+    "back": "dos veces por semana",
+    "example": {
+      "en": "I go swimming twice a week.",
+      "es": "Voy a nadar dos veces por semana."
+    },
+    "hint": "once = una vez"
+  },
+  {
+    "id": "a1-m5-03-to-win",
+    "category": "verbs",
+    "front": "to win",
+    "back": "ganar (un juego)",
+    "example": {
+      "en": "He always wins!",
+      "es": "¡Siempre gana!"
+    }
+  },
+  {
+    "id": "a1-m5-03-to-prefer",
+    "category": "verbs",
+    "front": "to prefer",
+    "back": "preferir",
+    "example": {
+      "en": "I prefer sleeping on the sofa.",
+      "es": "Prefiero dormir en el sofá."
+    }
+  },
+  {
+    "id": "a1-m5-03-to-shop",
+    "category": "verbs",
+    "front": "to go shopping",
+    "back": "ir de compras",
+    "example": {
+      "en": "We go shopping on Saturdays.",
+      "es": "Vamos de compras los sábados."
+    }
+  }
+]

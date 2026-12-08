@@ -1,0 +1,397 @@
+[
+  {
+    "id": "a1-m3-03-bedroom",
+    "category": "vocabulary",
+    "front": "bedroom",
+    "back": "dormitorio",
+    "example": {
+      "en": "There's a bed in the bedroom.",
+      "es": "Hay una cama en el dormitorio."
+    }
+  },
+  {
+    "id": "a1-m3-03-bed",
+    "category": "vocabulary",
+    "front": "bed",
+    "back": "cama",
+    "example": {
+      "en": "My bed is next to the window.",
+      "es": "Mi cama está al lado de la ventana."
+    }
+  },
+  {
+    "id": "a1-m3-03-wardrobe",
+    "category": "vocabulary",
+    "front": "wardrobe",
+    "back": "armario (ropero)",
+    "example": {
+      "en": "a big wardrobe",
+      "es": "un armario grande"
+    }
+  },
+  {
+    "id": "a1-m3-03-living-room",
+    "category": "vocabulary",
+    "front": "living room",
+    "back": "salón",
+    "example": {
+      "en": "The sofa is in the living room.",
+      "es": "El sofá está en el salón."
+    }
+  },
+  {
+    "id": "a1-m3-03-armchair",
+    "category": "vocabulary",
+    "front": "armchair",
+    "back": "sillón",
+    "example": {
+      "en": "an old armchair",
+      "es": "un sillón viejo"
+    },
+    "hint": "arm + chair: silla con brazos."
+  },
+  {
+    "id": "a1-m3-03-kitchen",
+    "category": "vocabulary",
+    "front": "kitchen",
+    "back": "cocina (habitación)",
+    "example": {
+      "en": "The kitchen is small.",
+      "es": "La cocina es pequeña."
+    }
+  },
+  {
+    "id": "a1-m3-03-oven",
+    "category": "vocabulary",
+    "front": "oven",
+    "back": "horno",
+    "example": {
+      "en": "a new oven",
+      "es": "un horno nuevo"
+    },
+    "hint": "Suena /á-ven/."
+  },
+  {
+    "id": "a1-m3-03-fridge",
+    "category": "vocabulary",
+    "front": "fridge",
+    "back": "nevera",
+    "example": {
+      "en": "an old fridge",
+      "es": "una nevera vieja"
+    }
+  },
+  {
+    "id": "a1-m3-03-bathroom",
+    "category": "vocabulary",
+    "front": "bathroom",
+    "back": "baño",
+    "example": {
+      "en": "There isn't a bath in the bathroom.",
+      "es": "No hay bañera en el baño."
+    }
+  },
+  {
+    "id": "a1-m3-03-shower",
+    "category": "vocabulary",
+    "front": "shower",
+    "back": "ducha",
+    "example": {
+      "en": "There's only a shower.",
+      "es": "Solo hay ducha."
+    }
+  },
+  {
+    "id": "a1-m3-03-bath",
+    "category": "vocabulary",
+    "front": "bath",
+    "back": "bañera",
+    "example": {
+      "en": "Is there a bath?",
+      "es": "¿Hay bañera?"
+    }
+  },
+  {
+    "id": "a1-m3-03-shelf",
+    "category": "vocabulary",
+    "front": "shelf",
+    "back": "estante, estantería",
+    "example": {
+      "en": "The books are on the shelf.",
+      "es": "Los libros están en la estantería."
+    },
+    "hint": "Plural: shelves."
+  },
+  {
+    "id": "a1-m3-03-garden",
+    "category": "vocabulary",
+    "front": "garden",
+    "back": "jardín",
+    "example": {
+      "en": "There's a small garden.",
+      "es": "Hay un jardín pequeño."
+    }
+  },
+  {
+    "id": "a1-m3-03-garage",
+    "category": "vocabulary",
+    "front": "garage",
+    "back": "garaje",
+    "example": {
+      "en": "There isn't a garage.",
+      "es": "No hay garaje."
+    }
+  },
+  {
+    "id": "a1-m3-03-floor",
+    "category": "vocabulary",
+    "front": "floor",
+    "back": "suelo / planta",
+    "example": {
+      "en": "My flat is on the second floor.",
+      "es": "Mi piso está en la segunda planta."
+    }
+  },
+  {
+    "id": "a1-m3-03-flat",
+    "category": "vocabulary",
+    "front": "flat",
+    "back": "piso, apartamento",
+    "example": {
+      "en": "My flat is small.",
+      "es": "Mi piso es pequeño."
+    }
+  },
+  {
+    "id": "a1-m3-03-furniture",
+    "category": "vocabulary",
+    "front": "furniture",
+    "back": "muebles, mobiliario",
+    "example": {
+      "en": "There's some old furniture.",
+      "es": "Hay algunos muebles viejos."
+    },
+    "hint": "Incontable: ❌ furnitures. Un mueble: a piece of furniture."
+  },
+  {
+    "id": "a1-m3-03-post-office",
+    "category": "vocabulary",
+    "front": "post office",
+    "back": "oficina de correos",
+    "example": {
+      "en": "You buy stamps at the post office.",
+      "es": "Compras sellos en correos."
+    }
+  },
+  {
+    "id": "a1-m3-03-chemists",
+    "category": "vocabulary",
+    "front": "chemist's",
+    "back": "farmacia",
+    "example": {
+      "en": "There's a chemist's next to my building.",
+      "es": "Hay una farmacia al lado de mi edificio."
+    }
+  },
+  {
+    "id": "a1-m3-03-bakery",
+    "category": "vocabulary",
+    "front": "bakery",
+    "back": "panadería",
+    "example": {
+      "en": "You buy bread at the bakery.",
+      "es": "Compras pan en la panadería."
+    }
+  },
+  {
+    "id": "a1-m3-03-library",
+    "category": "vocabulary",
+    "front": "library",
+    "back": "biblioteca",
+    "example": {
+      "en": "You borrow books at the library.",
+      "es": "Tomas libros prestados en la biblioteca."
+    },
+    "hint": "Falso amigo: librería = bookshop."
+  },
+  {
+    "id": "a1-m3-03-bookshop",
+    "category": "vocabulary",
+    "front": "bookshop",
+    "back": "librería",
+    "example": {
+      "en": "You buy books at the bookshop.",
+      "es": "Compras libros en la librería."
+    }
+  },
+  {
+    "id": "a1-m3-03-park",
+    "category": "vocabulary",
+    "front": "park",
+    "back": "parque",
+    "example": {
+      "en": "the park near my house",
+      "es": "el parque cerca de mi casa"
+    }
+  },
+  {
+    "id": "a1-m3-03-shopping-centre",
+    "category": "vocabulary",
+    "front": "shopping centre",
+    "back": "centro comercial",
+    "example": {
+      "en": "many shops in one shopping centre",
+      "es": "muchas tiendas en un centro comercial"
+    }
+  },
+  {
+    "id": "a1-m3-03-supermarket",
+    "category": "vocabulary",
+    "front": "supermarket",
+    "back": "supermercado",
+    "example": {
+      "en": "Is there a supermarket near here?",
+      "es": "¿Hay un supermercado cerca de aquí?"
+    }
+  },
+  {
+    "id": "a1-m3-03-bank",
+    "category": "vocabulary",
+    "front": "bank",
+    "back": "banco",
+    "example": {
+      "en": "The bank is next to the park.",
+      "es": "El banco está al lado del parque."
+    }
+  },
+  {
+    "id": "a1-m3-03-shop",
+    "category": "vocabulary",
+    "front": "shop",
+    "back": "tienda",
+    "example": {
+      "en": "There are some shops near here.",
+      "es": "Hay algunas tiendas cerca de aquí."
+    }
+  },
+  {
+    "id": "a1-m3-03-building",
+    "category": "vocabulary",
+    "front": "building",
+    "back": "edificio",
+    "example": {
+      "en": "an old building",
+      "es": "un edificio viejo"
+    }
+  },
+  {
+    "id": "a1-m3-03-stamp",
+    "category": "vocabulary",
+    "front": "stamp",
+    "back": "sello",
+    "example": {
+      "en": "Two stamps, please.",
+      "es": "Dos sellos, por favor."
+    }
+  },
+  {
+    "id": "a1-m3-03-medicine",
+    "category": "vocabulary",
+    "front": "medicine",
+    "back": "medicina",
+    "example": {
+      "en": "You buy medicine at the chemist's.",
+      "es": "Compras medicinas en la farmacia."
+    }
+  },
+  {
+    "id": "a1-m3-03-can-you-repeat",
+    "category": "vocabulary",
+    "front": "Can you repeat that, please?",
+    "back": "¿Puedes repetirlo, por favor?",
+    "example": {
+      "en": "Sorry, can you repeat that, please?",
+      "es": "Perdona, ¿puedes repetirlo, por favor?"
+    }
+  },
+  {
+    "id": "a1-m3-03-what-does-mean",
+    "category": "vocabulary",
+    "front": "What does \"…\" mean?",
+    "back": "¿Qué significa \"…\"?",
+    "example": {
+      "en": "What does \"furniture\" mean?",
+      "es": "¿Qué significa \"furniture\"?"
+    }
+  },
+  {
+    "id": "a1-m3-03-i-dont-understand",
+    "category": "vocabulary",
+    "front": "I don't understand.",
+    "back": "No entiendo.",
+    "example": {
+      "en": "Sorry, I don't understand.",
+      "es": "Perdona, no entiendo."
+    }
+  },
+  {
+    "id": "a1-m3-03-to-buy",
+    "category": "verbs",
+    "front": "to buy",
+    "back": "comprar",
+    "example": {
+      "en": "You buy bread at the bakery.",
+      "es": "Compras pan en la panadería."
+    }
+  },
+  {
+    "id": "a1-m3-03-to-borrow",
+    "category": "verbs",
+    "front": "to borrow",
+    "back": "tomar prestado",
+    "example": {
+      "en": "Can I borrow your pen?",
+      "es": "¿Me prestas tu boli?"
+    }
+  },
+  {
+    "id": "a1-m3-03-to-relax",
+    "category": "verbs",
+    "front": "to relax",
+    "back": "relajarse",
+    "example": {
+      "en": "I relax in the park.",
+      "es": "Me relajo en el parque."
+    }
+  },
+  {
+    "id": "a1-m3-03-to-repeat",
+    "category": "verbs",
+    "front": "to repeat",
+    "back": "repetir",
+    "example": {
+      "en": "Repeat the sentence.",
+      "es": "Repite la frase."
+    }
+  },
+  {
+    "id": "a1-m3-03-to-understand",
+    "category": "verbs",
+    "front": "to understand",
+    "back": "entender",
+    "example": {
+      "en": "I don't understand the question.",
+      "es": "No entiendo la pregunta."
+    }
+  },
+  {
+    "id": "a1-m3-03-to-mean",
+    "category": "verbs",
+    "front": "to mean",
+    "back": "significar",
+    "example": {
+      "en": "What does it mean?",
+      "es": "¿Qué significa?"
+    }
+  }
+]

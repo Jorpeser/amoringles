@@ -1,0 +1,145 @@
+[
+  {
+    "id": "a1-m6-04-postcard",
+    "category": "vocabulary",
+    "front": "postcard",
+    "back": "postal",
+    "example": {
+      "en": "a postcard from the mountains",
+      "es": "una postal desde la montaña"
+    }
+  },
+  {
+    "id": "a1-m6-04-dear",
+    "category": "vocabulary",
+    "front": "Dear Sofia,",
+    "back": "Querida Sofia, (inicio de carta)",
+    "example": {
+      "en": "Dear Dan, I'm on holiday!",
+      "es": "Querido Dan: ¡Estoy de vacaciones!"
+    }
+  },
+  {
+    "id": "a1-m6-04-greetings-from",
+    "category": "vocabulary",
+    "front": "Greetings from…!",
+    "back": "¡Saludos desde…!",
+    "example": {
+      "en": "Greetings from London!",
+      "es": "¡Saludos desde Londres!"
+    }
+  },
+  {
+    "id": "a1-m6-04-love-closing",
+    "category": "vocabulary",
+    "front": "Love, Marta",
+    "back": "Un abrazo, Marta (cierre)",
+    "example": {
+      "en": "See you soon! Love, Ana",
+      "es": "¡Hasta pronto! Un abrazo, Ana"
+    }
+  },
+  {
+    "id": "a1-m6-04-wonderful",
+    "category": "vocabulary",
+    "front": "wonderful",
+    "back": "maravilloso",
+    "example": {
+      "en": "We're having a wonderful time.",
+      "es": "Lo estamos pasando de maravilla."
+    }
+  },
+  {
+    "id": "a1-m6-04-balcony",
+    "category": "vocabulary",
+    "front": "balcony",
+    "back": "balcón",
+    "example": {
+      "en": "I'm sitting on the balcony.",
+      "es": "Estoy sentada en el balcón."
+    }
+  },
+  {
+    "id": "a1-m6-04-peaks",
+    "category": "vocabulary",
+    "front": "peaks",
+    "back": "picos, cumbres",
+    "example": {
+      "en": "snow on the peaks",
+      "es": "nieve en las cumbres"
+    }
+  },
+  {
+    "id": "a1-m6-04-went",
+    "category": "grammar",
+    "front": "go → (pasado)",
+    "back": "went",
+    "example": {
+      "en": "We went skiing all morning.",
+      "es": "Fuimos a esquiar toda la mañana."
+    },
+    "hint": "Irregular, sin -ed."
+  },
+  {
+    "id": "a1-m6-04-to-ski",
+    "category": "verbs",
+    "front": "to ski",
+    "back": "esquiar",
+    "example": {
+      "en": "Can you ski?",
+      "es": "¿Sabes esquiar?"
+    }
+  },
+  {
+    "id": "a1-m6-04-too-tired",
+    "category": "grammar",
+    "front": "«demasiado cansados»",
+    "back": "too tired",
+    "example": {
+      "en": "We were too tired to do anything.",
+      "es": "Estábamos demasiado cansados para hacer nada."
+    },
+    "hint": "too + adjetivo = demasiado"
+  },
+  {
+    "id": "a1-m6-04-by-the-fire",
+    "category": "vocabulary",
+    "front": "by the fire",
+    "back": "junto al fuego",
+    "example": {
+      "en": "We relaxed by the fire.",
+      "es": "Nos relajamos junto al fuego."
+    }
+  },
+  {
+    "id": "a1-m6-04-to-hope",
+    "category": "verbs",
+    "front": "to hope",
+    "back": "esperar (desear)",
+    "example": {
+      "en": "I hope you're well.",
+      "es": "Espero que estés bien."
+    }
+  },
+  {
+    "id": "a1-m6-04-relaxed-ed",
+    "category": "grammar",
+    "front": "relax → (pasado)",
+    "back": "relaxed",
+    "example": {
+      "en": "Yesterday we relaxed at home.",
+      "es": "Ayer nos relajamos en casa."
+    },
+    "hint": "-ed = pasado regular"
+  },
+  {
+    "id": "a1-m6-04-example",
+    "category": "vocabulary",
+    "front": "example",
+    "back": "ejemplo",
+    "example": {
+      "en": "Find one example of each tense.",
+      "es": "Busca un ejemplo de cada tiempo verbal."
+    }
+  }
+]

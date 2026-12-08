@@ -1,0 +1,410 @@
+[
+  {
+    "id": "a1-m4-02-always",
+    "category": "grammar",
+    "front": "always",
+    "back": "siempre (100 %)",
+    "example": {
+      "en": "I always have breakfast at 7.",
+      "es": "Siempre desayuno a las 7."
+    }
+  },
+  {
+    "id": "a1-m4-02-usually",
+    "category": "grammar",
+    "front": "usually",
+    "back": "normalmente",
+    "example": {
+      "en": "We usually go to the cinema on Fridays.",
+      "es": "Normalmente vamos al cine los viernes."
+    }
+  },
+  {
+    "id": "a1-m4-02-often",
+    "category": "grammar",
+    "front": "often",
+    "back": "a menudo",
+    "example": {
+      "en": "I often go for a run.",
+      "es": "A menudo salgo a correr."
+    },
+    "hint": "La t no suena: /ó-fen/."
+  },
+  {
+    "id": "a1-m4-02-sometimes",
+    "category": "grammar",
+    "front": "sometimes",
+    "back": "a veces",
+    "example": {
+      "en": "They sometimes eat out.",
+      "es": "A veces comen fuera."
+    }
+  },
+  {
+    "id": "a1-m4-02-never",
+    "category": "grammar",
+    "front": "never",
+    "back": "nunca (0 %)",
+    "example": {
+      "en": "She is never late.",
+      "es": "Nunca llega tarde."
+    }
+  },
+  {
+    "id": "a1-m4-02-adverb-position",
+    "category": "grammar",
+    "front": "Ordena: have / always / I / breakfast at 7",
+    "back": "I always have breakfast at 7.",
+    "example": {
+      "en": "He always gets up early.",
+      "es": "Siempre se levanta temprano."
+    },
+    "hint": "Delante del verbo normal."
+  },
+  {
+    "id": "a1-m4-02-adverb-be",
+    "category": "grammar",
+    "front": "Ordena: late / is / never / she",
+    "back": "She is never late.",
+    "example": {
+      "en": "He is always tired.",
+      "es": "Siempre está cansado."
+    },
+    "hint": "Detrás de be."
+  },
+  {
+    "id": "a1-m4-02-no-double-negative",
+    "category": "grammar",
+    "front": "«Nunca voy al gimnasio.»",
+    "back": "I never go to the gym.",
+    "example": {
+      "en": "She never eats out.",
+      "es": "Nunca come fuera."
+    },
+    "hint": "❌ I don't never go."
+  },
+  {
+    "id": "a1-m4-02-what-time-is-it",
+    "category": "grammar",
+    "front": "«¿Qué hora es?»",
+    "back": "What time is it?",
+    "example": {
+      "en": "What time is it? — It's seven o'clock.",
+      "es": "¿Qué hora es? — Son las siete en punto."
+    }
+  },
+  {
+    "id": "a1-m4-02-oclock",
+    "category": "grammar",
+    "front": "7:00",
+    "back": "seven o'clock",
+    "example": {
+      "en": "It's seven o'clock.",
+      "es": "Son las siete en punto."
+    }
+  },
+  {
+    "id": "a1-m4-02-quarter-past",
+    "category": "grammar",
+    "front": "3:15",
+    "back": "quarter past three",
+    "example": {
+      "en": "It's quarter past three.",
+      "es": "Son las tres y cuarto."
+    }
+  },
+  {
+    "id": "a1-m4-02-half-past",
+    "category": "grammar",
+    "front": "9:30",
+    "back": "half past nine",
+    "example": {
+      "en": "at half past nine",
+      "es": "a las nueve y media"
+    }
+  },
+  {
+    "id": "a1-m4-02-quarter-to",
+    "category": "grammar",
+    "front": "10:45",
+    "back": "quarter to eleven",
+    "example": {
+      "en": "It's quarter to eleven.",
+      "es": "Son las once menos cuarto."
+    },
+    "hint": "to: se nombra la hora SIGUIENTE."
+  },
+  {
+    "id": "a1-m4-02-twenty-past",
+    "category": "grammar",
+    "front": "6:20",
+    "back": "twenty past six",
+    "example": {
+      "en": "at twenty past six",
+      "es": "a las seis y veinte"
+    }
+  },
+  {
+    "id": "a1-m4-02-twenty-to",
+    "category": "grammar",
+    "front": "6:40",
+    "back": "twenty to seven",
+    "example": {
+      "en": "at twenty to seven",
+      "es": "a las siete menos veinte"
+    }
+  },
+  {
+    "id": "a1-m4-02-midday",
+    "category": "grammar",
+    "front": "12:00 (día / noche)",
+    "back": "midday / midnight",
+    "example": {
+      "en": "at midday · at midnight",
+      "es": "a mediodía · a medianoche"
+    }
+  },
+  {
+    "id": "a1-m4-02-at-time",
+    "category": "grammar",
+    "front": "___ 6:30",
+    "back": "at",
+    "example": {
+      "en": "I wake up at 6:30.",
+      "es": "Me despierto a las 6:30."
+    },
+    "hint": "at: horas"
+  },
+  {
+    "id": "a1-m4-02-on-days",
+    "category": "grammar",
+    "front": "___ Sundays",
+    "back": "on",
+    "example": {
+      "en": "We don't have school on Sundays.",
+      "es": "No tenemos clase los domingos."
+    },
+    "hint": "❌ in Sundays"
+  },
+  {
+    "id": "a1-m4-02-in-months",
+    "category": "grammar",
+    "front": "___ March",
+    "back": "in",
+    "example": {
+      "en": "My birthday is in March.",
+      "es": "Mi cumpleaños es en marzo."
+    }
+  },
+  {
+    "id": "a1-m4-02-in-the-summer",
+    "category": "grammar",
+    "front": "___ the summer",
+    "back": "in",
+    "example": {
+      "en": "They go on holiday in the summer.",
+      "es": "Se van de vacaciones en verano."
+    }
+  },
+  {
+    "id": "a1-m4-02-in-the-morning",
+    "category": "grammar",
+    "front": "___ the morning",
+    "back": "in",
+    "example": {
+      "en": "I study in the morning.",
+      "es": "Estudio por la mañana."
+    }
+  },
+  {
+    "id": "a1-m4-02-on-monday-morning",
+    "category": "grammar",
+    "front": "___ Monday morning",
+    "back": "on",
+    "example": {
+      "en": "I go to the gym on Monday morning.",
+      "es": "Voy al gimnasio el lunes por la mañana."
+    },
+    "hint": "Con día concreto, manda on."
+  },
+  {
+    "id": "a1-m4-02-at-night",
+    "category": "grammar",
+    "front": "___ night",
+    "back": "at",
+    "example": {
+      "en": "I read at night.",
+      "es": "Leo por la noche."
+    }
+  },
+  {
+    "id": "a1-m4-02-at-the-weekend",
+    "category": "grammar",
+    "front": "___ the weekend",
+    "back": "at",
+    "example": {
+      "en": "What do you do at the weekend?",
+      "es": "¿Qué haces el fin de semana?"
+    }
+  },
+  {
+    "id": "a1-m4-02-at-about",
+    "category": "grammar",
+    "front": "«sobre las diez»",
+    "back": "at about ten",
+    "example": {
+      "en": "I have breakfast at about ten.",
+      "es": "Desayuno sobre las diez."
+    }
+  },
+  {
+    "id": "a1-m4-02-late",
+    "category": "vocabulary",
+    "front": "late",
+    "back": "tarde (con retraso)",
+    "example": {
+      "en": "She is never late.",
+      "es": "Nunca llega tarde."
+    }
+  },
+  {
+    "id": "a1-m4-02-early",
+    "category": "vocabulary",
+    "front": "early",
+    "back": "temprano",
+    "example": {
+      "en": "I get up early.",
+      "es": "Me levanto temprano."
+    }
+  },
+  {
+    "id": "a1-m4-02-cinema",
+    "category": "vocabulary",
+    "front": "cinema",
+    "back": "cine",
+    "example": {
+      "en": "We go to the cinema on Fridays.",
+      "es": "Vamos al cine los viernes."
+    }
+  },
+  {
+    "id": "a1-m4-02-gym",
+    "category": "vocabulary",
+    "front": "gym",
+    "back": "gimnasio",
+    "example": {
+      "en": "I never go to the gym.",
+      "es": "Nunca voy al gimnasio."
+    }
+  },
+  {
+    "id": "a1-m4-02-birthday",
+    "category": "vocabulary",
+    "front": "birthday",
+    "back": "cumpleaños",
+    "example": {
+      "en": "When is your birthday?",
+      "es": "¿Cuándo es tu cumpleaños?"
+    }
+  },
+  {
+    "id": "a1-m4-02-holiday",
+    "category": "vocabulary",
+    "front": "holiday",
+    "back": "vacaciones",
+    "example": {
+      "en": "They go on holiday in August.",
+      "es": "Se van de vacaciones en agosto."
+    }
+  },
+  {
+    "id": "a1-m4-02-summer",
+    "category": "vocabulary",
+    "front": "summer",
+    "back": "verano",
+    "example": {
+      "en": "in the summer",
+      "es": "en verano"
+    }
+  },
+  {
+    "id": "a1-m4-02-to-eat-out",
+    "category": "verbs",
+    "front": "to eat out",
+    "back": "comer fuera",
+    "example": {
+      "en": "We sometimes eat out.",
+      "es": "A veces comemos fuera."
+    }
+  },
+  {
+    "id": "a1-m4-02-to-wake-up",
+    "category": "verbs",
+    "front": "to wake up",
+    "back": "despertarse",
+    "example": {
+      "en": "I wake up at 6:30.",
+      "es": "Me despierto a las 6:30."
+    }
+  },
+  {
+    "id": "a1-m4-02-to-go-for-a-run",
+    "category": "verbs",
+    "front": "to go for a run",
+    "back": "salir a correr",
+    "example": {
+      "en": "I often go for a run.",
+      "es": "A menudo salgo a correr."
+    }
+  },
+  {
+    "id": "a1-m4-02-to-stay",
+    "category": "verbs",
+    "front": "to stay",
+    "back": "quedarse",
+    "example": {
+      "en": "I sometimes stay in bed.",
+      "es": "A veces me quedo en la cama."
+    }
+  },
+  {
+    "id": "a1-m4-02-adverb",
+    "category": "vocabulary",
+    "front": "adverb",
+    "back": "adverbio",
+    "example": {
+      "en": "Write each adverb in the correct column.",
+      "es": "Escribe cada adverbio en la columna correcta."
+    }
+  },
+  {
+    "id": "a1-m4-02-how-often",
+    "category": "vocabulary",
+    "front": "How often…?",
+    "back": "¿Con qué frecuencia…?",
+    "example": {
+      "en": "How often do you go to the gym?",
+      "es": "¿Cada cuánto vas al gimnasio?"
+    }
+  },
+  {
+    "id": "a1-m4-02-to-include",
+    "category": "verbs",
+    "front": "to include",
+    "back": "incluir",
+    "example": {
+      "en": "Include times in your text.",
+      "es": "Incluye horas en tu texto."
+    }
+  },
+  {
+    "id": "a1-m4-02-to-add",
+    "category": "verbs",
+    "front": "to add",
+    "back": "añadir",
+    "example": {
+      "en": "Rewrite the sentence adding the adverb.",
+      "es": "Reescribe la frase añadiendo el adverbio."
+    }
+  }
+]

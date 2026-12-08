@@ -49,3 +49,22 @@ export interface ModuleView {
   unlocked: boolean
   hasContent: boolean
 }
+
+export type CardCategory = 'vocabulary' | 'verbs' | 'grammar'
+
+export interface Card {
+  id: string
+  lesson_id: number
+  category: CardCategory
+  front: string
+  back: string
+  example_en: string
+  example_es: string
+  hint: string | null
+}
+
+export interface CardState {
+  card_id: string
+  box: number | null
+  dismissed: boolean
+}

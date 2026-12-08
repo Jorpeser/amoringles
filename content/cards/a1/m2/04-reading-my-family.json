@@ -1,0 +1,214 @@
+[
+  {
+    "id": "a1-m2-04-let-me-tell-you",
+    "category": "vocabulary",
+    "front": "Let me tell you about…",
+    "back": "Deja que te cuente sobre…",
+    "example": {
+      "en": "Let me tell you about my family.",
+      "es": "Deja que te cuente sobre mi familia."
+    }
+  },
+  {
+    "id": "a1-m2-04-five-of-us",
+    "category": "vocabulary",
+    "front": "There are five of us.",
+    "back": "Somos cinco.",
+    "example": {
+      "en": "There are four of us: my parents, my sister and me.",
+      "es": "Somos cuatro: mis padres, mi hermana y yo."
+    }
+  },
+  {
+    "id": "a1-m2-04-engineer",
+    "category": "vocabulary",
+    "front": "engineer",
+    "back": "ingeniero / ingeniera",
+    "example": {
+      "en": "My father is an engineer.",
+      "es": "Mi padre es ingeniero."
+    }
+  },
+  {
+    "id": "a1-m2-04-teacher",
+    "category": "vocabulary",
+    "front": "teacher",
+    "back": "profesor / profesora",
+    "example": {
+      "en": "My mother is a teacher.",
+      "es": "Mi madre es profesora."
+    }
+  },
+  {
+    "id": "a1-m2-04-primary-school",
+    "category": "vocabulary",
+    "front": "primary school",
+    "back": "colegio de primaria",
+    "example": {
+      "en": "She's a teacher at a primary school.",
+      "es": "Es profesora en un colegio de primaria."
+    }
+  },
+  {
+    "id": "a1-m2-04-older",
+    "category": "vocabulary",
+    "front": "older brother",
+    "back": "hermano mayor",
+    "example": {
+      "en": "My older brother is nineteen.",
+      "es": "Mi hermano mayor tiene diecinueve años."
+    }
+  },
+  {
+    "id": "a1-m2-04-younger",
+    "category": "vocabulary",
+    "front": "younger sister",
+    "back": "hermana menor",
+    "example": {
+      "en": "My younger sister is ten.",
+      "es": "Mi hermana menor tiene diez años."
+    }
+  },
+  {
+    "id": "a1-m2-04-girlfriend",
+    "category": "vocabulary",
+    "front": "girlfriend",
+    "back": "novia",
+    "example": {
+      "en": "His girlfriend is Brazilian.",
+      "es": "Su novia es brasileña."
+    },
+    "hint": "boyfriend = novio"
+  },
+  {
+    "id": "a1-m2-04-still",
+    "category": "vocabulary",
+    "front": "still",
+    "back": "todavía, aún",
+    "example": {
+      "en": "She's still at school.",
+      "es": "Aún está en el colegio."
+    }
+  },
+  {
+    "id": "a1-m2-04-called",
+    "category": "vocabulary",
+    "front": "called",
+    "back": "llamado / llamada",
+    "example": {
+      "en": "a dog called Rocky",
+      "es": "un perro llamado Rocky"
+    }
+  },
+  {
+    "id": "a1-m2-04-friendly",
+    "category": "vocabulary",
+    "front": "friendly",
+    "back": "simpático, amigable",
+    "example": {
+      "en": "Rocky is very friendly.",
+      "es": "Rocky es muy cariñoso."
+    }
+  },
+  {
+    "id": "a1-m2-04-whole",
+    "category": "vocabulary",
+    "front": "whole",
+    "back": "entero / toda",
+    "example": {
+      "en": "My whole family is here.",
+      "es": "Toda mi familia está aquí."
+    }
+  },
+  {
+    "id": "a1-m2-04-amazing",
+    "category": "vocabulary",
+    "front": "amazing",
+    "back": "increíble, buenísimo",
+    "example": {
+      "en": "My grandmother's food is amazing!",
+      "es": "¡La comida de mi abuela está buenísima!"
+    }
+  },
+  {
+    "id": "a1-m2-04-funny",
+    "category": "vocabulary",
+    "front": "funny",
+    "back": "divertido, gracioso",
+    "example": {
+      "en": "My grandfather tells funny stories.",
+      "es": "Mi abuelo cuenta historias divertidas."
+    }
+  },
+  {
+    "id": "a1-m2-04-story",
+    "category": "vocabulary",
+    "front": "story",
+    "back": "historia, cuento",
+    "example": {
+      "en": "a funny story",
+      "es": "una historia divertida"
+    },
+    "hint": "Plural: stories."
+  },
+  {
+    "id": "a1-m2-04-dog",
+    "category": "vocabulary",
+    "front": "dog",
+    "back": "perro",
+    "example": {
+      "en": "We've got a dog.",
+      "es": "Tenemos un perro."
+    }
+  },
+  {
+    "id": "a1-m2-04-cat",
+    "category": "vocabulary",
+    "front": "cat",
+    "back": "gato",
+    "example": {
+      "en": "Is it a cat or a dog?",
+      "es": "¿Es un gato o un perro?"
+    }
+  },
+  {
+    "id": "a1-m2-04-to-have-lunch",
+    "category": "verbs",
+    "front": "to have lunch",
+    "back": "comer, almorzar",
+    "example": {
+      "en": "We have lunch at my grandparents' house.",
+      "es": "Comemos en casa de mis abuelos."
+    }
+  },
+  {
+    "id": "a1-m2-04-to-cook",
+    "category": "verbs",
+    "front": "to cook",
+    "back": "cocinar",
+    "example": {
+      "en": "My grandmother cooks.",
+      "es": "Mi abuela cocina."
+    }
+  },
+  {
+    "id": "a1-m2-04-to-tell",
+    "category": "verbs",
+    "front": "to tell",
+    "back": "contar, decir",
+    "example": {
+      "en": "He tells funny stories.",
+      "es": "Cuenta historias divertidas."
+    }
+  },
+  {
+    "id": "a1-m2-04-full-sentence",
+    "category": "vocabulary",
+    "front": "full sentence",
+    "back": "frase completa",
+    "example": {
+      "en": "Write full sentences.",
+      "es": "Escribe frases completas."
+    }
+  }
+]

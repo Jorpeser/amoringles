@@ -1,0 +1,470 @@
+[
+  {
+    "id": "a1-m1-02-hello",
+    "category": "vocabulary",
+    "front": "Hi!",
+    "back": "¡Hola! (informal)",
+    "example": {
+      "en": "Hi, I'm Paco.",
+      "es": "Hola, soy Paco."
+    }
+  },
+  {
+    "id": "a1-m1-02-good-morning",
+    "category": "vocabulary",
+    "front": "Good morning.",
+    "back": "Buenos días.",
+    "example": {
+      "en": "Good morning, Yuki!",
+      "es": "¡Buenos días, Yuki!"
+    }
+  },
+  {
+    "id": "a1-m1-02-good-afternoon",
+    "category": "vocabulary",
+    "front": "Good afternoon.",
+    "back": "Buenas tardes.",
+    "example": {
+      "en": "Good afternoon. Are you Ana?",
+      "es": "Buenas tardes. ¿Eres Ana?"
+    }
+  },
+  {
+    "id": "a1-m1-02-good-evening",
+    "category": "vocabulary",
+    "front": "Good evening.",
+    "back": "Buenas noches (al llegar)",
+    "example": {
+      "en": "Good evening! How are you?",
+      "es": "¡Buenas noches! ¿Cómo estás?"
+    }
+  },
+  {
+    "id": "a1-m1-02-good-night",
+    "category": "vocabulary",
+    "front": "Good night.",
+    "back": "Buenas noches (al irte)",
+    "example": {
+      "en": "Good night, sleep well.",
+      "es": "Buenas noches, que descanses."
+    },
+    "hint": "Nunca para saludar."
+  },
+  {
+    "id": "a1-m1-02-how-are-you",
+    "category": "vocabulary",
+    "front": "How are you?",
+    "back": "¿Cómo estás?",
+    "example": {
+      "en": "Hello, Ana! How are you?",
+      "es": "¡Hola, Ana! ¿Cómo estás?"
+    }
+  },
+  {
+    "id": "a1-m1-02-im-fine",
+    "category": "vocabulary",
+    "front": "I'm fine, thanks.",
+    "back": "Bien, gracias.",
+    "example": {
+      "en": "I'm fine, thanks. And you?",
+      "es": "Bien, gracias. ¿Y tú?"
+    }
+  },
+  {
+    "id": "a1-m1-02-this-is",
+    "category": "vocabulary",
+    "front": "This is…",
+    "back": "Este es… / Esta es… (al presentar)",
+    "example": {
+      "en": "This is my friend Paco.",
+      "es": "Este es mi amigo Paco."
+    }
+  },
+  {
+    "id": "a1-m1-02-nice-to-meet-you",
+    "category": "vocabulary",
+    "front": "Nice to meet you.",
+    "back": "Encantado / encantada.",
+    "example": {
+      "en": "I'm Yuki. Nice to meet you.",
+      "es": "Soy Yuki. Encantada."
+    }
+  },
+  {
+    "id": "a1-m1-02-nice-to-meet-you-too",
+    "category": "vocabulary",
+    "front": "Nice to meet you too.",
+    "back": "Igualmente.",
+    "example": {
+      "en": "Nice to meet you too, Paco.",
+      "es": "Igualmente, Paco."
+    }
+  },
+  {
+    "id": "a1-m1-02-goodbye",
+    "category": "vocabulary",
+    "front": "Goodbye.",
+    "back": "Adiós.",
+    "example": {
+      "en": "Goodbye, Ana!",
+      "es": "¡Adiós, Ana!"
+    }
+  },
+  {
+    "id": "a1-m1-02-see-you-later",
+    "category": "vocabulary",
+    "front": "See you later!",
+    "back": "¡Hasta luego!",
+    "example": {
+      "en": "Bye, Paco. See you later!",
+      "es": "Adiós, Paco. ¡Hasta luego!"
+    }
+  },
+  {
+    "id": "a1-m1-02-where-are-you-from",
+    "category": "vocabulary",
+    "front": "Where are you from?",
+    "back": "¿De dónde eres?",
+    "example": {
+      "en": "Where are you from? — Mexico.",
+      "es": "¿De dónde eres? — De México."
+    }
+  },
+  {
+    "id": "a1-m1-02-how-do-you-spell",
+    "category": "vocabulary",
+    "front": "How do you spell it?",
+    "back": "¿Cómo se escribe?",
+    "example": {
+      "en": "How do you spell \"Seville\"?",
+      "es": "¿Cómo se escribe \"Seville\"?"
+    }
+  },
+  {
+    "id": "a1-m1-02-to-spell",
+    "category": "verbs",
+    "front": "to spell",
+    "back": "deletrear",
+    "example": {
+      "en": "Spell your name, please.",
+      "es": "Deletrea tu nombre, por favor."
+    }
+  },
+  {
+    "id": "a1-m1-02-to-meet",
+    "category": "verbs",
+    "front": "to meet",
+    "back": "conocer (a alguien)",
+    "example": {
+      "en": "Nice to meet you.",
+      "es": "Encantado de conocerte."
+    },
+    "hint": "Solo para personas; \"conocer un sitio\" es otro verbo."
+  },
+  {
+    "id": "a1-m1-02-to-see",
+    "category": "verbs",
+    "front": "to see",
+    "back": "ver",
+    "example": {
+      "en": "See you later!",
+      "es": "¡Hasta luego! (lit. te veo luego)"
+    }
+  },
+  {
+    "id": "a1-m1-02-to-sleep",
+    "category": "verbs",
+    "front": "to sleep",
+    "back": "dormir",
+    "example": {
+      "en": "Good night, sleep well.",
+      "es": "Buenas noches, que descanses."
+    }
+  },
+  {
+    "id": "a1-m1-02-to-number",
+    "category": "verbs",
+    "front": "to number",
+    "back": "numerar",
+    "example": {
+      "en": "Number the lines 1–8.",
+      "es": "Numera las líneas del 1 al 8."
+    }
+  },
+  {
+    "id": "a1-m1-02-twelve",
+    "category": "vocabulary",
+    "front": "twelve",
+    "back": "doce",
+    "example": {
+      "en": "Ten, eleven, twelve…",
+      "es": "Diez, once, doce…"
+    }
+  },
+  {
+    "id": "a1-m1-02-thirteen",
+    "category": "vocabulary",
+    "front": "thirteen",
+    "back": "trece",
+    "example": {
+      "en": "Thirteen, not thirty!",
+      "es": "¡Trece, no treinta!"
+    },
+    "hint": "Acento al final: thir-TEEN."
+  },
+  {
+    "id": "a1-m1-02-thirty",
+    "category": "vocabulary",
+    "front": "thirty",
+    "back": "treinta",
+    "example": {
+      "en": "He's thirty.",
+      "es": "Tiene treinta años."
+    },
+    "hint": "Acento al principio: THIR-ty."
+  },
+  {
+    "id": "a1-m1-02-forty",
+    "category": "vocabulary",
+    "front": "forty",
+    "back": "cuarenta",
+    "example": {
+      "en": "Ana is forty.",
+      "es": "Ana tiene cuarenta años."
+    },
+    "hint": "Sin u: nunca \"fourty\"."
+  },
+  {
+    "id": "a1-m1-02-fifteen",
+    "category": "vocabulary",
+    "front": "fifteen",
+    "back": "quince",
+    "example": {
+      "en": "Is he fifteen? — Yes, he is.",
+      "es": "¿Tiene quince años? — Sí."
+    }
+  },
+  {
+    "id": "a1-m1-02-fifty",
+    "category": "vocabulary",
+    "front": "fifty",
+    "back": "cincuenta",
+    "example": {
+      "en": "She's fifty, not fifteen.",
+      "es": "Tiene cincuenta, no quince."
+    }
+  },
+  {
+    "id": "a1-m1-02-eighty",
+    "category": "vocabulary",
+    "front": "eighty",
+    "back": "ochenta",
+    "example": {
+      "en": "Eighty: eight-zero.",
+      "es": "Ochenta: ocho-cero."
+    }
+  },
+  {
+    "id": "a1-m1-02-one-hundred",
+    "category": "vocabulary",
+    "front": "one hundred",
+    "back": "cien",
+    "example": {
+      "en": "Ninety-nine, one hundred!",
+      "es": "¡Noventa y nueve, cien!"
+    }
+  },
+  {
+    "id": "a1-m1-02-forty-five",
+    "category": "vocabulary",
+    "front": "forty-five",
+    "back": "cuarenta y cinco",
+    "example": {
+      "en": "I'm forty-five.",
+      "es": "Tengo cuarenta y cinco años."
+    },
+    "hint": "Con guion."
+  },
+  {
+    "id": "a1-m1-02-figure",
+    "category": "vocabulary",
+    "front": "figure",
+    "back": "cifra",
+    "example": {
+      "en": "Write the words in figures.",
+      "es": "Escribe las palabras en cifras."
+    }
+  },
+  {
+    "id": "a1-m1-02-spanish",
+    "category": "vocabulary",
+    "front": "Spanish",
+    "back": "español / española",
+    "example": {
+      "en": "I'm Spanish.",
+      "es": "Soy español."
+    },
+    "hint": "Siempre con mayúscula."
+  },
+  {
+    "id": "a1-m1-02-mexican",
+    "category": "vocabulary",
+    "front": "Mexican",
+    "back": "mexicano / mexicana",
+    "example": {
+      "en": "Are you Mexican?",
+      "es": "¿Eres mexicano?"
+    }
+  },
+  {
+    "id": "a1-m1-02-brazilian",
+    "category": "vocabulary",
+    "front": "Brazilian",
+    "back": "brasileño / brasileña",
+    "example": {
+      "en": "He's Brazilian.",
+      "es": "Es brasileño."
+    }
+  },
+  {
+    "id": "a1-m1-02-french",
+    "category": "vocabulary",
+    "front": "French",
+    "back": "francés / francesa",
+    "example": {
+      "en": "She's French.",
+      "es": "Es francesa."
+    }
+  },
+  {
+    "id": "a1-m1-02-italian",
+    "category": "vocabulary",
+    "front": "Italian",
+    "back": "italiano / italiana",
+    "example": {
+      "en": "We're Italian.",
+      "es": "Somos italianos."
+    }
+  },
+  {
+    "id": "a1-m1-02-english",
+    "category": "vocabulary",
+    "front": "English",
+    "back": "inglés / inglesa",
+    "example": {
+      "en": "They're English.",
+      "es": "Son ingleses."
+    }
+  },
+  {
+    "id": "a1-m1-02-chinese",
+    "category": "vocabulary",
+    "front": "Chinese",
+    "back": "chino / china",
+    "example": {
+      "en": "Are you Chinese?",
+      "es": "¿Eres china?"
+    }
+  },
+  {
+    "id": "a1-m1-02-japanese",
+    "category": "vocabulary",
+    "front": "Japanese",
+    "back": "japonés / japonesa",
+    "example": {
+      "en": "She's Japanese.",
+      "es": "Es japonesa."
+    }
+  },
+  {
+    "id": "a1-m1-02-egypt",
+    "category": "vocabulary",
+    "front": "Egypt",
+    "back": "Egipto",
+    "example": {
+      "en": "He's from Egypt. He's Egyptian.",
+      "es": "Es de Egipto. Es egipcio."
+    }
+  },
+  {
+    "id": "a1-m1-02-turkey",
+    "category": "vocabulary",
+    "front": "Turkey",
+    "back": "Turquía",
+    "example": {
+      "en": "She's from Turkey. She's Turkish.",
+      "es": "Es de Turquía. Es turca."
+    }
+  },
+  {
+    "id": "a1-m1-02-england",
+    "category": "vocabulary",
+    "front": "England",
+    "back": "Inglaterra",
+    "example": {
+      "en": "I'm from England.",
+      "es": "Soy de Inglaterra."
+    }
+  },
+  {
+    "id": "a1-m1-02-japan",
+    "category": "vocabulary",
+    "front": "Japan",
+    "back": "Japón",
+    "example": {
+      "en": "Yuki is from Japan.",
+      "es": "Yuki es de Japón."
+    }
+  },
+  {
+    "id": "a1-m1-02-country",
+    "category": "vocabulary",
+    "front": "country",
+    "back": "país",
+    "example": {
+      "en": "Draw a line from each country to its nationality.",
+      "es": "Traza una línea de cada país a su nacionalidad."
+    }
+  },
+  {
+    "id": "a1-m1-02-nationality",
+    "category": "vocabulary",
+    "front": "nationality",
+    "back": "nacionalidad",
+    "example": {
+      "en": "What's your nationality?",
+      "es": "¿Cuál es tu nacionalidad?"
+    }
+  },
+  {
+    "id": "a1-m1-02-column",
+    "category": "vocabulary",
+    "front": "column",
+    "back": "columna",
+    "example": {
+      "en": "Write each word in the correct column.",
+      "es": "Escribe cada palabra en la columna correcta."
+    }
+  },
+  {
+    "id": "a1-m1-02-conversation",
+    "category": "vocabulary",
+    "front": "conversation",
+    "back": "conversación",
+    "example": {
+      "en": "Number the lines to make a conversation.",
+      "es": "Numera las líneas para formar una conversación."
+    }
+  },
+  {
+    "id": "a1-m1-02-information",
+    "category": "vocabulary",
+    "front": "information",
+    "back": "información",
+    "example": {
+      "en": "Complete the dialogue with true information about you.",
+      "es": "Completa el diálogo con información verdadera sobre ti."
+    },
+    "hint": "Nunca en plural: ❌ informations."
+  }
+]

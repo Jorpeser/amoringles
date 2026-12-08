@@ -1,0 +1,124 @@
+[
+  {
+    "id": "a1-m4-04-busy",
+    "category": "vocabulary",
+    "front": "busy",
+    "back": "ajetreado, ocupado",
+    "example": {
+      "en": "Mariana has a busy day.",
+      "es": "Mariana tiene un día ajetreado."
+    },
+    "hint": "Suena /bí-si/."
+  },
+  {
+    "id": "a1-m4-04-quick",
+    "category": "vocabulary",
+    "front": "quick",
+    "back": "rápido",
+    "example": {
+      "en": "a quick breakfast",
+      "es": "un desayuno rápido"
+    }
+  },
+  {
+    "id": "a1-m4-04-shift",
+    "category": "vocabulary",
+    "front": "shift",
+    "back": "turno (de trabajo)",
+    "example": {
+      "en": "Her shift starts at 7.",
+      "es": "Su turno empieza a las 7."
+    }
+  },
+  {
+    "id": "a1-m4-04-meeting",
+    "category": "vocabulary",
+    "front": "meeting",
+    "back": "reunión",
+    "example": {
+      "en": "She has a meeting at 8.",
+      "es": "Tiene una reunión a las 8."
+    }
+  },
+  {
+    "id": "a1-m4-04-patient",
+    "category": "vocabulary",
+    "front": "patient",
+    "back": "paciente",
+    "example": {
+      "en": "She checks on her patients.",
+      "es": "Pasa a ver a sus pacientes."
+    }
+  },
+  {
+    "id": "a1-m4-04-canteen",
+    "category": "vocabulary",
+    "front": "canteen",
+    "back": "comedor (de empresa)",
+    "example": {
+      "en": "She has lunch in the canteen.",
+      "es": "Come en el comedor."
+    }
+  },
+  {
+    "id": "a1-m4-04-so",
+    "category": "vocabulary",
+    "front": "so",
+    "back": "así que",
+    "example": {
+      "en": "She starts at 7, so she gets up at 5:30.",
+      "es": "Empieza a las 7, así que se levanta a las 5:30."
+    }
+  },
+  {
+    "id": "a1-m4-04-schedule",
+    "category": "vocabulary",
+    "front": "schedule",
+    "back": "horario",
+    "example": {
+      "en": "Complete the schedule with times.",
+      "es": "Completa el horario con horas."
+    }
+  },
+  {
+    "id": "a1-m4-04-to-leave",
+    "category": "verbs",
+    "front": "to leave (home)",
+    "back": "salir (de casa)",
+    "example": {
+      "en": "She leaves home at 6:15.",
+      "es": "Sale de casa a las 6:15."
+    }
+  },
+  {
+    "id": "a1-m4-04-to-begin",
+    "category": "verbs",
+    "front": "to begin",
+    "back": "empezar",
+    "example": {
+      "en": "Her shift begins at 7.",
+      "es": "Su turno empieza a las 7."
+    },
+    "hint": "= start"
+  },
+  {
+    "id": "a1-m4-04-to-check-on",
+    "category": "verbs",
+    "front": "to check on",
+    "back": "pasar a ver, vigilar",
+    "example": {
+      "en": "She checks on her patients.",
+      "es": "Pasa a ver a sus pacientes."
+    }
+  },
+  {
+    "id": "a1-m4-04-to-stay-later",
+    "category": "verbs",
+    "front": "to stay later",
+    "back": "quedarse hasta más tarde",
+    "example": {
+      "en": "She sometimes stays later.",
+      "es": "A veces se queda hasta más tarde."
+    }
+  }
+]

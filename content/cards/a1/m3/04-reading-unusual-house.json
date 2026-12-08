@@ -1,0 +1,182 @@
+[
+  {
+    "id": "a1-m3-04-unusual",
+    "category": "vocabulary",
+    "front": "unusual",
+    "back": "poco común, peculiar",
+    "example": {
+      "en": "It's a very unusual house.",
+      "es": "Es una casa muy peculiar."
+    }
+  },
+  {
+    "id": "a1-m3-04-countryside",
+    "category": "vocabulary",
+    "front": "countryside",
+    "back": "el campo",
+    "example": {
+      "en": "The house is in the countryside.",
+      "es": "La casa está en el campo."
+    }
+  },
+  {
+    "id": "a1-m3-04-corner",
+    "category": "vocabulary",
+    "front": "corner",
+    "back": "esquina, rincón",
+    "example": {
+      "en": "The house hasn't got any corners.",
+      "es": "La casa no tiene esquinas."
+    }
+  },
+  {
+    "id": "a1-m3-04-round",
+    "category": "vocabulary",
+    "front": "round",
+    "back": "redondo",
+    "example": {
+      "en": "a round table",
+      "es": "una mesa redonda"
+    }
+  },
+  {
+    "id": "a1-m3-04-ground-floor",
+    "category": "vocabulary",
+    "front": "ground floor",
+    "back": "planta baja",
+    "example": {
+      "en": "The kitchen is on the ground floor.",
+      "es": "La cocina está en la planta baja."
+    }
+  },
+  {
+    "id": "a1-m3-04-upstairs",
+    "category": "vocabulary",
+    "front": "upstairs",
+    "back": "arriba (en la planta de arriba)",
+    "example": {
+      "en": "The bedrooms are upstairs.",
+      "es": "Los dormitorios están arriba."
+    }
+  },
+  {
+    "id": "a1-m3-04-wood-fire",
+    "category": "vocabulary",
+    "front": "wood fire",
+    "back": "chimenea de leña",
+    "example": {
+      "en": "There's a wood fire in the living room.",
+      "es": "Hay una chimenea de leña en el salón."
+    }
+  },
+  {
+    "id": "a1-m3-04-in-the-middle",
+    "category": "vocabulary",
+    "front": "in the middle",
+    "back": "en el centro",
+    "example": {
+      "en": "There's a table in the middle of the room.",
+      "es": "Hay una mesa en el centro de la habitación."
+    }
+  },
+  {
+    "id": "a1-m3-04-lake",
+    "category": "vocabulary",
+    "front": "lake",
+    "back": "lago",
+    "example": {
+      "en": "There's a lake near the house.",
+      "es": "Hay un lago cerca de la casa."
+    }
+  },
+  {
+    "id": "a1-m3-04-shed",
+    "category": "vocabulary",
+    "front": "shed",
+    "back": "caseta, cobertizo",
+    "example": {
+      "en": "The bikes are in the shed.",
+      "es": "Las bicis están en la caseta."
+    }
+  },
+  {
+    "id": "a1-m3-04-front-door",
+    "category": "vocabulary",
+    "front": "front door",
+    "back": "puerta principal",
+    "example": {
+      "en": "The front door is blue.",
+      "es": "La puerta principal es azul."
+    }
+  },
+  {
+    "id": "a1-m3-04-strange",
+    "category": "vocabulary",
+    "front": "strange",
+    "back": "raro, extraño",
+    "example": {
+      "en": "It's a strange house.",
+      "es": "Es una casa rara."
+    }
+  },
+  {
+    "id": "a1-m3-04-at-first",
+    "category": "vocabulary",
+    "front": "at first",
+    "back": "al principio",
+    "example": {
+      "en": "At first, it's strange.",
+      "es": "Al principio, es raro."
+    }
+  },
+  {
+    "id": "a1-m3-04-cosy",
+    "category": "vocabulary",
+    "front": "cosy",
+    "back": "acogedor",
+    "example": {
+      "en": "The living room is very cosy.",
+      "es": "El salón es muy acogedor."
+    }
+  },
+  {
+    "id": "a1-m3-04-full-of-light",
+    "category": "vocabulary",
+    "front": "full of light",
+    "back": "lleno de luz",
+    "example": {
+      "en": "The bedroom is full of light.",
+      "es": "El dormitorio está lleno de luz."
+    }
+  },
+  {
+    "id": "a1-m3-04-doesnt-say",
+    "category": "vocabulary",
+    "front": "Doesn't say",
+    "back": "No lo dice (el texto)",
+    "example": {
+      "en": "True, false or doesn't say?",
+      "es": "¿Verdadero, falso o no lo dice?"
+    }
+  },
+  {
+    "id": "a1-m3-04-item",
+    "category": "vocabulary",
+    "front": "item",
+    "back": "elemento, cosa (de una lista)",
+    "example": {
+      "en": "Match each item on the left to the right.",
+      "es": "Une cada elemento de la izquierda con la derecha."
+    }
+  },
+  {
+    "id": "a1-m3-04-left-right",
+    "category": "vocabulary",
+    "front": "left / right",
+    "back": "izquierda / derecha",
+    "example": {
+      "en": "on the left · on the right",
+      "es": "a la izquierda · a la derecha"
+    }
+  }
+]

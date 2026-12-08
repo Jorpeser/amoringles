@@ -1,0 +1,246 @@
+[
+  {
+    "id": "a1-m1-04-form",
+    "category": "vocabulary",
+    "front": "form",
+    "back": "formulario",
+    "example": {
+      "en": "Fill in the form.",
+      "es": "Rellena el formulario."
+    }
+  },
+  {
+    "id": "a1-m1-04-first-name",
+    "category": "vocabulary",
+    "front": "first name",
+    "back": "nombre (de pila)",
+    "example": {
+      "en": "First name: Laura.",
+      "es": "Nombre: Laura."
+    }
+  },
+  {
+    "id": "a1-m1-04-surname",
+    "category": "vocabulary",
+    "front": "surname",
+    "back": "apellido",
+    "example": {
+      "en": "My surname is García.",
+      "es": "Mi apellido es García."
+    }
+  },
+  {
+    "id": "a1-m1-04-age",
+    "category": "vocabulary",
+    "front": "age",
+    "back": "edad",
+    "example": {
+      "en": "Age: 24.",
+      "es": "Edad: 24."
+    },
+    "hint": "Solo el número: nunca \"24 years\"."
+  },
+  {
+    "id": "a1-m1-04-city",
+    "category": "vocabulary",
+    "front": "city",
+    "back": "ciudad",
+    "example": {
+      "en": "I live in a city.",
+      "es": "Vivo en una ciudad."
+    }
+  },
+  {
+    "id": "a1-m1-04-job",
+    "category": "vocabulary",
+    "front": "job",
+    "back": "trabajo",
+    "example": {
+      "en": "Job: nurse.",
+      "es": "Trabajo: enfermera."
+    }
+  },
+  {
+    "id": "a1-m1-04-studies",
+    "category": "vocabulary",
+    "front": "studies",
+    "back": "estudios",
+    "example": {
+      "en": "Studies: English.",
+      "es": "Estudios: inglés."
+    }
+  },
+  {
+    "id": "a1-m1-04-my-names",
+    "category": "vocabulary",
+    "front": "My name's…",
+    "back": "Me llamo…",
+    "example": {
+      "en": "My name's Laura and I'm from Colombia.",
+      "es": "Me llamo Laura y soy de Colombia."
+    },
+    "hint": "= My name is…"
+  },
+  {
+    "id": "a1-m1-04-years-old",
+    "category": "vocabulary",
+    "front": "I'm 24 years old.",
+    "back": "Tengo 24 años.",
+    "example": {
+      "en": "She's thirty years old.",
+      "es": "Tiene treinta años."
+    }
+  },
+  {
+    "id": "a1-m1-04-and",
+    "category": "vocabulary",
+    "front": "and",
+    "back": "y",
+    "example": {
+      "en": "I'm 24 and I live in Bogotá.",
+      "es": "Tengo 24 años y vivo en Bogotá."
+    }
+  },
+  {
+    "id": "a1-m1-04-in-my-free-time",
+    "category": "vocabulary",
+    "front": "In my free time…",
+    "back": "En mi tiempo libre…",
+    "example": {
+      "en": "In my free time, I like reading.",
+      "es": "En mi tiempo libre, me gusta leer."
+    }
+  },
+  {
+    "id": "a1-m1-04-to-read",
+    "category": "verbs",
+    "front": "to read",
+    "back": "leer",
+    "example": {
+      "en": "I like reading.",
+      "es": "Me gusta leer."
+    },
+    "hint": "Pasado: read, que suena /red/."
+  },
+  {
+    "id": "a1-m1-04-to-fill-in",
+    "category": "verbs",
+    "front": "to fill in",
+    "back": "rellenar",
+    "example": {
+      "en": "Fill in the form with your information.",
+      "es": "Rellena el formulario con tus datos."
+    }
+  },
+  {
+    "id": "a1-m1-04-to-start",
+    "category": "verbs",
+    "front": "to start",
+    "back": "empezar",
+    "example": {
+      "en": "Start with a capital letter.",
+      "es": "Empieza con mayúscula."
+    }
+  },
+  {
+    "id": "a1-m1-04-to-finish",
+    "category": "verbs",
+    "front": "to finish",
+    "back": "terminar",
+    "example": {
+      "en": "Finish with a full stop.",
+      "es": "Termina con un punto."
+    }
+  },
+  {
+    "id": "a1-m1-04-to-make-notes",
+    "category": "verbs",
+    "front": "to make notes",
+    "back": "tomar notas",
+    "example": {
+      "en": "Make notes before you write.",
+      "es": "Toma notas antes de escribir."
+    }
+  },
+  {
+    "id": "a1-m1-04-capital-letter",
+    "category": "vocabulary",
+    "front": "capital letter",
+    "back": "letra mayúscula",
+    "example": {
+      "en": "Nationalities start with a capital letter.",
+      "es": "Las nacionalidades empiezan con mayúscula."
+    }
+  },
+  {
+    "id": "a1-m1-04-full-stop",
+    "category": "vocabulary",
+    "front": "full stop",
+    "back": "punto (final)",
+    "example": {
+      "en": "Finish each sentence with a full stop.",
+      "es": "Termina cada frase con un punto."
+    }
+  },
+  {
+    "id": "a1-m1-04-question-mark",
+    "category": "vocabulary",
+    "front": "question mark",
+    "back": "signo de interrogación",
+    "example": {
+      "en": "Use a question mark: Are you ready?",
+      "es": "Usa un signo de interrogación: ¿Estás listo?"
+    },
+    "hint": "En inglés solo va al final."
+  },
+  {
+    "id": "a1-m1-04-notes",
+    "category": "vocabulary",
+    "front": "notes",
+    "back": "notas, apuntes",
+    "example": {
+      "en": "Use your notes.",
+      "es": "Usa tus notas."
+    }
+  },
+  {
+    "id": "a1-m1-04-idea",
+    "category": "vocabulary",
+    "front": "idea",
+    "back": "idea",
+    "example": {
+      "en": "One idea in each box.",
+      "es": "Una idea en cada casilla."
+    }
+  },
+  {
+    "id": "a1-m1-04-own",
+    "category": "vocabulary",
+    "front": "your own…",
+    "back": "tu propio / tu propia…",
+    "example": {
+      "en": "Write your own information.",
+      "es": "Escribe tu propia información."
+    }
+  },
+  {
+    "id": "a1-m1-04-extra",
+    "category": "vocabulary",
+    "front": "extra",
+    "back": "de más, extra",
+    "example": {
+      "en": "There are two extra words.",
+      "es": "Sobran dos palabras."
+    }
+  },
+  {
+    "id": "a1-m1-04-group",
+    "category": "vocabulary",
+    "front": "group",
+    "back": "grupo",
+    "example": {
+      "en": "Write each group of words as a sentence.",
+      "es": "Escribe cada grupo de palabras como una frase."
+    }
+  }
+]

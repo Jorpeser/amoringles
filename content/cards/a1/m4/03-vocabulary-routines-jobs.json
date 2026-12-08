@@ -1,0 +1,457 @@
+[
+  {
+    "id": "a1-m4-03-get-up",
+    "category": "verbs",
+    "front": "to get up",
+    "back": "levantarse",
+    "example": {
+      "en": "I get up at seven.",
+      "es": "Me levanto a las siete."
+    }
+  },
+  {
+    "id": "a1-m4-03-have-a-shower",
+    "category": "verbs",
+    "front": "to have a shower",
+    "back": "ducharse",
+    "example": {
+      "en": "I have a shower in the morning.",
+      "es": "Me ducho por la mañana."
+    }
+  },
+  {
+    "id": "a1-m4-03-get-dressed",
+    "category": "verbs",
+    "front": "to get dressed",
+    "back": "vestirse",
+    "example": {
+      "en": "She gets dressed after breakfast.",
+      "es": "Se viste después de desayunar."
+    }
+  },
+  {
+    "id": "a1-m4-03-have-breakfast",
+    "category": "verbs",
+    "front": "to have breakfast",
+    "back": "desayunar",
+    "example": {
+      "en": "I always have breakfast.",
+      "es": "Siempre desayuno."
+    },
+    "hint": "Sin artículo: ❌ have the breakfast."
+  },
+  {
+    "id": "a1-m4-03-have-dinner",
+    "category": "verbs",
+    "front": "to have dinner",
+    "back": "cenar",
+    "example": {
+      "en": "We have dinner at nine.",
+      "es": "Cenamos a las nueve."
+    }
+  },
+  {
+    "id": "a1-m4-03-brush-teeth",
+    "category": "verbs",
+    "front": "to brush your teeth",
+    "back": "lavarse los dientes",
+    "example": {
+      "en": "She brushes her teeth.",
+      "es": "Se lava los dientes."
+    }
+  },
+  {
+    "id": "a1-m4-03-go-to-work",
+    "category": "verbs",
+    "front": "to go to work",
+    "back": "ir al trabajo",
+    "example": {
+      "en": "He goes to work by bus.",
+      "es": "Va al trabajo en autobús."
+    }
+  },
+  {
+    "id": "a1-m4-03-do-homework",
+    "category": "verbs",
+    "front": "to do homework",
+    "back": "hacer los deberes",
+    "example": {
+      "en": "I do my homework after school.",
+      "es": "Hago los deberes después del colegio."
+    }
+  },
+  {
+    "id": "a1-m4-03-go-to-bed",
+    "category": "verbs",
+    "front": "to go to bed",
+    "back": "acostarse",
+    "example": {
+      "en": "I go to bed at eleven.",
+      "es": "Me acuesto a las once."
+    }
+  },
+  {
+    "id": "a1-m4-03-to-teach",
+    "category": "verbs",
+    "front": "to teach",
+    "back": "enseñar",
+    "example": {
+      "en": "A teacher teaches students.",
+      "es": "Un profesor enseña a estudiantes."
+    }
+  },
+  {
+    "id": "a1-m4-03-to-take-care",
+    "category": "verbs",
+    "front": "to take care of",
+    "back": "cuidar de",
+    "example": {
+      "en": "A nurse takes care of sick people.",
+      "es": "Una enfermera cuida de los enfermos."
+    }
+  },
+  {
+    "id": "a1-m4-03-to-help",
+    "category": "verbs",
+    "front": "to help",
+    "back": "ayudar",
+    "example": {
+      "en": "A doctor helps sick people.",
+      "es": "Un médico ayuda a los enfermos."
+    }
+  },
+  {
+    "id": "a1-m4-03-to-drive",
+    "category": "verbs",
+    "front": "to drive",
+    "back": "conducir",
+    "example": {
+      "en": "A driver drives a bus.",
+      "es": "Un conductor conduce un autobús."
+    }
+  },
+  {
+    "id": "a1-m4-03-to-design",
+    "category": "verbs",
+    "front": "to design",
+    "back": "diseñar",
+    "example": {
+      "en": "Engineers design things.",
+      "es": "Los ingenieros diseñan cosas."
+    }
+  },
+  {
+    "id": "a1-m4-03-to-build",
+    "category": "verbs",
+    "front": "to build",
+    "back": "construir",
+    "example": {
+      "en": "They build houses.",
+      "es": "Construyen casas."
+    }
+  },
+  {
+    "id": "a1-m4-03-monday",
+    "category": "vocabulary",
+    "front": "Monday",
+    "back": "lunes",
+    "example": {
+      "en": "on Monday",
+      "es": "el lunes"
+    },
+    "hint": "Días siempre con mayúscula."
+  },
+  {
+    "id": "a1-m4-03-tuesday",
+    "category": "vocabulary",
+    "front": "Tuesday",
+    "back": "martes",
+    "example": {
+      "en": "on Tuesdays",
+      "es": "los martes"
+    }
+  },
+  {
+    "id": "a1-m4-03-wednesday",
+    "category": "vocabulary",
+    "front": "Wednesday",
+    "back": "miércoles",
+    "example": {
+      "en": "on Wednesday",
+      "es": "el miércoles"
+    },
+    "hint": "La primera d no suena: /uéns-dei/."
+  },
+  {
+    "id": "a1-m4-03-thursday",
+    "category": "vocabulary",
+    "front": "Thursday",
+    "back": "jueves",
+    "example": {
+      "en": "on Thursday morning",
+      "es": "el jueves por la mañana"
+    }
+  },
+  {
+    "id": "a1-m4-03-friday",
+    "category": "vocabulary",
+    "front": "Friday",
+    "back": "viernes",
+    "example": {
+      "en": "on Fridays",
+      "es": "los viernes"
+    }
+  },
+  {
+    "id": "a1-m4-03-saturday",
+    "category": "vocabulary",
+    "front": "Saturday",
+    "back": "sábado",
+    "example": {
+      "en": "on Saturday",
+      "es": "el sábado"
+    }
+  },
+  {
+    "id": "a1-m4-03-sunday",
+    "category": "vocabulary",
+    "front": "Sunday",
+    "back": "domingo",
+    "example": {
+      "en": "She never works on Sundays.",
+      "es": "Nunca trabaja los domingos."
+    }
+  },
+  {
+    "id": "a1-m4-03-january",
+    "category": "vocabulary",
+    "front": "January",
+    "back": "enero",
+    "example": {
+      "en": "in January",
+      "es": "en enero"
+    },
+    "hint": "Meses con mayúscula."
+  },
+  {
+    "id": "a1-m4-03-february",
+    "category": "vocabulary",
+    "front": "February",
+    "back": "febrero",
+    "example": {
+      "en": "in February",
+      "es": "en febrero"
+    }
+  },
+  {
+    "id": "a1-m4-03-march",
+    "category": "vocabulary",
+    "front": "March",
+    "back": "marzo",
+    "example": {
+      "en": "in March",
+      "es": "en marzo"
+    }
+  },
+  {
+    "id": "a1-m4-03-april",
+    "category": "vocabulary",
+    "front": "April",
+    "back": "abril",
+    "example": {
+      "en": "in April",
+      "es": "en abril"
+    }
+  },
+  {
+    "id": "a1-m4-03-may",
+    "category": "vocabulary",
+    "front": "May",
+    "back": "mayo",
+    "example": {
+      "en": "My birthday is in May.",
+      "es": "Mi cumpleaños es en mayo."
+    }
+  },
+  {
+    "id": "a1-m4-03-june",
+    "category": "vocabulary",
+    "front": "June",
+    "back": "junio",
+    "example": {
+      "en": "in June",
+      "es": "en junio"
+    }
+  },
+  {
+    "id": "a1-m4-03-july",
+    "category": "vocabulary",
+    "front": "July",
+    "back": "julio",
+    "example": {
+      "en": "in July",
+      "es": "en julio"
+    }
+  },
+  {
+    "id": "a1-m4-03-august",
+    "category": "vocabulary",
+    "front": "August",
+    "back": "agosto",
+    "example": {
+      "en": "in August",
+      "es": "en agosto"
+    },
+    "hint": "Suena /ó-gost/."
+  },
+  {
+    "id": "a1-m4-03-september",
+    "category": "vocabulary",
+    "front": "September",
+    "back": "septiembre",
+    "example": {
+      "en": "in September",
+      "es": "en septiembre"
+    }
+  },
+  {
+    "id": "a1-m4-03-october",
+    "category": "vocabulary",
+    "front": "October",
+    "back": "octubre",
+    "example": {
+      "en": "in October",
+      "es": "en octubre"
+    }
+  },
+  {
+    "id": "a1-m4-03-november",
+    "category": "vocabulary",
+    "front": "November",
+    "back": "noviembre",
+    "example": {
+      "en": "in November",
+      "es": "en noviembre"
+    }
+  },
+  {
+    "id": "a1-m4-03-december",
+    "category": "vocabulary",
+    "front": "December",
+    "back": "diciembre",
+    "example": {
+      "en": "in December",
+      "es": "en diciembre"
+    }
+  },
+  {
+    "id": "a1-m4-03-month",
+    "category": "vocabulary",
+    "front": "month",
+    "back": "mes",
+    "example": {
+      "en": "What month is your birthday?",
+      "es": "¿En qué mes es tu cumpleaños?"
+    }
+  },
+  {
+    "id": "a1-m4-03-nurse",
+    "category": "vocabulary",
+    "front": "nurse",
+    "back": "enfermero / enfermera",
+    "example": {
+      "en": "My aunt is a nurse.",
+      "es": "Mi tía es enfermera."
+    }
+  },
+  {
+    "id": "a1-m4-03-doctor",
+    "category": "vocabulary",
+    "front": "doctor",
+    "back": "médico / médica",
+    "example": {
+      "en": "She's a doctor.",
+      "es": "Es médica."
+    }
+  },
+  {
+    "id": "a1-m4-03-driver",
+    "category": "vocabulary",
+    "front": "driver",
+    "back": "conductor / conductora",
+    "example": {
+      "en": "He's a bus driver.",
+      "es": "Es conductor de autobús."
+    }
+  },
+  {
+    "id": "a1-m4-03-student",
+    "category": "vocabulary",
+    "front": "student",
+    "back": "estudiante",
+    "example": {
+      "en": "I'm a student.",
+      "es": "Soy estudiante."
+    }
+  },
+  {
+    "id": "a1-m4-03-restaurant",
+    "category": "vocabulary",
+    "front": "restaurant",
+    "back": "restaurante",
+    "example": {
+      "en": "A chef cooks in a restaurant.",
+      "es": "Un cocinero cocina en un restaurante."
+    }
+  },
+  {
+    "id": "a1-m4-03-sick",
+    "category": "vocabulary",
+    "front": "sick",
+    "back": "enfermo",
+    "example": {
+      "en": "sick people",
+      "es": "gente enferma"
+    }
+  },
+  {
+    "id": "a1-m4-03-by-bus",
+    "category": "vocabulary",
+    "front": "by bus",
+    "back": "en autobús",
+    "example": {
+      "en": "She goes to work by bus.",
+      "es": "Va al trabajo en autobús."
+    }
+  },
+  {
+    "id": "a1-m4-03-routine",
+    "category": "vocabulary",
+    "front": "routine",
+    "back": "rutina",
+    "example": {
+      "en": "my daily routine",
+      "es": "mi rutina diaria"
+    }
+  },
+  {
+    "id": "a1-m4-03-action",
+    "category": "vocabulary",
+    "front": "action",
+    "back": "acción",
+    "example": {
+      "en": "Number the actions in order.",
+      "es": "Numera las acciones en orden."
+    }
+  },
+  {
+    "id": "a1-m4-03-logical",
+    "category": "vocabulary",
+    "front": "logical",
+    "back": "lógico",
+    "example": {
+      "en": "in a logical order",
+      "es": "en un orden lógico"
+    }
+  }
+]

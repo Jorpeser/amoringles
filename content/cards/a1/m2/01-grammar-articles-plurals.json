@@ -1,0 +1,316 @@
+[
+  {
+    "id": "a1-m2-01-a-book",
+    "category": "grammar",
+    "front": "___ book",
+    "back": "a",
+    "example": {
+      "en": "I've got a book.",
+      "es": "Tengo un libro."
+    },
+    "hint": "a + sonido de consonante."
+  },
+  {
+    "id": "a1-m2-01-an-apple",
+    "category": "grammar",
+    "front": "___ apple",
+    "back": "an",
+    "example": {
+      "en": "An apple, please.",
+      "es": "Una manzana, por favor."
+    },
+    "hint": "an + sonido de vocal."
+  },
+  {
+    "id": "a1-m2-01-an-egg",
+    "category": "grammar",
+    "front": "___ egg",
+    "back": "an",
+    "example": {
+      "en": "It's an egg.",
+      "es": "Es un huevo."
+    }
+  },
+  {
+    "id": "a1-m2-01-a-university",
+    "category": "grammar",
+    "front": "___ university",
+    "back": "a",
+    "example": {
+      "en": "She's at a university in London.",
+      "es": "Está en una universidad de Londres."
+    },
+    "hint": "Suena /iu-/: sonido de consonante."
+  },
+  {
+    "id": "a1-m2-01-an-hour",
+    "category": "grammar",
+    "front": "___ hour",
+    "back": "an",
+    "example": {
+      "en": "One hour = an hour.",
+      "es": "Una hora."
+    },
+    "hint": "La h de hour es muda."
+  },
+  {
+    "id": "a1-m2-01-a-house",
+    "category": "grammar",
+    "front": "___ house",
+    "back": "a",
+    "example": {
+      "en": "It's a big house.",
+      "es": "Es una casa grande."
+    },
+    "hint": "Aquí la h sí suena."
+  },
+  {
+    "id": "a1-m2-01-an-idea",
+    "category": "grammar",
+    "front": "___ idea",
+    "back": "an",
+    "example": {
+      "en": "That's an idea!",
+      "es": "¡Es una idea!"
+    }
+  },
+  {
+    "id": "a1-m2-01-plural-bus",
+    "category": "grammar",
+    "front": "bus → (plural)",
+    "back": "buses",
+    "example": {
+      "en": "Two buses.",
+      "es": "Dos autobuses."
+    },
+    "hint": "-s, -x, -ch, -sh → -es"
+  },
+  {
+    "id": "a1-m2-01-plural-box",
+    "category": "grammar",
+    "front": "box → (plural)",
+    "back": "boxes",
+    "example": {
+      "en": "Three boxes.",
+      "es": "Tres cajas."
+    }
+  },
+  {
+    "id": "a1-m2-01-plural-watch",
+    "category": "grammar",
+    "front": "watch → (plural)",
+    "back": "watches",
+    "example": {
+      "en": "These watches are new.",
+      "es": "Estos relojes son nuevos."
+    }
+  },
+  {
+    "id": "a1-m2-01-plural-city",
+    "category": "grammar",
+    "front": "city → (plural)",
+    "back": "cities",
+    "example": {
+      "en": "Two big cities.",
+      "es": "Dos ciudades grandes."
+    },
+    "hint": "consonante + y → -ies"
+  },
+  {
+    "id": "a1-m2-01-plural-baby",
+    "category": "grammar",
+    "front": "baby → (plural)",
+    "back": "babies",
+    "example": {
+      "en": "Two babies.",
+      "es": "Dos bebés."
+    }
+  },
+  {
+    "id": "a1-m2-01-plural-day",
+    "category": "grammar",
+    "front": "day → (plural)",
+    "back": "days",
+    "example": {
+      "en": "Five days.",
+      "es": "Cinco días."
+    },
+    "hint": "vocal + y → solo -s"
+  },
+  {
+    "id": "a1-m2-01-plural-child",
+    "category": "grammar",
+    "front": "child → (plural)",
+    "back": "children",
+    "example": {
+      "en": "Two children.",
+      "es": "Dos niños."
+    },
+    "hint": "❌ childs"
+  },
+  {
+    "id": "a1-m2-01-plural-man",
+    "category": "grammar",
+    "front": "man → (plural)",
+    "back": "men",
+    "example": {
+      "en": "Three men.",
+      "es": "Tres hombres."
+    }
+  },
+  {
+    "id": "a1-m2-01-plural-woman",
+    "category": "grammar",
+    "front": "woman → (plural)",
+    "back": "women",
+    "example": {
+      "en": "Two women.",
+      "es": "Dos mujeres."
+    },
+    "hint": "Suena /uí-min/."
+  },
+  {
+    "id": "a1-m2-01-plural-person",
+    "category": "grammar",
+    "front": "person → (plural)",
+    "back": "people",
+    "example": {
+      "en": "Ten people.",
+      "es": "Diez personas."
+    },
+    "hint": "❌ persons"
+  },
+  {
+    "id": "a1-m2-01-this",
+    "category": "grammar",
+    "front": "___ pen (cerca, uno)",
+    "back": "this",
+    "example": {
+      "en": "This pen is new.",
+      "es": "Este boli es nuevo."
+    }
+  },
+  {
+    "id": "a1-m2-01-these",
+    "category": "grammar",
+    "front": "___ books (cerca, varios)",
+    "back": "these",
+    "example": {
+      "en": "These books are old.",
+      "es": "Estos libros son viejos."
+    },
+    "hint": "Suena /díis/, larga."
+  },
+  {
+    "id": "a1-m2-01-that",
+    "category": "grammar",
+    "front": "___ man (lejos, uno)",
+    "back": "that",
+    "example": {
+      "en": "Who is that man?",
+      "es": "¿Quién es ese hombre?"
+    }
+  },
+  {
+    "id": "a1-m2-01-those",
+    "category": "grammar",
+    "front": "___ shoes (lejos, varios)",
+    "back": "those",
+    "example": {
+      "en": "Those shoes are dirty.",
+      "es": "Esos zapatos están sucios."
+    }
+  },
+  {
+    "id": "a1-m2-01-this-books",
+    "category": "grammar",
+    "front": "«este / estos libros»",
+    "back": "this book / these books",
+    "example": {
+      "en": "This book is new. These books are old.",
+      "es": "Este libro es nuevo. Estos son viejos."
+    },
+    "hint": "❌ this books"
+  },
+  {
+    "id": "a1-m2-01-teacher-article",
+    "category": "grammar",
+    "front": "«Soy profesora.»",
+    "back": "I'm a teacher.",
+    "example": {
+      "en": "He's a teacher too.",
+      "es": "Él también es profesor."
+    },
+    "hint": "❌ I'm teacher."
+  },
+  {
+    "id": "a1-m2-01-to-think",
+    "category": "verbs",
+    "front": "to think",
+    "back": "pensar",
+    "example": {
+      "en": "Think about the sound.",
+      "es": "Piensa en el sonido."
+    }
+  },
+  {
+    "id": "a1-m2-01-to-change",
+    "category": "verbs",
+    "front": "to change",
+    "back": "cambiar",
+    "example": {
+      "en": "Change the sentence to plural.",
+      "es": "Pasa la frase a plural."
+    }
+  },
+  {
+    "id": "a1-m2-01-sound",
+    "category": "vocabulary",
+    "front": "sound",
+    "back": "sonido",
+    "example": {
+      "en": "Think about the sound, not the letter.",
+      "es": "Piensa en el sonido, no en la letra."
+    }
+  },
+  {
+    "id": "a1-m2-01-singular",
+    "category": "vocabulary",
+    "front": "singular",
+    "back": "singular",
+    "example": {
+      "en": "Write the singular.",
+      "es": "Escribe el singular."
+    }
+  },
+  {
+    "id": "a1-m2-01-plural",
+    "category": "vocabulary",
+    "front": "plural",
+    "back": "plural",
+    "example": {
+      "en": "Write the plural of \"city\".",
+      "es": "Escribe el plural de \"city\"."
+    }
+  },
+  {
+    "id": "a1-m2-01-clue",
+    "category": "vocabulary",
+    "front": "clue",
+    "back": "pista",
+    "example": {
+      "en": "The clue in brackets helps you.",
+      "es": "La pista entre paréntesis te ayuda."
+    }
+  },
+  {
+    "id": "a1-m2-01-brackets",
+    "category": "vocabulary",
+    "front": "brackets",
+    "back": "paréntesis",
+    "example": {
+      "en": "Use the word in brackets.",
+      "es": "Usa la palabra entre paréntesis."
+    }
+  }
+]

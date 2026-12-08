@@ -1,0 +1,95 @@
+[
+  {
+    "id": "a1-m6-05-beach",
+    "category": "vocabulary",
+    "front": "beach",
+    "back": "playa",
+    "example": {
+      "en": "Greetings from the beach!",
+      "es": "¡Saludos desde la playa!"
+    }
+  },
+  {
+    "id": "a1-m6-05-sand",
+    "category": "vocabulary",
+    "front": "sand",
+    "back": "arena",
+    "example": {
+      "en": "I'm lying on the sand.",
+      "es": "Estoy tumbado en la arena."
+    }
+  },
+  {
+    "id": "a1-m6-05-sea",
+    "category": "vocabulary",
+    "front": "sea",
+    "back": "mar",
+    "example": {
+      "en": "We were in the sea for hours.",
+      "es": "Estuvimos horas en el mar."
+    }
+  },
+  {
+    "id": "a1-m6-05-market",
+    "category": "vocabulary",
+    "front": "market",
+    "back": "mercado",
+    "example": {
+      "en": "There was a big market in the town.",
+      "es": "Había un mercado grande en el pueblo."
+    }
+  },
+  {
+    "id": "a1-m6-05-went-swimming",
+    "category": "grammar",
+    "front": "«Fuimos a nadar.»",
+    "back": "We went swimming.",
+    "example": {
+      "en": "Yesterday we went swimming.",
+      "es": "Ayer fuimos a nadar."
+    },
+    "hint": "❌ went to swimming"
+  },
+  {
+    "id": "a1-m6-05-wish-you-were-here",
+    "category": "vocabulary",
+    "front": "Wish you were here.",
+    "back": "Ojalá estuvieras aquí.",
+    "example": {
+      "en": "See you soon! Wish you were here.",
+      "es": "¡Hasta pronto! Ojalá estuvieras aquí."
+    }
+  },
+  {
+    "id": "a1-m6-05-the-weather-is",
+    "category": "grammar",
+    "front": "«Hace un tiempo precioso.»",
+    "back": "The weather is beautiful.",
+    "example": {
+      "en": "The weather is beautiful and sunny.",
+      "es": "Hace un tiempo precioso y soleado."
+    },
+    "hint": "❌ The weather makes…"
+  },
+  {
+    "id": "a1-m6-05-yesterday-were",
+    "category": "grammar",
+    "front": "Yesterday we ___ at the beach.",
+    "back": "were",
+    "example": {
+      "en": "Yesterday we were at the beach.",
+      "es": "Ayer estuvimos en la playa."
+    },
+    "hint": "Yesterday → pasado."
+  },
+  {
+    "id": "a1-m6-05-for-hours",
+    "category": "vocabulary",
+    "front": "for hours",
+    "back": "durante horas",
+    "example": {
+      "en": "We were in the sea for hours.",
+      "es": "Estuvimos horas en el mar."
+    }
+  }
+]

@@ -552,3 +552,63 @@ h3 {
     transition: none;
   }
 }
+
+/* ── Flashcard — two faces stacked in one grid cell, rotateY flip ─────── */
+
+.flashcard {
+  display: block;
+  width: 100%;
+  padding: 0;
+  border: 0;
+  background: none;
+  color: inherit;
+  font: inherit;
+  text-align: center;
+  cursor: pointer;
+  perspective: 1200px;
+}
+
+.flashcard[data-flipped] {
+  cursor: default;
+}
+
+.flashcard__inner {
+  display: grid;
+  transform-style: preserve-3d;
+  transition: transform var(--dur-long) var(--ease-out);
+}
+
+.flashcard[data-flipped] .flashcard__inner {
+  transform: rotateY(180deg);
+}
+
+/* Both faces share the cell, so the card is as tall as its longer side. */
+.flashcard__face {
+  grid-area: 1 / 1;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+  min-height: 18rem;
+  padding: var(--space-xl) var(--space-lg);
+  border: var(--rule-hair) solid var(--color-rule-strong);
+  border-radius: var(--radius-md);
+  background-color: var(--color-paper);
+  backface-visibility: hidden;
+  overflow-wrap: anywhere;
+}
+
+.flashcard__face--back {
+  transform: rotateY(180deg);
+  background-color: var(--color-paper-2);
+}
+
+.flashcard:hover:not([data-flipped]) .flashcard__face {
+  border-color: var(--color-accent);
+}
+
+@media (prefers-reduced-motion: reduce) {
+  .flashcard__inner {
+    transition: none;
+  }
+}

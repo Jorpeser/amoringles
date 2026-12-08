@@ -1,0 +1,282 @@
+[
+  {
+    "id": "a1-m6-01-is-playing",
+    "category": "grammar",
+    "front": "A boy ___ football now. (play)",
+    "back": "is playing",
+    "example": {
+      "en": "A boy is playing football.",
+      "es": "Un niño está jugando al fútbol."
+    },
+    "hint": "be + -ing"
+  },
+  {
+    "id": "a1-m6-01-im-working",
+    "category": "grammar",
+    "front": "«Estoy trabajando.»",
+    "back": "I'm working.",
+    "example": {
+      "en": "I'm working right now.",
+      "es": "Ahora mismo estoy trabajando."
+    },
+    "hint": "❌ I working."
+  },
+  {
+    "id": "a1-m6-01-isnt-raining",
+    "category": "grammar",
+    "front": "It ___ raining. (negativa)",
+    "back": "isn't",
+    "example": {
+      "en": "It isn't raining.",
+      "es": "No está lloviendo."
+    }
+  },
+  {
+    "id": "a1-m6-01-are-you-listening",
+    "category": "grammar",
+    "front": "___ you ___? (listen)",
+    "back": "Are … listening",
+    "example": {
+      "en": "Are you listening?",
+      "es": "¿Estás escuchando?"
+    },
+    "hint": "❌ Are you listen?"
+  },
+  {
+    "id": "a1-m6-01-its-snowing",
+    "category": "grammar",
+    "front": "Look! It ___! (snow)",
+    "back": "'s snowing",
+    "example": {
+      "en": "Look! It's snowing!",
+      "es": "¡Mira! ¡Está nevando!"
+    },
+    "hint": "❌ It snows (ahora)."
+  },
+  {
+    "id": "a1-m6-01-lying",
+    "category": "grammar",
+    "front": "lie + -ing",
+    "back": "lying",
+    "example": {
+      "en": "I'm lying on the sofa.",
+      "es": "Estoy tumbado en el sofá."
+    },
+    "hint": "-ie → -ying"
+  },
+  {
+    "id": "a1-m6-01-making",
+    "category": "grammar",
+    "front": "make + -ing",
+    "back": "making",
+    "example": {
+      "en": "She's making dinner.",
+      "es": "Está haciendo la cena."
+    }
+  },
+  {
+    "id": "a1-m6-01-stopping",
+    "category": "grammar",
+    "front": "stop + -ing",
+    "back": "stopping",
+    "example": {
+      "en": "The bus is stopping.",
+      "es": "El autobús está parando."
+    }
+  },
+  {
+    "id": "a1-m6-01-beginning",
+    "category": "grammar",
+    "front": "begin + -ing",
+    "back": "beginning",
+    "example": {
+      "en": "The film is beginning.",
+      "es": "La película está empezando."
+    }
+  },
+  {
+    "id": "a1-m6-01-simple-vs-cont",
+    "category": "grammar",
+    "front": "I usually ___ to work, but today I'm driving. (walk)",
+    "back": "walk",
+    "example": {
+      "en": "I usually walk to work, but today I'm driving.",
+      "es": "Normalmente voy andando, pero hoy voy en coche."
+    },
+    "hint": "General → simple; ahora → continuous."
+  },
+  {
+    "id": "a1-m6-01-works-in-bank",
+    "category": "grammar",
+    "front": "She ___ in a bank. (trabajo estable)",
+    "back": "works",
+    "example": {
+      "en": "She works in a bank.",
+      "es": "Trabaja en un banco."
+    },
+    "hint": "Rutina → simple."
+  },
+  {
+    "id": "a1-m6-01-on-holiday",
+    "category": "grammar",
+    "front": "She ___ today — she's on holiday. (not work)",
+    "back": "isn't working",
+    "example": {
+      "en": "She isn't working today.",
+      "es": "Hoy no trabaja."
+    },
+    "hint": "Temporal → continuous."
+  },
+  {
+    "id": "a1-m6-01-right-now",
+    "category": "grammar",
+    "front": "right now",
+    "back": "ahora mismo",
+    "example": {
+      "en": "Right now, I'm sitting in the garden.",
+      "es": "Ahora mismo estoy sentado en el jardín."
+    },
+    "hint": "Señal de continuous."
+  },
+  {
+    "id": "a1-m6-01-at-the-moment",
+    "category": "grammar",
+    "front": "at the moment",
+    "back": "en este momento",
+    "example": {
+      "en": "She's studying at the moment.",
+      "es": "En este momento está estudiando."
+    }
+  },
+  {
+    "id": "a1-m6-01-to-listen",
+    "category": "verbs",
+    "front": "to listen (to)",
+    "back": "escuchar",
+    "example": {
+      "en": "I'm listening to music.",
+      "es": "Estoy escuchando música."
+    }
+  },
+  {
+    "id": "a1-m6-01-to-snow",
+    "category": "verbs",
+    "front": "to snow",
+    "back": "nevar",
+    "example": {
+      "en": "It's snowing!",
+      "es": "¡Está nevando!"
+    }
+  },
+  {
+    "id": "a1-m6-01-to-rain",
+    "category": "verbs",
+    "front": "to rain",
+    "back": "llover",
+    "example": {
+      "en": "It's raining.",
+      "es": "Está lloviendo."
+    }
+  },
+  {
+    "id": "a1-m6-01-to-talk",
+    "category": "verbs",
+    "front": "to talk",
+    "back": "hablar, charlar",
+    "example": {
+      "en": "Two women are talking.",
+      "es": "Dos mujeres están hablando."
+    }
+  },
+  {
+    "id": "a1-m6-01-to-walk",
+    "category": "verbs",
+    "front": "to walk",
+    "back": "andar, caminar",
+    "example": {
+      "en": "I walk to work.",
+      "es": "Voy andando al trabajo."
+    }
+  },
+  {
+    "id": "a1-m6-01-to-lie",
+    "category": "verbs",
+    "front": "to lie (down)",
+    "back": "tumbarse, estar tumbado",
+    "example": {
+      "en": "I'm lying on the sofa.",
+      "es": "Estoy tumbado en el sofá."
+    }
+  },
+  {
+    "id": "a1-m6-01-to-stop",
+    "category": "verbs",
+    "front": "to stop",
+    "back": "parar",
+    "example": {
+      "en": "Stop!",
+      "es": "¡Para!"
+    }
+  },
+  {
+    "id": "a1-m6-01-bench",
+    "category": "vocabulary",
+    "front": "bench",
+    "back": "banco (para sentarse)",
+    "example": {
+      "en": "They're sitting on a bench.",
+      "es": "Están sentados en un banco."
+    },
+    "hint": "El banco del dinero es bank."
+  },
+  {
+    "id": "a1-m6-01-today",
+    "category": "vocabulary",
+    "front": "today",
+    "back": "hoy",
+    "example": {
+      "en": "Today I'm driving.",
+      "es": "Hoy voy en coche."
+    }
+  },
+  {
+    "id": "a1-m6-01-now",
+    "category": "vocabulary",
+    "front": "now",
+    "back": "ahora",
+    "example": {
+      "en": "What are you doing now?",
+      "es": "¿Qué estás haciendo ahora?"
+    }
+  },
+  {
+    "id": "a1-m6-01-tense",
+    "category": "vocabulary",
+    "front": "tense",
+    "back": "tiempo verbal",
+    "example": {
+      "en": "Choose the correct tense.",
+      "es": "Elige el tiempo verbal correcto."
+    }
+  },
+  {
+    "id": "a1-m6-01-to-imagine",
+    "category": "verbs",
+    "front": "to imagine",
+    "back": "imaginar",
+    "example": {
+      "en": "Imagine a photo of a park.",
+      "es": "Imagina una foto de un parque."
+    }
+  },
+  {
+    "id": "a1-m6-01-photo",
+    "category": "vocabulary",
+    "front": "photo",
+    "back": "foto",
+    "example": {
+      "en": "a photo of my family",
+      "es": "una foto de mi familia"
+    }
+  }
+]

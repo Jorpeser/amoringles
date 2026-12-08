@@ -3,8 +3,8 @@ import { AppShell } from '../components/AppShell'
 import { BookIcon, CardsIcon } from '../components/icons'
 
 const sections = [
-  { to: '/app/lessons', title: 'Lessons', Icon: BookIcon },
-  { to: '/app/cards', title: 'Cards', Icon: CardsIcon },
+  { to: '/app/lessons', title: 'Lecciones', Icon: BookIcon },
+  { to: '/app/cards', title: 'Tarjetas', Icon: CardsIcon },
 ]
 
 export function HomePage() {
@@ -24,15 +24,6 @@ export function HomePage() {
           </li>
         ))}
       </ul>
-    </AppShell>
-  )
-}
-
-export function CardsPage() {
-  return (
-    <AppShell trail={[{ label: 'Inicio', to: '/app' }, { label: 'Cards' }]}>
-      <h1 className="text-2xl font-bold">Cards</h1>
-      <p className="mt-xs text-sm text-muted">Próximamente.</p>
     </AppShell>
   )
 }

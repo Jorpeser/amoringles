@@ -1,0 +1,331 @@
+[
+  {
+    "id": "a1-m5-01-love-cooking",
+    "category": "grammar",
+    "front": "«Me encanta cocinar.»",
+    "back": "I love cooking.",
+    "example": {
+      "en": "She loves dancing.",
+      "es": "Le encanta bailar."
+    },
+    "hint": "like/love/hate + -ing"
+  },
+  {
+    "id": "a1-m5-01-hate-getting-up",
+    "category": "grammar",
+    "front": "She hates ___ up early. (get)",
+    "back": "getting",
+    "example": {
+      "en": "She hates getting up early.",
+      "es": "Odia madrugar."
+    }
+  },
+  {
+    "id": "a1-m5-01-like-to-swimming",
+    "category": "grammar",
+    "front": "«Me gusta nadar.»",
+    "back": "I like swimming.",
+    "example": {
+      "en": "I like swimming in the summer.",
+      "es": "Me gusta nadar en verano."
+    },
+    "hint": "❌ I like to swimming."
+  },
+  {
+    "id": "a1-m5-01-swimming",
+    "category": "grammar",
+    "front": "swim + -ing",
+    "back": "swimming",
+    "example": {
+      "en": "I love swimming.",
+      "es": "Me encanta nadar."
+    },
+    "hint": "Se dobla la m."
+  },
+  {
+    "id": "a1-m5-01-running",
+    "category": "grammar",
+    "front": "run + -ing",
+    "back": "running",
+    "example": {
+      "en": "He goes running.",
+      "es": "Sale a correr."
+    }
+  },
+  {
+    "id": "a1-m5-01-dancing",
+    "category": "grammar",
+    "front": "dance + -ing",
+    "back": "dancing",
+    "example": {
+      "en": "We love dancing.",
+      "es": "Nos encanta bailar."
+    },
+    "hint": "La e cae."
+  },
+  {
+    "id": "a1-m5-01-writing",
+    "category": "grammar",
+    "front": "write + -ing",
+    "back": "writing",
+    "example": {
+      "en": "I like writing.",
+      "es": "Me gusta escribir."
+    }
+  },
+  {
+    "id": "a1-m5-01-shopping",
+    "category": "grammar",
+    "front": "shop + -ing",
+    "back": "shopping",
+    "example": {
+      "en": "I don't like shopping.",
+      "es": "No me gusta ir de compras."
+    }
+  },
+  {
+    "id": "a1-m5-01-travelling",
+    "category": "grammar",
+    "front": "travel + -ing",
+    "back": "travelling",
+    "example": {
+      "en": "She loves travelling.",
+      "es": "Le encanta viajar."
+    },
+    "hint": "Británico: doble l."
+  },
+  {
+    "id": "a1-m5-01-i-like-coffee",
+    "category": "grammar",
+    "front": "«Me gusta el café.»",
+    "back": "I like coffee.",
+    "example": {
+      "en": "My friend likes coffee.",
+      "es": "A mi amigo le gusta el café."
+    },
+    "hint": "Quien disfruta es el sujeto."
+  },
+  {
+    "id": "a1-m5-01-friend-hates",
+    "category": "grammar",
+    "front": "My friend ___ cooking. (hate)",
+    "back": "hates",
+    "example": {
+      "en": "My friend hates cooking.",
+      "es": "Mi amigo odia cocinar."
+    }
+  },
+  {
+    "id": "a1-m5-01-me",
+    "category": "grammar",
+    "front": "I → (objeto)",
+    "back": "me",
+    "example": {
+      "en": "Wait for me!",
+      "es": "¡Espérame!"
+    }
+  },
+  {
+    "id": "a1-m5-01-him",
+    "category": "grammar",
+    "front": "he → (objeto)",
+    "back": "him",
+    "example": {
+      "en": "She loves him.",
+      "es": "Ella lo quiere."
+    },
+    "hint": "❌ She loves he."
+  },
+  {
+    "id": "a1-m5-01-her-obj",
+    "category": "grammar",
+    "front": "«¿La conoces?»",
+    "back": "Do you know her?",
+    "example": {
+      "en": "I like her a lot.",
+      "es": "La quiero mucho."
+    }
+  },
+  {
+    "id": "a1-m5-01-us",
+    "category": "grammar",
+    "front": "we → (objeto)",
+    "back": "us",
+    "example": {
+      "en": "They visit us every month.",
+      "es": "Nos visitan cada mes."
+    }
+  },
+  {
+    "id": "a1-m5-01-them",
+    "category": "grammar",
+    "front": "they → (objeto)",
+    "back": "them",
+    "example": {
+      "en": "I love them.",
+      "es": "Los quiero."
+    }
+  },
+  {
+    "id": "a1-m5-01-it-obj",
+    "category": "grammar",
+    "front": "«Lo odio.»",
+    "back": "I hate it.",
+    "example": {
+      "en": "I love it!",
+      "es": "¡Me encanta!"
+    }
+  },
+  {
+    "id": "a1-m5-01-object-position",
+    "category": "grammar",
+    "front": "«La quiero.»",
+    "back": "I love her.",
+    "example": {
+      "en": "I love her and she loves me.",
+      "es": "La quiero y ella me quiere."
+    },
+    "hint": "Siempre detrás del verbo."
+  },
+  {
+    "id": "a1-m5-01-wait-for",
+    "category": "grammar",
+    "front": "«Odiamos esperarlos.»",
+    "back": "We hate waiting for them.",
+    "example": {
+      "en": "Wait for me!",
+      "es": "¡Espérame!"
+    },
+    "hint": "wait for: la preposición no se suelta."
+  },
+  {
+    "id": "a1-m5-01-to-hate",
+    "category": "verbs",
+    "front": "to hate",
+    "back": "odiar",
+    "example": {
+      "en": "I hate waiting.",
+      "es": "Odio esperar."
+    }
+  },
+  {
+    "id": "a1-m5-01-to-wait",
+    "category": "verbs",
+    "front": "to wait for",
+    "back": "esperar (a alguien)",
+    "example": {
+      "en": "I'm waiting for my sister.",
+      "es": "Espero a mi hermana."
+    }
+  },
+  {
+    "id": "a1-m5-01-to-know",
+    "category": "verbs",
+    "front": "to know",
+    "back": "conocer / saber",
+    "example": {
+      "en": "Do you know Tom?",
+      "es": "¿Conoces a Tom?"
+    }
+  },
+  {
+    "id": "a1-m5-01-to-visit",
+    "category": "verbs",
+    "front": "to visit",
+    "back": "visitar",
+    "example": {
+      "en": "We visit our grandparents on Sundays.",
+      "es": "Visitamos a nuestros abuelos los domingos."
+    }
+  },
+  {
+    "id": "a1-m5-01-to-travel",
+    "category": "verbs",
+    "front": "to travel",
+    "back": "viajar",
+    "example": {
+      "en": "I love travelling.",
+      "es": "Me encanta viajar."
+    }
+  },
+  {
+    "id": "a1-m5-01-to-sit",
+    "category": "verbs",
+    "front": "to sit",
+    "back": "sentarse, estar sentado",
+    "example": {
+      "en": "I like sitting in the garden.",
+      "es": "Me gusta sentarme en el jardín."
+    }
+  },
+  {
+    "id": "a1-m5-01-film",
+    "category": "vocabulary",
+    "front": "film",
+    "back": "película",
+    "example": {
+      "en": "We like watching films together.",
+      "es": "Nos gusta ver películas juntos."
+    }
+  },
+  {
+    "id": "a1-m5-01-together",
+    "category": "vocabulary",
+    "front": "together",
+    "back": "juntos",
+    "example": {
+      "en": "We cook together.",
+      "es": "Cocinamos juntos."
+    }
+  },
+  {
+    "id": "a1-m5-01-every-month",
+    "category": "vocabulary",
+    "front": "every month",
+    "back": "cada mes",
+    "example": {
+      "en": "They visit us every month.",
+      "es": "Nos visitan cada mes."
+    }
+  },
+  {
+    "id": "a1-m5-01-a-lot",
+    "category": "vocabulary",
+    "front": "a lot",
+    "back": "mucho",
+    "example": {
+      "en": "I like her a lot.",
+      "es": "Me cae muy bien."
+    }
+  },
+  {
+    "id": "a1-m5-01-pronoun",
+    "category": "vocabulary",
+    "front": "pronoun",
+    "back": "pronombre",
+    "example": {
+      "en": "Replace the words with a pronoun.",
+      "es": "Sustituye las palabras por un pronombre."
+    }
+  },
+  {
+    "id": "a1-m5-01-bold",
+    "category": "vocabulary",
+    "front": "in bold",
+    "back": "en negrita",
+    "example": {
+      "en": "Replace the words in bold.",
+      "es": "Sustituye las palabras en negrita."
+    }
+  },
+  {
+    "id": "a1-m5-01-to-replace",
+    "category": "verbs",
+    "front": "to replace",
+    "back": "sustituir",
+    "example": {
+      "en": "Replace the words in bold.",
+      "es": "Sustituye las palabras en negrita."
+    }
+  }
+]

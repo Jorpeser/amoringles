@@ -1,0 +1,314 @@
+[
+  {
+    "id": "a1-m4-01-she-works",
+    "category": "grammar",
+    "front": "She ___ in a hospital. (work)",
+    "back": "works",
+    "example": {
+      "en": "She works in a hospital.",
+      "es": "Trabaja en un hospital."
+    },
+    "hint": "he/she/it → -s. Siempre."
+  },
+  {
+    "id": "a1-m4-01-he-watches",
+    "category": "grammar",
+    "front": "He ___ TV. (watch)",
+    "back": "watches",
+    "example": {
+      "en": "He watches TV at night.",
+      "es": "Ve la tele por la noche."
+    },
+    "hint": "-ch → -es"
+  },
+  {
+    "id": "a1-m4-01-she-goes",
+    "category": "grammar",
+    "front": "She ___ to school. (go)",
+    "back": "goes",
+    "example": {
+      "en": "She goes to school by bus.",
+      "es": "Va al colegio en autobús."
+    }
+  },
+  {
+    "id": "a1-m4-01-he-does",
+    "category": "grammar",
+    "front": "he + do →",
+    "back": "does",
+    "example": {
+      "en": "He does his homework.",
+      "es": "Hace los deberes."
+    },
+    "hint": "Suena /das/."
+  },
+  {
+    "id": "a1-m4-01-she-studies",
+    "category": "grammar",
+    "front": "She ___ English. (study)",
+    "back": "studies",
+    "example": {
+      "en": "She studies English.",
+      "es": "Estudia inglés."
+    },
+    "hint": "consonante + y → -ies"
+  },
+  {
+    "id": "a1-m4-01-he-plays",
+    "category": "grammar",
+    "front": "He ___ football. (play)",
+    "back": "plays",
+    "example": {
+      "en": "He plays football on Sundays.",
+      "es": "Juega al fútbol los domingos."
+    },
+    "hint": "vocal + y → solo -s"
+  },
+  {
+    "id": "a1-m4-01-she-has",
+    "category": "grammar",
+    "front": "She ___ breakfast at 8. (have)",
+    "back": "has",
+    "example": {
+      "en": "She has breakfast at 8.",
+      "es": "Desayuna a las 8."
+    },
+    "hint": "❌ haves"
+  },
+  {
+    "id": "a1-m4-01-they-dont",
+    "category": "grammar",
+    "front": "They ___ live in Madrid. (negativa)",
+    "back": "don't",
+    "example": {
+      "en": "They don't live in Madrid.",
+      "es": "No viven en Madrid."
+    }
+  },
+  {
+    "id": "a1-m4-01-he-doesnt",
+    "category": "grammar",
+    "front": "He ___ like coffee. (negativa)",
+    "back": "doesn't",
+    "example": {
+      "en": "He doesn't like coffee.",
+      "es": "No le gusta el café."
+    }
+  },
+  {
+    "id": "a1-m4-01-doesnt-like",
+    "category": "grammar",
+    "front": "He doesn't ___ coffee. (like)",
+    "back": "like",
+    "example": {
+      "en": "He doesn't like coffee.",
+      "es": "No le gusta el café."
+    },
+    "hint": "Una sola -s por frase: ❌ doesn't likes."
+  },
+  {
+    "id": "a1-m4-01-do-you",
+    "category": "grammar",
+    "front": "___ you speak English?",
+    "back": "Do",
+    "example": {
+      "en": "Do you speak English?",
+      "es": "¿Hablas inglés?"
+    },
+    "hint": "❌ Speak you English?"
+  },
+  {
+    "id": "a1-m4-01-does-she",
+    "category": "grammar",
+    "front": "___ she work on Saturdays?",
+    "back": "Does",
+    "example": {
+      "en": "Does she work on Saturdays?",
+      "es": "¿Trabaja los sábados?"
+    }
+  },
+  {
+    "id": "a1-m4-01-what-time-does",
+    "category": "grammar",
+    "front": "«¿A qué hora abre la tienda?»",
+    "back": "What time does the shop open?",
+    "example": {
+      "en": "The shop opens at 9.",
+      "es": "La tienda abre a las 9."
+    },
+    "hint": "❌ What time opens the shop?"
+  },
+  {
+    "id": "a1-m4-01-where-do",
+    "category": "grammar",
+    "front": "Where ___ they live?",
+    "back": "do",
+    "example": {
+      "en": "Where do they live?",
+      "es": "¿Dónde viven?"
+    }
+  },
+  {
+    "id": "a1-m4-01-yes-i-do",
+    "category": "grammar",
+    "front": "Do you like pizza? — Yes, I ___.",
+    "back": "do",
+    "example": {
+      "en": "Yes, I do.",
+      "es": "Sí."
+    },
+    "hint": "❌ Yes, I like."
+  },
+  {
+    "id": "a1-m4-01-no-she-doesnt",
+    "category": "grammar",
+    "front": "Does she live near you? — No, she ___.",
+    "back": "doesn't",
+    "example": {
+      "en": "No, she doesn't.",
+      "es": "No."
+    }
+  },
+  {
+    "id": "a1-m4-01-she-no-works",
+    "category": "grammar",
+    "front": "«Ella no trabaja.»",
+    "back": "She doesn't work.",
+    "example": {
+      "en": "She doesn't work on Sundays.",
+      "es": "No trabaja los domingos."
+    },
+    "hint": "❌ She no works."
+  },
+  {
+    "id": "a1-m4-01-to-work",
+    "category": "verbs",
+    "front": "to work",
+    "back": "trabajar",
+    "example": {
+      "en": "I work in a hospital.",
+      "es": "Trabajo en un hospital."
+    }
+  },
+  {
+    "id": "a1-m4-01-to-study",
+    "category": "verbs",
+    "front": "to study",
+    "back": "estudiar",
+    "example": {
+      "en": "She studies at university.",
+      "es": "Estudia en la universidad."
+    }
+  },
+  {
+    "id": "a1-m4-01-to-watch",
+    "category": "verbs",
+    "front": "to watch",
+    "back": "mirar, ver (TV, un partido)",
+    "example": {
+      "en": "We watch TV at night.",
+      "es": "Vemos la tele por la noche."
+    }
+  },
+  {
+    "id": "a1-m4-01-to-wash",
+    "category": "verbs",
+    "front": "to wash",
+    "back": "lavar",
+    "example": {
+      "en": "He washes the car on Saturdays.",
+      "es": "Lava el coche los sábados."
+    }
+  },
+  {
+    "id": "a1-m4-01-to-go",
+    "category": "verbs",
+    "front": "to go",
+    "back": "ir",
+    "example": {
+      "en": "I go to work by bus.",
+      "es": "Voy al trabajo en autobús."
+    }
+  },
+  {
+    "id": "a1-m4-01-to-do",
+    "category": "verbs",
+    "front": "to do",
+    "back": "hacer",
+    "example": {
+      "en": "What do you do?",
+      "es": "¿A qué te dedicas?"
+    }
+  },
+  {
+    "id": "a1-m4-01-to-fly",
+    "category": "verbs",
+    "front": "to fly",
+    "back": "volar",
+    "example": {
+      "en": "I fly to London on Monday.",
+      "es": "Vuelo a Londres el lunes."
+    }
+  },
+  {
+    "id": "a1-m4-01-to-carry",
+    "category": "verbs",
+    "front": "to carry",
+    "back": "llevar (cargando)",
+    "example": {
+      "en": "She carries a heavy bag.",
+      "es": "Lleva una bolsa pesada."
+    }
+  },
+  {
+    "id": "a1-m4-01-to-say",
+    "category": "verbs",
+    "front": "to say",
+    "back": "decir",
+    "example": {
+      "en": "What does it say?",
+      "es": "¿Qué dice?"
+    },
+    "hint": "says suena /ses/."
+  },
+  {
+    "id": "a1-m4-01-to-eat",
+    "category": "verbs",
+    "front": "to eat",
+    "back": "comer",
+    "example": {
+      "en": "We eat at home on Sundays.",
+      "es": "Los domingos comemos en casa."
+    }
+  },
+  {
+    "id": "a1-m4-01-hospital",
+    "category": "vocabulary",
+    "front": "hospital",
+    "back": "hospital",
+    "example": {
+      "en": "She works in a hospital.",
+      "es": "Trabaja en un hospital."
+    }
+  },
+  {
+    "id": "a1-m4-01-verb",
+    "category": "vocabulary",
+    "front": "verb",
+    "back": "verbo",
+    "example": {
+      "en": "Use the verb in brackets.",
+      "es": "Usa el verbo entre paréntesis."
+    }
+  },
+  {
+    "id": "a1-m4-01-correct-form",
+    "category": "vocabulary",
+    "front": "the correct form",
+    "back": "la forma correcta",
+    "example": {
+      "en": "Write the correct form of the verb.",
+      "es": "Escribe la forma correcta del verbo."
+    }
+  }
+]

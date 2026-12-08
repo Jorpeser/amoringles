@@ -1,0 +1,536 @@
+[
+  {
+    "id": "a1-m2-03-parents",
+    "category": "vocabulary",
+    "front": "parents",
+    "back": "padres (padre y madre)",
+    "example": {
+      "en": "My parents live in Seville.",
+      "es": "Mis padres viven en Sevilla."
+    },
+    "hint": "Falso amigo: no son \"parientes\"."
+  },
+  {
+    "id": "a1-m2-03-grandfather",
+    "category": "vocabulary",
+    "front": "grandfather",
+    "back": "abuelo",
+    "example": {
+      "en": "My father's father is my grandfather.",
+      "es": "El padre de mi padre es mi abuelo."
+    }
+  },
+  {
+    "id": "a1-m2-03-grandmother",
+    "category": "vocabulary",
+    "front": "grandmother",
+    "back": "abuela",
+    "example": {
+      "en": "My grandmother is eighty.",
+      "es": "Mi abuela tiene ochenta años."
+    }
+  },
+  {
+    "id": "a1-m2-03-grandparents",
+    "category": "vocabulary",
+    "front": "grandparents",
+    "back": "abuelos",
+    "example": {
+      "en": "My grandparents' house is big.",
+      "es": "La casa de mis abuelos es grande."
+    }
+  },
+  {
+    "id": "a1-m2-03-uncle",
+    "category": "vocabulary",
+    "front": "uncle",
+    "back": "tío",
+    "example": {
+      "en": "My uncle is a teacher.",
+      "es": "Mi tío es profesor."
+    }
+  },
+  {
+    "id": "a1-m2-03-aunt",
+    "category": "vocabulary",
+    "front": "aunt",
+    "back": "tía",
+    "example": {
+      "en": "My aunt's children are my cousins.",
+      "es": "Los hijos de mi tía son mis primos."
+    },
+    "hint": "Suena /ant/."
+  },
+  {
+    "id": "a1-m2-03-cousin",
+    "category": "vocabulary",
+    "front": "cousin",
+    "back": "primo / prima",
+    "example": {
+      "en": "My cousin is French.",
+      "es": "Mi primo es francés."
+    },
+    "hint": "Sin género: primo o prima."
+  },
+  {
+    "id": "a1-m2-03-nephew",
+    "category": "vocabulary",
+    "front": "nephew",
+    "back": "sobrino",
+    "example": {
+      "en": "My nephew is five.",
+      "es": "Mi sobrino tiene cinco años."
+    }
+  },
+  {
+    "id": "a1-m2-03-niece",
+    "category": "vocabulary",
+    "front": "niece",
+    "back": "sobrina",
+    "example": {
+      "en": "Her niece is a baby.",
+      "es": "Su sobrina es un bebé."
+    },
+    "hint": "Suena /niis/."
+  },
+  {
+    "id": "a1-m2-03-son",
+    "category": "vocabulary",
+    "front": "son",
+    "back": "hijo",
+    "example": {
+      "en": "Their son is thirteen.",
+      "es": "Su hijo tiene trece años."
+    },
+    "hint": "Suena /san/."
+  },
+  {
+    "id": "a1-m2-03-daughter",
+    "category": "vocabulary",
+    "front": "daughter",
+    "back": "hija",
+    "example": {
+      "en": "I've got one daughter.",
+      "es": "Tengo una hija."
+    },
+    "hint": "Suena /dó-ter/."
+  },
+  {
+    "id": "a1-m2-03-chair",
+    "category": "vocabulary",
+    "front": "chair",
+    "back": "silla",
+    "example": {
+      "en": "The bag is on the chair.",
+      "es": "El bolso está en la silla."
+    }
+  },
+  {
+    "id": "a1-m2-03-sofa",
+    "category": "vocabulary",
+    "front": "sofa",
+    "back": "sofá",
+    "example": {
+      "en": "A big sofa.",
+      "es": "Un sofá grande."
+    }
+  },
+  {
+    "id": "a1-m2-03-lamp",
+    "category": "vocabulary",
+    "front": "lamp",
+    "back": "lámpara",
+    "example": {
+      "en": "An old lamp.",
+      "es": "Una lámpara vieja."
+    }
+  },
+  {
+    "id": "a1-m2-03-key",
+    "category": "vocabulary",
+    "front": "key",
+    "back": "llave",
+    "example": {
+      "en": "You use a key to open a door.",
+      "es": "Usas una llave para abrir una puerta."
+    },
+    "hint": "Suena /ki/."
+  },
+  {
+    "id": "a1-m2-03-watch",
+    "category": "vocabulary",
+    "front": "watch",
+    "back": "reloj (de pulsera)",
+    "example": {
+      "en": "My watch is new.",
+      "es": "Mi reloj es nuevo."
+    }
+  },
+  {
+    "id": "a1-m2-03-phone",
+    "category": "vocabulary",
+    "front": "phone",
+    "back": "teléfono, móvil",
+    "example": {
+      "en": "Is this your phone?",
+      "es": "¿Es tuyo este móvil?"
+    }
+  },
+  {
+    "id": "a1-m2-03-laptop",
+    "category": "vocabulary",
+    "front": "laptop",
+    "back": "portátil",
+    "example": {
+      "en": "My cousin's laptop is expensive.",
+      "es": "El portátil de mi primo es caro."
+    }
+  },
+  {
+    "id": "a1-m2-03-book",
+    "category": "vocabulary",
+    "front": "book",
+    "back": "libro",
+    "example": {
+      "en": "These books are cheap.",
+      "es": "Estos libros son baratos."
+    }
+  },
+  {
+    "id": "a1-m2-03-bag",
+    "category": "vocabulary",
+    "front": "bag",
+    "back": "bolso, bolsa",
+    "example": {
+      "en": "This bag is heavy.",
+      "es": "Esta bolsa pesa."
+    }
+  },
+  {
+    "id": "a1-m2-03-umbrella",
+    "category": "vocabulary",
+    "front": "umbrella",
+    "back": "paraguas",
+    "example": {
+      "en": "an umbrella",
+      "es": "un paraguas"
+    }
+  },
+  {
+    "id": "a1-m2-03-desk",
+    "category": "vocabulary",
+    "front": "desk",
+    "back": "escritorio",
+    "example": {
+      "en": "My laptop is on the desk.",
+      "es": "Mi portátil está en el escritorio."
+    }
+  },
+  {
+    "id": "a1-m2-03-door",
+    "category": "vocabulary",
+    "front": "door",
+    "back": "puerta",
+    "example": {
+      "en": "Who is at the door?",
+      "es": "¿Quién está en la puerta?"
+    }
+  },
+  {
+    "id": "a1-m2-03-window",
+    "category": "vocabulary",
+    "front": "window",
+    "back": "ventana",
+    "example": {
+      "en": "The window is dirty.",
+      "es": "La ventana está sucia."
+    }
+  },
+  {
+    "id": "a1-m2-03-red",
+    "category": "vocabulary",
+    "front": "red",
+    "back": "rojo",
+    "example": {
+      "en": "a red car",
+      "es": "un coche rojo"
+    },
+    "hint": "El adjetivo va delante y no tiene plural."
+  },
+  {
+    "id": "a1-m2-03-blue",
+    "category": "vocabulary",
+    "front": "blue",
+    "back": "azul",
+    "example": {
+      "en": "two blue bags",
+      "es": "dos bolsas azules"
+    }
+  },
+  {
+    "id": "a1-m2-03-green",
+    "category": "vocabulary",
+    "front": "green",
+    "back": "verde",
+    "example": {
+      "en": "a green door",
+      "es": "una puerta verde"
+    }
+  },
+  {
+    "id": "a1-m2-03-yellow",
+    "category": "vocabulary",
+    "front": "yellow",
+    "back": "amarillo",
+    "example": {
+      "en": "a yellow umbrella",
+      "es": "un paraguas amarillo"
+    }
+  },
+  {
+    "id": "a1-m2-03-black",
+    "category": "vocabulary",
+    "front": "black",
+    "back": "negro",
+    "example": {
+      "en": "a black phone",
+      "es": "un móvil negro"
+    }
+  },
+  {
+    "id": "a1-m2-03-white",
+    "category": "vocabulary",
+    "front": "white",
+    "back": "blanco",
+    "example": {
+      "en": "a white sofa",
+      "es": "un sofá blanco"
+    },
+    "hint": "Suena /uáit/."
+  },
+  {
+    "id": "a1-m2-03-brown",
+    "category": "vocabulary",
+    "front": "brown",
+    "back": "marrón",
+    "example": {
+      "en": "brown eyes",
+      "es": "ojos marrones"
+    }
+  },
+  {
+    "id": "a1-m2-03-grey",
+    "category": "vocabulary",
+    "front": "grey",
+    "back": "gris",
+    "example": {
+      "en": "a grey laptop",
+      "es": "un portátil gris"
+    }
+  },
+  {
+    "id": "a1-m2-03-pink",
+    "category": "vocabulary",
+    "front": "pink",
+    "back": "rosa",
+    "example": {
+      "en": "a pink bag",
+      "es": "un bolso rosa"
+    }
+  },
+  {
+    "id": "a1-m2-03-big",
+    "category": "vocabulary",
+    "front": "big",
+    "back": "grande",
+    "example": {
+      "en": "a big family",
+      "es": "una familia grande"
+    },
+    "hint": "Opuesto: small"
+  },
+  {
+    "id": "a1-m2-03-small",
+    "category": "vocabulary",
+    "front": "small",
+    "back": "pequeño",
+    "example": {
+      "en": "a small table",
+      "es": "una mesa pequeña"
+    }
+  },
+  {
+    "id": "a1-m2-03-old",
+    "category": "vocabulary",
+    "front": "old",
+    "back": "viejo / mayor",
+    "example": {
+      "en": "My phone is old.",
+      "es": "Mi móvil es viejo."
+    },
+    "hint": "Opuesto: new (cosas) o young (personas)."
+  },
+  {
+    "id": "a1-m2-03-new",
+    "category": "vocabulary",
+    "front": "new",
+    "back": "nuevo",
+    "example": {
+      "en": "a new laptop",
+      "es": "un portátil nuevo"
+    }
+  },
+  {
+    "id": "a1-m2-03-clean",
+    "category": "vocabulary",
+    "front": "clean",
+    "back": "limpio",
+    "example": {
+      "en": "The house is very clean.",
+      "es": "La casa está muy limpia."
+    },
+    "hint": "Opuesto: dirty"
+  },
+  {
+    "id": "a1-m2-03-dirty",
+    "category": "vocabulary",
+    "front": "dirty",
+    "back": "sucio",
+    "example": {
+      "en": "Those shoes are dirty.",
+      "es": "Esos zapatos están sucios."
+    }
+  },
+  {
+    "id": "a1-m2-03-expensive",
+    "category": "vocabulary",
+    "front": "expensive",
+    "back": "caro",
+    "example": {
+      "en": "An expensive watch.",
+      "es": "Un reloj caro."
+    },
+    "hint": "Opuesto: cheap"
+  },
+  {
+    "id": "a1-m2-03-cheap",
+    "category": "vocabulary",
+    "front": "cheap",
+    "back": "barato",
+    "example": {
+      "en": "This book is cheap.",
+      "es": "Este libro es barato."
+    }
+  },
+  {
+    "id": "a1-m2-03-heavy",
+    "category": "vocabulary",
+    "front": "heavy",
+    "back": "pesado",
+    "example": {
+      "en": "My bag is heavy.",
+      "es": "Mi bolsa pesa."
+    },
+    "hint": "Opuesto: light"
+  },
+  {
+    "id": "a1-m2-03-light",
+    "category": "vocabulary",
+    "front": "light",
+    "back": "ligero / claro / luz",
+    "example": {
+      "en": "A light bag. Light blue.",
+      "es": "Una bolsa ligera. Azul claro."
+    }
+  },
+  {
+    "id": "a1-m2-03-to-open",
+    "category": "verbs",
+    "front": "to open",
+    "back": "abrir",
+    "example": {
+      "en": "Open the door, please.",
+      "es": "Abre la puerta, por favor."
+    }
+  },
+  {
+    "id": "a1-m2-03-to-wear",
+    "category": "verbs",
+    "front": "to wear",
+    "back": "llevar puesto",
+    "example": {
+      "en": "I wear a watch.",
+      "es": "Llevo reloj."
+    }
+  },
+  {
+    "id": "a1-m2-03-opposite",
+    "category": "vocabulary",
+    "front": "opposite",
+    "back": "contrario, opuesto",
+    "example": {
+      "en": "Match each adjective to its opposite.",
+      "es": "Une cada adjetivo con su contrario."
+    }
+  },
+  {
+    "id": "a1-m2-03-grid",
+    "category": "vocabulary",
+    "front": "grid",
+    "back": "cuadrícula, sopa de letras",
+    "example": {
+      "en": "Find the words in the grid.",
+      "es": "Encuentra las palabras en la sopa de letras."
+    }
+  },
+  {
+    "id": "a1-m2-03-across-down",
+    "category": "vocabulary",
+    "front": "across / down",
+    "back": "en horizontal / en vertical",
+    "example": {
+      "en": "The words go across or down.",
+      "es": "Las palabras van en horizontal o en vertical."
+    }
+  },
+  {
+    "id": "a1-m2-03-description",
+    "category": "vocabulary",
+    "front": "description",
+    "back": "descripción",
+    "example": {
+      "en": "Read the description and write the object.",
+      "es": "Lee la descripción y escribe el objeto."
+    }
+  },
+  {
+    "id": "a1-m2-03-doesnt-belong",
+    "category": "vocabulary",
+    "front": "the word that doesn't belong",
+    "back": "la palabra que sobra / no encaja",
+    "example": {
+      "en": "Circle the word that doesn't belong.",
+      "es": "Rodea la palabra que no encaja."
+    }
+  },
+  {
+    "id": "a1-m2-03-to-describe",
+    "category": "verbs",
+    "front": "to describe",
+    "back": "describir",
+    "example": {
+      "en": "Describe your room.",
+      "es": "Describe tu habitación."
+    }
+  },
+  {
+    "id": "a1-m2-03-adjective",
+    "category": "vocabulary",
+    "front": "adjective",
+    "back": "adjetivo",
+    "example": {
+      "en": "Match each adjective to its opposite.",
+      "es": "Une cada adjetivo con su contrario."
+    }
+  }
+]

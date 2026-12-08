@@ -1,0 +1,156 @@
+[
+  {
+    "id": "a1-m4-05-first",
+    "category": "vocabulary",
+    "front": "First,",
+    "back": "Primero,",
+    "example": {
+      "en": "First, I have a shower.",
+      "es": "Primero, me ducho."
+    }
+  },
+  {
+    "id": "a1-m4-05-then",
+    "category": "vocabulary",
+    "front": "Then,",
+    "back": "Luego,",
+    "example": {
+      "en": "Then, I have breakfast.",
+      "es": "Luego, desayuno."
+    }
+  },
+  {
+    "id": "a1-m4-05-after-that",
+    "category": "vocabulary",
+    "front": "After that,",
+    "back": "Después,",
+    "example": {
+      "en": "After that, I go to work.",
+      "es": "Después, voy al trabajo."
+    },
+    "hint": "❌ After, I go… (solo after no vale)"
+  },
+  {
+    "id": "a1-m4-05-finally",
+    "category": "vocabulary",
+    "front": "Finally,",
+    "back": "Por último,",
+    "example": {
+      "en": "Finally, I go to bed.",
+      "es": "Por último, me acuesto."
+    }
+  },
+  {
+    "id": "a1-m4-05-by-car",
+    "category": "grammar",
+    "front": "«en coche / en tren»",
+    "back": "by car / by train",
+    "example": {
+      "en": "I go to work by train.",
+      "es": "Voy al trabajo en tren."
+    },
+    "hint": "Sin artículo: ❌ by the car, ❌ in car."
+  },
+  {
+    "id": "a1-m4-05-it-takes",
+    "category": "grammar",
+    "front": "«Tardo 20 minutos.»",
+    "back": "It takes 20 minutes.",
+    "example": {
+      "en": "It takes about 20 minutes.",
+      "es": "Se tarda unos 20 minutos."
+    }
+  },
+  {
+    "id": "a1-m4-05-go-to-work-no-the",
+    "category": "grammar",
+    "front": "«Voy al trabajo.»",
+    "back": "I go to work.",
+    "example": {
+      "en": "I go to work at 8.",
+      "es": "Voy al trabajo a las 8."
+    },
+    "hint": "❌ go to the work"
+  },
+  {
+    "id": "a1-m4-05-shower-me",
+    "category": "grammar",
+    "front": "«Me ducho.»",
+    "back": "I have a shower.",
+    "example": {
+      "en": "First, I have a shower.",
+      "es": "Primero, me ducho."
+    },
+    "hint": "❌ I shower me."
+  },
+  {
+    "id": "a1-m4-05-train",
+    "category": "vocabulary",
+    "front": "train",
+    "back": "tren",
+    "example": {
+      "en": "by train",
+      "es": "en tren"
+    }
+  },
+  {
+    "id": "a1-m4-05-car",
+    "category": "vocabulary",
+    "front": "car",
+    "back": "coche",
+    "example": {
+      "en": "a red car",
+      "es": "un coche rojo"
+    }
+  },
+  {
+    "id": "a1-m4-05-typical",
+    "category": "vocabulary",
+    "front": "typical",
+    "back": "típico",
+    "example": {
+      "en": "my typical day",
+      "es": "mi día típico"
+    }
+  },
+  {
+    "id": "a1-m4-05-paragraph",
+    "category": "vocabulary",
+    "front": "paragraph",
+    "back": "párrafo",
+    "example": {
+      "en": "Complete the paragraph.",
+      "es": "Completa el párrafo."
+    }
+  },
+  {
+    "id": "a1-m4-05-timeline",
+    "category": "vocabulary",
+    "front": "timeline",
+    "back": "línea de tiempo",
+    "example": {
+      "en": "Complete the timeline with your routine.",
+      "es": "Completa la línea de tiempo con tu rutina."
+    }
+  },
+  {
+    "id": "a1-m4-05-mixed-up",
+    "category": "vocabulary",
+    "front": "mixed up",
+    "back": "desordenado",
+    "example": {
+      "en": "These sentences are mixed up.",
+      "es": "Estas frases están desordenadas."
+    }
+  },
+  {
+    "id": "a1-m4-05-about",
+    "category": "vocabulary",
+    "front": "about (+ cantidad)",
+    "back": "unos, aproximadamente",
+    "example": {
+      "en": "about 50 words",
+      "es": "unas 50 palabras"
+    }
+  }
+]
